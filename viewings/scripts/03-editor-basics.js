@@ -501,7 +501,7 @@
           if (editor.classList.contains('hidden')) {
             form.reset();
             setValue('recordId', '');
-            setValue('priority', 'focus');
+            setValue('priority', 'normal');
             setValue('viewedAt', new Date().toISOString().slice(0, 10));
             document.getElementById('editorTitle').textContent = '新增房源';
             delete editor.dataset.returnRecordId;

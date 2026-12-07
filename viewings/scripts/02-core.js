@@ -183,7 +183,7 @@ window.matchesViewingRecord = (record, value) => {
         : "填写总价和面积后自动计算单价";
   }
   function openEditor(
-    r = { priority: "focus", viewedAt: new Date().toISOString().slice(0, 10) },
+    r = { priority: "normal", viewedAt: new Date().toISOString().slice(0, 10) },
   ) {
     $("editor").classList.remove("hidden");
     $("editorTitle").textContent = r.id ? "编辑房源" : "新增房源";

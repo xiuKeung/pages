@@ -729,6 +729,7 @@
       background: var(--soft);
     }
     .editor-overlay-panel {
+      position: relative;
       display: flex;
       width: min(860px, 100%);
       height: 100vh;
@@ -756,8 +757,9 @@
     .editor-overlay-heading strong { font-size: 16px; }
     .editor-overlay-heading span { margin-top: 1px; color: var(--muted); font-size: 12px; }
     .editor-overlay-scroll {
+      flex: 1;
       min-height: 0;
-      padding: 0 14px calc(20px + env(safe-area-inset-bottom));
+      padding: 0 14px calc(100px + env(safe-area-inset-bottom));
       overflow-y: auto;
       overscroll-behavior: contain;
       -webkit-overflow-scrolling: touch;
@@ -768,6 +770,18 @@
       background: var(--theme-surface, #fff);
     }
     .editor-overlay-scroll #editorTitle { display: none; }
+    .editor-overlay .form-actions {
+      position: absolute;
+      z-index: 2;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      padding: 12px 14px calc(12px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--line);
+      background: var(--theme-surface, #fff);
+      box-shadow: 0 -3px 12px rgba(25, 59, 110, .06);
+    }
+    .editor-overlay .form-actions button { flex: 1; min-width: 0; }
     html[data-theme="dark"] .editor-overlay-header,
     html[data-theme="dark"] .editor-overlay-scroll #editor { background: var(--theme-surface); }
     @media (prefers-color-scheme: dark) {
