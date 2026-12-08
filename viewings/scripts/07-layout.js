@@ -51,7 +51,7 @@
       select.id = 'elevatorRatio';
       select.name = 'elevatorRatio';
       ['1梯1户', '1梯2户', '1梯3户', '2梯2户', '2梯3户', '2梯4户', '2梯5户', '2梯6户',
-        '3梯4户', '3梯6户', '3梯8户', '4梯6户', '4梯8户', '4梯10户', '4梯12户',
+        '3梯3户', '3梯4户', '3梯6户', '3梯8户', '4梯6户', '4梯8户', '4梯10户', '4梯12户',
         '6梯12户'].forEach(value => select.add(new Option(value, value)));
       select.prepend(new Option('请选择', ''));
       select.add(new Option('其他（手动填写）', '其他'));

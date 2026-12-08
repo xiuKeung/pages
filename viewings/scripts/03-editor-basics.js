@@ -20,7 +20,7 @@
       totalFloorSelect.id = 'totalFloor';
       totalFloorSelect.name = 'totalFloor';
       totalFloorSelect.innerHTML = '<option value="">请选择</option>';
-      for (let floor = 1; floor <= 40; floor += 1) {
+      for (let floor = 1; floor <= 45; floor += 1) {
         totalFloorSelect.add(new Option(`${floor}层`, floor));
       }
       totalFloorInput.replaceWith(totalFloorSelect);
