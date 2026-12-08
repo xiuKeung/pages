@@ -2,7 +2,7 @@
 
 安家笔记是一套以静态网页为业务源码、同时可构建为 iOS / Android App 的本地购房工具。所有数据默认保存在当前设备，不依赖账号或服务端。
 
-本文对应 2026-10-28 的网页 **v2026.10.28.10**、App **1.1.23**。网页版本位于 `entrance/index.html`；Android 和 iOS 版本分别在 `app/android/app/build.gradle`、`app/ios/App/App.xcodeproj/project.pbxproj` 中维护。
+本文对应 2026-12-08 的网页 **v2026.12.08.1**、App **1.1.24**。网页版本位于 `entrance/index.html`；Android 和 iOS 版本分别在 `app/android/app/build.gradle`、`app/ios/App/App.xcodeproj/project.pbxproj` 中维护。
 
 ## 工具
 

@@ -2,7 +2,7 @@ import JSZip from 'jszip';
 import { Capacitor, registerPlugin } from '@capacitor/core';
 import { Directory, Filesystem } from '@capacitor/filesystem';
 import { Share } from '@capacitor/share';
-import { FilePicker } from '@capawesome/capacitor-file-picker';
+import { openBackupArchive } from './backup-zip-reader.js';
 
 const FORMAT = 'shenzhen-home-tools-backup';
 const VERSION = 1;
@@ -54,7 +54,7 @@ function closeDialog(dialog) {
   unlockPageScroll();
 }
 
-function showImportProgress() {
+function showImportProgress(exporting = false) {
   const dialog = document.createElement('div');
   dialog.className = 'import-progress-dialog';
   dialog.innerHTML = '<div class="import-progress-panel" role="status" aria-live="polite" aria-label="正在导入备份"><div class="import-progress-ring"><span>0%</span></div><h3>正在导入备份</h3><p class="import-progress-status">正在准备导入…</p><p class="import-progress-detail">请勿关闭页面或切换应用</p></div>';
@@ -62,6 +62,10 @@ function showImportProgress() {
   const percent = ring.querySelector('span');
   const status = dialog.querySelector('.import-progress-status');
   const detail = dialog.querySelector('.import-progress-detail');
+  if (exporting) {
+    dialog.querySelector('h3').textContent = '正在导出备份';
+    dialog.querySelector('[role="status"]').setAttribute('aria-label', '正在导出备份');
+  }
   openDialog(dialog);
   return {
     update(value, message, hint) {
@@ -78,8 +82,31 @@ function showImportProgress() {
       status.textContent = message || '导入完成';
       detail.textContent = '正在刷新数据…';
     },
+    finishExport(message, hint, success = true) {
+      if (success) ring.style.setProperty('--progress', '360deg');
+      percent.textContent = success ? '✓' : '!';
+      status.textContent = message;
+      detail.textContent = hint;
+      const close = document.createElement('button');
+      close.type = 'button';
+      close.textContent = '关闭';
+      close.addEventListener('click', () => closeDialog(dialog), { once: true });
+      dialog.querySelector('.import-progress-panel').append(close);
+    },
     close() { if (dialog.isConnected) closeDialog(dialog); }
   };
+}
+
+async function backupRead(operation, label) {
+  let timer;
+  try {
+    return await Promise.race([
+      operation,
+      new Promise((_, reject) => {
+        timer = setTimeout(() => reject(new Error(`${label}超时，请稍后重试`)), 120000);
+      })
+    ]);
+  } finally { clearTimeout(timer); }
 }
 
 function fileName() {
@@ -157,19 +184,56 @@ async function browserPhotosForRecords(records) {
   return photos;
 }
 
-async function createBackup(dataOverride = null) {
+async function createBackup(dataOverride = null, progress = null) {
   const native = window.NativeStore.isNative();
   const data = dataOverride || await window.NativeStore.getBackupData();
+  // Android 从私有文件流式写入目标 ZIP，不让原图或整个 ZIP 穿过 JS/Base64 桥。
+  if (native && Capacitor.getPlatform() === 'android') {
+    const files = [];
+    const photos = (data.photos || []).map(photo => {
+      const originalPath = `images/${photo.id}.original`;
+      const thumbnailPath = `images/${photo.id}.thumb.jpg`;
+      files.push({ sourcePath: photo.filePath, archivePath: originalPath });
+      files.push({ sourcePath: photo.thumbnailPath, archivePath: thumbnailPath });
+      return { ...photo, filePath: undefined, thumbnailPath: undefined, blob: undefined,
+        archiveOriginalPath: originalPath, archiveThumbnailPath: thumbnailPath };
+    });
+    const jobId = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+    const listener = await BackupFile.addListener('backupExportProgress', event => {
+      if (event.jobId !== jobId) return;
+      if (event.phase === 'choose') {
+        progress?.update(85, '请选择备份保存位置', '备份已生成，请在系统窗口确认保存位置');
+        return;
+      }
+      if (event.phase === 'copy') {
+        progress?.update(85 + (event.percent || 0) * .14, '正在保存备份文件', '正在写入所选位置，请保持应用在前台');
+        return;
+      }
+      progress?.update(10 + event.percent * .74, '正在生成备份文件',
+        `已处理 ${event.completed} / ${event.total} 个图片文件（包含原图和缩略图）`);
+    });
+    try {
+      progress?.update(10, '正在生成备份文件', '完成打包后会打开保存窗口，请保持应用在前台');
+      await BackupFile.exportBackup({
+        filename: fileName(), jobId,
+        manifest: { format: FORMAT, version: VERSION, exportedAt: Date.now() },
+        data: { ...data, records: data.records.map(record => ({ ...record, imageRefs: '[]' })), photos },
+        files
+      });
+    } finally { await listener.remove(); }
+    return;
+  }
   const zip = new JSZip();
   const portablePhotos = [];
   const photos = native ? (data.photos || []) : await browserPhotosForRecords(data.records);
-  for (const photo of photos) {
+  for (const [index, photo] of photos.entries()) {
+    progress?.update(10 + index / Math.max(1, photos.length) * 55, '正在读取房源图片', `第 ${index + 1} / ${photos.length} 张：${photo.name || '房源图片'}`);
     const originalPath = `images/${photo.id}.original`;
     const thumbnailPath = `images/${photo.id}.thumb.jpg`;
     if (native) {
       const [original, thumbnail] = await Promise.all([
-        window.NativeStore.readPrivateFile(photo.filePath),
-        window.NativeStore.readPrivateFile(photo.thumbnailPath)
+        backupRead(window.NativeStore.readPrivateFile(photo.filePath), `读取第 ${index + 1} 张原图`),
+        backupRead(window.NativeStore.readPrivateFile(photo.thumbnailPath), `读取第 ${index + 1} 张缩略图`)
       ]);
       zip.file(originalPath, original.data, { base64: true });
       zip.file(thumbnailPath, thumbnail.data, { base64: true });
@@ -193,15 +257,13 @@ async function createBackup(dataOverride = null) {
     photos: portablePhotos
   }, null, 2));
   const name = fileName();
+  const zipProgress = metadata => progress?.update(65 + metadata.percent * .3, '正在生成 ZIP 备份', `已整理 ${data.records.length} 条记录、${photos.length} 张图片`);
   if (!native) {
-    download(await zip.generateAsync({ type: 'blob' }), name);
+    download(await zip.generateAsync({ type: 'blob' }, zipProgress), name);
     return;
   }
-  const base64 = await zip.generateAsync({ type: 'base64' });
-  if (Capacitor.getPlatform() === 'android') {
-    await BackupFile.save({ filename: name, data: base64 });
-    return;
-  }
+  const base64 = await zip.generateAsync({ type: 'base64' }, zipProgress);
+  progress?.update(96, '正在打开系统保存窗口', '请在系统窗口中选择保存位置并确认保存');
   const path = `backups/${name}`;
   await Filesystem.writeFile({ path, data: base64, directory: Directory.Cache, recursive: true });
   const uri = await Filesystem.getUri({ path, directory: Directory.Cache });
@@ -239,33 +301,30 @@ function viewingsOnlyBackup(data) {
   return { ...data, checklist: {}, mortgage: [], school: [] };
 }
 
-async function chooseBackup() {
-  if (window.NativeStore.isNative()) {
-    if (Capacitor.getPlatform() === 'android') {
-      const result = await BackupFile.chooseBackup();
+async function chooseBackup(progress) {
+  if (window.NativeStore.isNative() && Capacitor.getPlatform() === 'android') {
+      const jobId = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+      const listener = await BackupFile.addListener('backupImportProgress', event => {
+        if (event.jobId !== jobId) return;
+        progress?.update(1 + (event.percent || 0) * .07, '正在读取备份文件',
+          `已读取 ${Math.round(event.bytes / 1024 / 1024)} MB，请保持应用在前台`);
+      });
+      let result;
+      try { result = await BackupFile.chooseBackup({ jobId }); }
+      finally { await listener.remove(); }
       if (!result?.sessionId || !result.manifest || !result.data) throw new Error('没有读取到备份文件');
       return { nativeSession: result.sessionId, manifest: result.manifest, data: result.data };
-    }
-    const result = await FilePicker.pickFiles({
-      types: ['application/zip', 'application/x-zip-compressed'], limit: 1, readData: true
-    });
-    const file = result.files[0];
-    if (!file?.data) throw new Error('没有读取到备份文件');
-    return { base64: file.data, name: file.name };
   }
+  // iOS WKWebView 同样支持文件输入返回 File，无需文件插件将整个 ZIP 编成 Base64。
   const input = document.getElementById('importFile');
   input.accept = '.zip,application/zip';
   return new Promise(resolve => {
-    input.onchange = async () => {
+    input.oncancel = () => resolve(null);
+    input.onchange = () => {
       const file = input.files?.[0];
       input.value = '';
       if (!file) return resolve(null);
-      resolve({ base64: await new Promise((done, fail) => {
-        const reader = new FileReader();
-        reader.onload = () => done(String(reader.result).split(',', 2)[1]);
-        reader.onerror = () => fail(reader.error);
-        reader.readAsDataURL(file);
-      }), name: file.name });
+      resolve({ file, name: file.name });
     };
     input.click();
   });
@@ -382,7 +441,6 @@ async function prepareIncrementalRecords(data) {
 
 async function restoreBrowserBackup(data, zip, mode, progress) {
   const photosByRecord = new Map();
-  const images = [];
   const importedImageIds = [];
   const existingRecords = mode === 'replace' ? await window.NativeStore.getViewingRecords() : [];
   const oldImageIds = existingRecords.flatMap(record => parseImageRefs(record.imageRefs).map(ref => ref?.id));
@@ -396,7 +454,8 @@ async function restoreBrowserBackup(data, zip, mode, progress) {
       const entry = zip.file(photo.archiveOriginalPath);
       if (!entry) throw new Error('备份图片文件缺失');
       const blob = await entry.async('blob');
-      images.push({ id: String(photo.id), blob });
+      await putBrowserImage(String(photo.id), blob);
+      importedImageIds.push(String(photo.id));
       const refs = photosByRecord.get(String(photo.recordId)) || [];
       refs.push({
         id: String(photo.id), name: photo.name || '房源图片', type: photo.type || blob.type || 'image/jpeg',
@@ -404,7 +463,7 @@ async function restoreBrowserBackup(data, zip, mode, progress) {
         sortOrder: Number(photo.sortOrder || 0)
       });
       photosByRecord.set(String(photo.recordId), refs);
-      progress.update(14 + ((index + 1) / photoCount) * 42, '正在读取备份图片', `已读取 ${index + 1} / ${data.photos.length} 张图片`);
+      progress.update(14 + ((index + 1) / photoCount) * 71, '正在导入图片', `已保存 ${index + 1} / ${data.photos.length} 张图片`);
     }
     const records = data.records.map(record => ({
       ...record,
@@ -412,11 +471,6 @@ async function restoreBrowserBackup(data, zip, mode, progress) {
         (a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)
       ))
     }));
-    for (const [index, image] of images.entries()) {
-      await putBrowserImage(image.id, image.blob);
-      importedImageIds.push(image.id);
-      progress.update(58 + ((index + 1) / photoCount) * 27, '正在保存图片', `已保存 ${index + 1} / ${images.length} 张图片`);
-    }
     progress.update(88, '正在保存看房记录', `正在写入 ${records.length} 条记录`);
     const existing = mode === 'merge' ? await window.NativeStore.getViewingRecords() : [];
     await window.NativeStore.saveViewingRecords(mode === 'merge' ? [...existing, ...records] : records);
@@ -434,16 +488,23 @@ async function restoreBrowserBackup(data, zip, mode, progress) {
 }
 
 async function restoreBackup(mode) {
-  const selected = await chooseBackup();
-  if (!selected) return;
-  // 覆盖确认必须在进度遮罩打开前完成，避免确认弹窗被进度层遮挡。
-  if (mode === 'replace' && !(await confirmReplaceImport())) return;
+  let selected;
   let progress;
+  let zip;
   let written = [];
   try {
     progress = showImportProgress();
-    progress.update(4, '正在读取备份', '正在打开备份文件');
-    const zip = selected.nativeSession ? null : await JSZip.loadAsync(selected.base64, { base64: true });
+    progress.update(1, '请选择备份文件', '选择后将逐张导入图片，请保持应用在前台');
+    selected = await chooseBackup(progress);
+    if (!selected) { progress.close(); return; }
+    if (mode === 'replace') {
+      // 确认时先关闭进度层，同时确保取消也能通过 finally 清理原生缓存。
+      progress.close();
+      if (!(await confirmReplaceImport())) return;
+      progress = showImportProgress();
+    }
+    progress.update(8, '正在读取备份目录', '正在检查备份文件');
+    zip = selected.nativeSession ? null : await openBackupArchive(selected.file);
     progress.update(9, '正在校验备份', '正在检查备份内容');
     const manifestEntry = zip?.file('manifest.json');
     const dataEntry = zip?.file('data/data.json');
@@ -507,39 +568,48 @@ async function restoreBackup(mode) {
     progress.complete(mode === 'merge' ? `已增量导入 ${result.records} 条看房记录` : `已恢复 ${data.records.length} 条看房记录`);
   } catch (error) {
     await Promise.all(written.map(image => window.NativeStore.deleteViewingImage(image).catch(() => {})));
-    progress?.close();
-    throw error;
+    if (progress) progress.finishExport('导入未完成', error.message || '请检查文件后重试', false);
+    else throw error;
+    return;
   } finally {
-    if (selected.nativeSession) await BackupFile.discardBackup({ sessionId: selected.nativeSession }).catch(() => {});
+    await zip?.close().catch(() => {});
+    if (selected?.nativeSession) await BackupFile.discardBackup({ sessionId: selected.nativeSession }).catch(() => {});
   }
   setTimeout(() => location.reload(), 700);
 }
 
+let exportInProgress = false;
 async function exportBackup() {
+  if (exportInProgress) return;
+  exportInProgress = true;
+  let progress;
   try {
     const mode = await chooseExportMode();
     if (!mode) return;
-    if (mode === 'full') {
-      toast('正在生成全量备份…');
-      await createBackup(viewingsOnlyBackup(await window.NativeStore.getBackupData()));
-      toast('全量备份已生成。');
-    } else {
-      const records = await chooseRecordsForExport();
-      if (!records) return;
-      const data = await window.NativeStore.getBackupData();
+    const records = mode === 'full' ? null : await chooseRecordsForExport();
+    if (mode !== 'full' && !records) return;
+    progress = showImportProgress(true);
+    progress.update(1, '正在读取看房记录', '图片较多时生成备份需要一些时间，请保持应用在前台');
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    const data = await backupRead(window.NativeStore.getBackupData(), '读取看房记录');
+    progress.update(10, '正在整理备份数据', `共 ${records?.length ?? data.records.length} 条看房记录`);
+    let backup = viewingsOnlyBackup(data);
+    if (records) {
       const ids = new Set(records.map(record => String(record.id)));
-      toast(`正在生成 ${records.length} 条记录的备份…`);
-      await createBackup(viewingsOnlyBackup({
+      backup = viewingsOnlyBackup({
         ...data,
         records,
         photos: (data.photos || []).filter(photo => ids.has(String(photo.recordId)))
-      }));
-      toast(`已导出 ${records.length} 条记录。`);
+      });
     }
+    await createBackup(backup, progress);
+    const native = window.NativeStore.isNative();
+    progress.finishExport(native ? '备份已导出' : '备份下载已开始', native && Capacitor.getPlatform() === 'android' ? '文件已保存到你刚才选择的位置' : '请在所选位置或下载列表中确认备份文件');
   } catch (error) {
     console.error(error);
-    toast(`导出失败：${error.message || '请重试'}`);
-  }
+    if (progress) progress.finishExport('导出未完成', error.message || '请重试', false);
+    else toast(`导出失败：${error.message || '请重试'}`);
+  } finally { exportInProgress = false; }
 }
 
 async function importBackup() {

@@ -6,7 +6,7 @@
   var __getProtoOf = Object.getPrototypeOf;
   var __hasOwnProp = Object.prototype.hasOwnProperty;
   var __require = /* @__PURE__ */ ((x) => typeof require !== "undefined" ? require : typeof Proxy !== "undefined" ? new Proxy(x, {
-    get: (a, b) => (typeof require !== "undefined" ? require : a)[b]
+    get: (a, b2) => (typeof require !== "undefined" ? require : a)[b2]
   }) : x)(function(x) {
     if (typeof require !== "undefined") return require.apply(this, arguments);
     throw Error('Dynamic require of "' + x + '" is not supported');
@@ -15,15 +15,15 @@
     if (err) throw err[0];
     try {
       return fn && (res = (0, fn[__getOwnPropNames(fn)[0]])(fn = 0)), res;
-    } catch (e) {
-      throw err = [e], e;
+    } catch (e3) {
+      throw err = [e3], e3;
     }
   };
   var __commonJS = (cb, mod) => function __require2() {
     try {
       return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports;
-    } catch (e) {
-      throw mod = 0, e;
+    } catch (e3) {
+      throw mod = 0, e3;
     }
   };
   var __export = (target, all) => {
@@ -50,1629 +50,1629 @@
   // node_modules/jszip/dist/jszip.min.js
   var require_jszip_min = __commonJS({
     "node_modules/jszip/dist/jszip.min.js"(exports, module) {
-      !(function(e) {
-        if ("object" == typeof exports && "undefined" != typeof module) module.exports = e();
-        else if ("function" == typeof define && define.amd) define([], e);
+      !(function(e3) {
+        if ("object" == typeof exports && "undefined" != typeof module) module.exports = e3();
+        else if ("function" == typeof define && define.amd) define([], e3);
         else {
-          ("undefined" != typeof window ? window : "undefined" != typeof global ? global : "undefined" != typeof self ? self : this).JSZip = e();
+          ("undefined" != typeof window ? window : "undefined" != typeof global ? global : "undefined" != typeof self ? self : this).JSZip = e3();
         }
       })(function() {
-        return (function s2(a, o, h) {
-          function u2(r, e2) {
-            if (!o[r]) {
-              if (!a[r]) {
-                var t = "function" == typeof __require && __require;
-                if (!e2 && t) return t(r, true);
-                if (l) return l(r, true);
-                var n = new Error("Cannot find module '" + r + "'");
-                throw n.code = "MODULE_NOT_FOUND", n;
+        return (function s3(a, o2, h) {
+          function u2(r2, e4) {
+            if (!o2[r2]) {
+              if (!a[r2]) {
+                var t3 = "function" == typeof __require && __require;
+                if (!e4 && t3) return t3(r2, true);
+                if (l2) return l2(r2, true);
+                var n3 = new Error("Cannot find module '" + r2 + "'");
+                throw n3.code = "MODULE_NOT_FOUND", n3;
               }
-              var i = o[r] = { exports: {} };
-              a[r][0].call(i.exports, function(e3) {
-                var t2 = a[r][1][e3];
-                return u2(t2 || e3);
-              }, i, i.exports, s2, a, o, h);
+              var i = o2[r2] = { exports: {} };
+              a[r2][0].call(i.exports, function(e5) {
+                var t4 = a[r2][1][e5];
+                return u2(t4 || e5);
+              }, i, i.exports, s3, a, o2, h);
             }
-            return o[r].exports;
+            return o2[r2].exports;
           }
-          for (var l = "function" == typeof __require && __require, e = 0; e < h.length; e++) u2(h[e]);
+          for (var l2 = "function" == typeof __require && __require, e3 = 0; e3 < h.length; e3++) u2(h[e3]);
           return u2;
-        })({ 1: [function(e, t, r) {
+        })({ 1: [function(e3, t3, r2) {
           "use strict";
-          var d = e("./utils"), c = e("./support"), p = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
-          r.encode = function(e2) {
-            for (var t2, r2, n, i, s2, a, o, h = [], u2 = 0, l = e2.length, f2 = l, c2 = "string" !== d.getTypeOf(e2); u2 < e2.length; ) f2 = l - u2, n = c2 ? (t2 = e2[u2++], r2 = u2 < l ? e2[u2++] : 0, u2 < l ? e2[u2++] : 0) : (t2 = e2.charCodeAt(u2++), r2 = u2 < l ? e2.charCodeAt(u2++) : 0, u2 < l ? e2.charCodeAt(u2++) : 0), i = t2 >> 2, s2 = (3 & t2) << 4 | r2 >> 4, a = 1 < f2 ? (15 & r2) << 2 | n >> 6 : 64, o = 2 < f2 ? 63 & n : 64, h.push(p.charAt(i) + p.charAt(s2) + p.charAt(a) + p.charAt(o));
+          var d = e3("./utils"), c = e3("./support"), p2 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          r2.encode = function(e4) {
+            for (var t4, r3, n3, i, s3, a, o2, h = [], u2 = 0, l2 = e4.length, f3 = l2, c2 = "string" !== d.getTypeOf(e4); u2 < e4.length; ) f3 = l2 - u2, n3 = c2 ? (t4 = e4[u2++], r3 = u2 < l2 ? e4[u2++] : 0, u2 < l2 ? e4[u2++] : 0) : (t4 = e4.charCodeAt(u2++), r3 = u2 < l2 ? e4.charCodeAt(u2++) : 0, u2 < l2 ? e4.charCodeAt(u2++) : 0), i = t4 >> 2, s3 = (3 & t4) << 4 | r3 >> 4, a = 1 < f3 ? (15 & r3) << 2 | n3 >> 6 : 64, o2 = 2 < f3 ? 63 & n3 : 64, h.push(p2.charAt(i) + p2.charAt(s3) + p2.charAt(a) + p2.charAt(o2));
             return h.join("");
-          }, r.decode = function(e2) {
-            var t2, r2, n, i, s2, a, o = 0, h = 0, u2 = "data:";
-            if (e2.substr(0, u2.length) === u2) throw new Error("Invalid base64 input, it looks like a data url.");
-            var l, f2 = 3 * (e2 = e2.replace(/[^A-Za-z0-9+/=]/g, "")).length / 4;
-            if (e2.charAt(e2.length - 1) === p.charAt(64) && f2--, e2.charAt(e2.length - 2) === p.charAt(64) && f2--, f2 % 1 != 0) throw new Error("Invalid base64 input, bad content length.");
-            for (l = c.uint8array ? new Uint8Array(0 | f2) : new Array(0 | f2); o < e2.length; ) t2 = p.indexOf(e2.charAt(o++)) << 2 | (i = p.indexOf(e2.charAt(o++))) >> 4, r2 = (15 & i) << 4 | (s2 = p.indexOf(e2.charAt(o++))) >> 2, n = (3 & s2) << 6 | (a = p.indexOf(e2.charAt(o++))), l[h++] = t2, 64 !== s2 && (l[h++] = r2), 64 !== a && (l[h++] = n);
-            return l;
+          }, r2.decode = function(e4) {
+            var t4, r3, n3, i, s3, a, o2 = 0, h = 0, u2 = "data:";
+            if (e4.substr(0, u2.length) === u2) throw new Error("Invalid base64 input, it looks like a data url.");
+            var l2, f3 = 3 * (e4 = e4.replace(/[^A-Za-z0-9+/=]/g, "")).length / 4;
+            if (e4.charAt(e4.length - 1) === p2.charAt(64) && f3--, e4.charAt(e4.length - 2) === p2.charAt(64) && f3--, f3 % 1 != 0) throw new Error("Invalid base64 input, bad content length.");
+            for (l2 = c.uint8array ? new Uint8Array(0 | f3) : new Array(0 | f3); o2 < e4.length; ) t4 = p2.indexOf(e4.charAt(o2++)) << 2 | (i = p2.indexOf(e4.charAt(o2++))) >> 4, r3 = (15 & i) << 4 | (s3 = p2.indexOf(e4.charAt(o2++))) >> 2, n3 = (3 & s3) << 6 | (a = p2.indexOf(e4.charAt(o2++))), l2[h++] = t4, 64 !== s3 && (l2[h++] = r3), 64 !== a && (l2[h++] = n3);
+            return l2;
           };
-        }, { "./support": 30, "./utils": 32 }], 2: [function(e, t, r) {
+        }, { "./support": 30, "./utils": 32 }], 2: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./external"), i = e("./stream/DataWorker"), s2 = e("./stream/Crc32Probe"), a = e("./stream/DataLengthProbe");
-          function o(e2, t2, r2, n2, i2) {
-            this.compressedSize = e2, this.uncompressedSize = t2, this.crc32 = r2, this.compression = n2, this.compressedContent = i2;
+          var n3 = e3("./external"), i = e3("./stream/DataWorker"), s3 = e3("./stream/Crc32Probe"), a = e3("./stream/DataLengthProbe");
+          function o2(e4, t4, r3, n4, i2) {
+            this.compressedSize = e4, this.uncompressedSize = t4, this.crc32 = r3, this.compression = n4, this.compressedContent = i2;
           }
-          o.prototype = { getContentWorker: function() {
-            var e2 = new i(n.Promise.resolve(this.compressedContent)).pipe(this.compression.uncompressWorker()).pipe(new a("data_length")), t2 = this;
-            return e2.on("end", function() {
-              if (this.streamInfo.data_length !== t2.uncompressedSize) throw new Error("Bug : uncompressed data size mismatch");
-            }), e2;
+          o2.prototype = { getContentWorker: function() {
+            var e4 = new i(n3.Promise.resolve(this.compressedContent)).pipe(this.compression.uncompressWorker()).pipe(new a("data_length")), t4 = this;
+            return e4.on("end", function() {
+              if (this.streamInfo.data_length !== t4.uncompressedSize) throw new Error("Bug : uncompressed data size mismatch");
+            }), e4;
           }, getCompressedWorker: function() {
-            return new i(n.Promise.resolve(this.compressedContent)).withStreamInfo("compressedSize", this.compressedSize).withStreamInfo("uncompressedSize", this.uncompressedSize).withStreamInfo("crc32", this.crc32).withStreamInfo("compression", this.compression);
-          } }, o.createWorkerFrom = function(e2, t2, r2) {
-            return e2.pipe(new s2()).pipe(new a("uncompressedSize")).pipe(t2.compressWorker(r2)).pipe(new a("compressedSize")).withStreamInfo("compression", t2);
-          }, t.exports = o;
-        }, { "./external": 6, "./stream/Crc32Probe": 25, "./stream/DataLengthProbe": 26, "./stream/DataWorker": 27 }], 3: [function(e, t, r) {
+            return new i(n3.Promise.resolve(this.compressedContent)).withStreamInfo("compressedSize", this.compressedSize).withStreamInfo("uncompressedSize", this.uncompressedSize).withStreamInfo("crc32", this.crc32).withStreamInfo("compression", this.compression);
+          } }, o2.createWorkerFrom = function(e4, t4, r3) {
+            return e4.pipe(new s3()).pipe(new a("uncompressedSize")).pipe(t4.compressWorker(r3)).pipe(new a("compressedSize")).withStreamInfo("compression", t4);
+          }, t3.exports = o2;
+        }, { "./external": 6, "./stream/Crc32Probe": 25, "./stream/DataLengthProbe": 26, "./stream/DataWorker": 27 }], 3: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./stream/GenericWorker");
-          r.STORE = { magic: "\0\0", compressWorker: function() {
-            return new n("STORE compression");
+          var n3 = e3("./stream/GenericWorker");
+          r2.STORE = { magic: "\0\0", compressWorker: function() {
+            return new n3("STORE compression");
           }, uncompressWorker: function() {
-            return new n("STORE decompression");
-          } }, r.DEFLATE = e("./flate");
-        }, { "./flate": 7, "./stream/GenericWorker": 28 }], 4: [function(e, t, r) {
+            return new n3("STORE decompression");
+          } }, r2.DEFLATE = e3("./flate");
+        }, { "./flate": 7, "./stream/GenericWorker": 28 }], 4: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./utils");
-          var o = (function() {
-            for (var e2, t2 = [], r2 = 0; r2 < 256; r2++) {
-              e2 = r2;
-              for (var n2 = 0; n2 < 8; n2++) e2 = 1 & e2 ? 3988292384 ^ e2 >>> 1 : e2 >>> 1;
-              t2[r2] = e2;
+          var n3 = e3("./utils");
+          var o2 = (function() {
+            for (var e4, t4 = [], r3 = 0; r3 < 256; r3++) {
+              e4 = r3;
+              for (var n4 = 0; n4 < 8; n4++) e4 = 1 & e4 ? 3988292384 ^ e4 >>> 1 : e4 >>> 1;
+              t4[r3] = e4;
             }
-            return t2;
+            return t4;
           })();
-          t.exports = function(e2, t2) {
-            return void 0 !== e2 && e2.length ? "string" !== n.getTypeOf(e2) ? (function(e3, t3, r2, n2) {
-              var i = o, s2 = n2 + r2;
-              e3 ^= -1;
-              for (var a = n2; a < s2; a++) e3 = e3 >>> 8 ^ i[255 & (e3 ^ t3[a])];
-              return -1 ^ e3;
-            })(0 | t2, e2, e2.length, 0) : (function(e3, t3, r2, n2) {
-              var i = o, s2 = n2 + r2;
-              e3 ^= -1;
-              for (var a = n2; a < s2; a++) e3 = e3 >>> 8 ^ i[255 & (e3 ^ t3.charCodeAt(a))];
-              return -1 ^ e3;
-            })(0 | t2, e2, e2.length, 0) : 0;
+          t3.exports = function(e4, t4) {
+            return void 0 !== e4 && e4.length ? "string" !== n3.getTypeOf(e4) ? (function(e5, t5, r3, n4) {
+              var i = o2, s3 = n4 + r3;
+              e5 ^= -1;
+              for (var a = n4; a < s3; a++) e5 = e5 >>> 8 ^ i[255 & (e5 ^ t5[a])];
+              return -1 ^ e5;
+            })(0 | t4, e4, e4.length, 0) : (function(e5, t5, r3, n4) {
+              var i = o2, s3 = n4 + r3;
+              e5 ^= -1;
+              for (var a = n4; a < s3; a++) e5 = e5 >>> 8 ^ i[255 & (e5 ^ t5.charCodeAt(a))];
+              return -1 ^ e5;
+            })(0 | t4, e4, e4.length, 0) : 0;
           };
-        }, { "./utils": 32 }], 5: [function(e, t, r) {
+        }, { "./utils": 32 }], 5: [function(e3, t3, r2) {
           "use strict";
-          r.base64 = false, r.binary = false, r.dir = false, r.createFolders = true, r.date = null, r.compression = null, r.compressionOptions = null, r.comment = null, r.unixPermissions = null, r.dosPermissions = null;
-        }, {}], 6: [function(e, t, r) {
+          r2.base64 = false, r2.binary = false, r2.dir = false, r2.createFolders = true, r2.date = null, r2.compression = null, r2.compressionOptions = null, r2.comment = null, r2.unixPermissions = null, r2.dosPermissions = null;
+        }, {}], 6: [function(e3, t3, r2) {
           "use strict";
-          var n = null;
-          n = "undefined" != typeof Promise ? Promise : e("lie"), t.exports = { Promise: n };
-        }, { lie: 37 }], 7: [function(e, t, r) {
+          var n3 = null;
+          n3 = "undefined" != typeof Promise ? Promise : e3("lie"), t3.exports = { Promise: n3 };
+        }, { lie: 37 }], 7: [function(e3, t3, r2) {
           "use strict";
-          var n = "undefined" != typeof Uint8Array && "undefined" != typeof Uint16Array && "undefined" != typeof Uint32Array, i = e("pako"), s2 = e("./utils"), a = e("./stream/GenericWorker"), o = n ? "uint8array" : "array";
-          function h(e2, t2) {
-            a.call(this, "FlateWorker/" + e2), this._pako = null, this._pakoAction = e2, this._pakoOptions = t2, this.meta = {};
+          var n3 = "undefined" != typeof Uint8Array && "undefined" != typeof Uint16Array && "undefined" != typeof Uint32Array, i = e3("pako"), s3 = e3("./utils"), a = e3("./stream/GenericWorker"), o2 = n3 ? "uint8array" : "array";
+          function h(e4, t4) {
+            a.call(this, "FlateWorker/" + e4), this._pako = null, this._pakoAction = e4, this._pakoOptions = t4, this.meta = {};
           }
-          r.magic = "\b\0", s2.inherits(h, a), h.prototype.processChunk = function(e2) {
-            this.meta = e2.meta, null === this._pako && this._createPako(), this._pako.push(s2.transformTo(o, e2.data), false);
+          r2.magic = "\b\0", s3.inherits(h, a), h.prototype.processChunk = function(e4) {
+            this.meta = e4.meta, null === this._pako && this._createPako(), this._pako.push(s3.transformTo(o2, e4.data), false);
           }, h.prototype.flush = function() {
             a.prototype.flush.call(this), null === this._pako && this._createPako(), this._pako.push([], true);
           }, h.prototype.cleanUp = function() {
             a.prototype.cleanUp.call(this), this._pako = null;
           }, h.prototype._createPako = function() {
             this._pako = new i[this._pakoAction]({ raw: true, level: this._pakoOptions.level || -1 });
-            var t2 = this;
-            this._pako.onData = function(e2) {
-              t2.push({ data: e2, meta: t2.meta });
+            var t4 = this;
+            this._pako.onData = function(e4) {
+              t4.push({ data: e4, meta: t4.meta });
             };
-          }, r.compressWorker = function(e2) {
-            return new h("Deflate", e2);
-          }, r.uncompressWorker = function() {
+          }, r2.compressWorker = function(e4) {
+            return new h("Deflate", e4);
+          }, r2.uncompressWorker = function() {
             return new h("Inflate", {});
           };
-        }, { "./stream/GenericWorker": 28, "./utils": 32, pako: 38 }], 8: [function(e, t, r) {
+        }, { "./stream/GenericWorker": 28, "./utils": 32, pako: 38 }], 8: [function(e3, t3, r2) {
           "use strict";
-          function A(e2, t2) {
-            var r2, n2 = "";
-            for (r2 = 0; r2 < t2; r2++) n2 += String.fromCharCode(255 & e2), e2 >>>= 8;
-            return n2;
+          function A(e4, t4) {
+            var r3, n4 = "";
+            for (r3 = 0; r3 < t4; r3++) n4 += String.fromCharCode(255 & e4), e4 >>>= 8;
+            return n4;
           }
-          function n(e2, t2, r2, n2, i2, s3) {
-            var a, o, h = e2.file, u2 = e2.compression, l = s3 !== O.utf8encode, f2 = I.transformTo("string", s3(h.name)), c = I.transformTo("string", O.utf8encode(h.name)), d = h.comment, p = I.transformTo("string", s3(d)), m = I.transformTo("string", O.utf8encode(d)), _ = c.length !== h.name.length, g = m.length !== d.length, b = "", v = "", y = "", w = h.dir, k = h.date, x = { crc32: 0, compressedSize: 0, uncompressedSize: 0 };
-            t2 && !r2 || (x.crc32 = e2.crc32, x.compressedSize = e2.compressedSize, x.uncompressedSize = e2.uncompressedSize);
+          function n3(e4, t4, r3, n4, i2, s4) {
+            var a, o2, h = e4.file, u2 = e4.compression, l2 = s4 !== O.utf8encode, f3 = I.transformTo("string", s4(h.name)), c = I.transformTo("string", O.utf8encode(h.name)), d = h.comment, p2 = I.transformTo("string", s4(d)), m = I.transformTo("string", O.utf8encode(d)), _ = c.length !== h.name.length, g = m.length !== d.length, b2 = "", v = "", y = "", w = h.dir, k = h.date, x = { crc32: 0, compressedSize: 0, uncompressedSize: 0 };
+            t4 && !r3 || (x.crc32 = e4.crc32, x.compressedSize = e4.compressedSize, x.uncompressedSize = e4.uncompressedSize);
             var S = 0;
-            t2 && (S |= 8), l || !_ && !g || (S |= 2048);
+            t4 && (S |= 8), l2 || !_ && !g || (S |= 2048);
             var z = 0, C = 0;
-            w && (z |= 16), "UNIX" === i2 ? (C = 798, z |= (function(e3, t3) {
-              var r3 = e3;
-              return e3 || (r3 = t3 ? 16893 : 33204), (65535 & r3) << 16;
-            })(h.unixPermissions, w)) : (C = 20, z |= (function(e3) {
-              return 63 & (e3 || 0);
-            })(h.dosPermissions)), a = k.getUTCHours(), a <<= 6, a |= k.getUTCMinutes(), a <<= 5, a |= k.getUTCSeconds() / 2, o = k.getUTCFullYear() - 1980, o <<= 4, o |= k.getUTCMonth() + 1, o <<= 5, o |= k.getUTCDate(), _ && (v = A(1, 1) + A(B(f2), 4) + c, b += "up" + A(v.length, 2) + v), g && (y = A(1, 1) + A(B(p), 4) + m, b += "uc" + A(y.length, 2) + y);
+            w && (z |= 16), "UNIX" === i2 ? (C = 798, z |= (function(e5, t5) {
+              var r4 = e5;
+              return e5 || (r4 = t5 ? 16893 : 33204), (65535 & r4) << 16;
+            })(h.unixPermissions, w)) : (C = 20, z |= (function(e5) {
+              return 63 & (e5 || 0);
+            })(h.dosPermissions)), a = k.getUTCHours(), a <<= 6, a |= k.getUTCMinutes(), a <<= 5, a |= k.getUTCSeconds() / 2, o2 = k.getUTCFullYear() - 1980, o2 <<= 4, o2 |= k.getUTCMonth() + 1, o2 <<= 5, o2 |= k.getUTCDate(), _ && (v = A(1, 1) + A(B(f3), 4) + c, b2 += "up" + A(v.length, 2) + v), g && (y = A(1, 1) + A(B(p2), 4) + m, b2 += "uc" + A(y.length, 2) + y);
             var E = "";
-            return E += "\n\0", E += A(S, 2), E += u2.magic, E += A(a, 2), E += A(o, 2), E += A(x.crc32, 4), E += A(x.compressedSize, 4), E += A(x.uncompressedSize, 4), E += A(f2.length, 2), E += A(b.length, 2), { fileRecord: R.LOCAL_FILE_HEADER + E + f2 + b, dirRecord: R.CENTRAL_FILE_HEADER + A(C, 2) + E + A(p.length, 2) + "\0\0\0\0" + A(z, 4) + A(n2, 4) + f2 + b + p };
+            return E += "\n\0", E += A(S, 2), E += u2.magic, E += A(a, 2), E += A(o2, 2), E += A(x.crc32, 4), E += A(x.compressedSize, 4), E += A(x.uncompressedSize, 4), E += A(f3.length, 2), E += A(b2.length, 2), { fileRecord: R.LOCAL_FILE_HEADER + E + f3 + b2, dirRecord: R.CENTRAL_FILE_HEADER + A(C, 2) + E + A(p2.length, 2) + "\0\0\0\0" + A(z, 4) + A(n4, 4) + f3 + b2 + p2 };
           }
-          var I = e("../utils"), i = e("../stream/GenericWorker"), O = e("../utf8"), B = e("../crc32"), R = e("../signature");
-          function s2(e2, t2, r2, n2) {
-            i.call(this, "ZipFileWorker"), this.bytesWritten = 0, this.zipComment = t2, this.zipPlatform = r2, this.encodeFileName = n2, this.streamFiles = e2, this.accumulate = false, this.contentBuffer = [], this.dirRecords = [], this.currentSourceOffset = 0, this.entriesCount = 0, this.currentFile = null, this._sources = [];
+          var I = e3("../utils"), i = e3("../stream/GenericWorker"), O = e3("../utf8"), B = e3("../crc32"), R = e3("../signature");
+          function s3(e4, t4, r3, n4) {
+            i.call(this, "ZipFileWorker"), this.bytesWritten = 0, this.zipComment = t4, this.zipPlatform = r3, this.encodeFileName = n4, this.streamFiles = e4, this.accumulate = false, this.contentBuffer = [], this.dirRecords = [], this.currentSourceOffset = 0, this.entriesCount = 0, this.currentFile = null, this._sources = [];
           }
-          I.inherits(s2, i), s2.prototype.push = function(e2) {
-            var t2 = e2.meta.percent || 0, r2 = this.entriesCount, n2 = this._sources.length;
-            this.accumulate ? this.contentBuffer.push(e2) : (this.bytesWritten += e2.data.length, i.prototype.push.call(this, { data: e2.data, meta: { currentFile: this.currentFile, percent: r2 ? (t2 + 100 * (r2 - n2 - 1)) / r2 : 100 } }));
-          }, s2.prototype.openedSource = function(e2) {
-            this.currentSourceOffset = this.bytesWritten, this.currentFile = e2.file.name;
-            var t2 = this.streamFiles && !e2.file.dir;
-            if (t2) {
-              var r2 = n(e2, t2, false, this.currentSourceOffset, this.zipPlatform, this.encodeFileName);
-              this.push({ data: r2.fileRecord, meta: { percent: 0 } });
+          I.inherits(s3, i), s3.prototype.push = function(e4) {
+            var t4 = e4.meta.percent || 0, r3 = this.entriesCount, n4 = this._sources.length;
+            this.accumulate ? this.contentBuffer.push(e4) : (this.bytesWritten += e4.data.length, i.prototype.push.call(this, { data: e4.data, meta: { currentFile: this.currentFile, percent: r3 ? (t4 + 100 * (r3 - n4 - 1)) / r3 : 100 } }));
+          }, s3.prototype.openedSource = function(e4) {
+            this.currentSourceOffset = this.bytesWritten, this.currentFile = e4.file.name;
+            var t4 = this.streamFiles && !e4.file.dir;
+            if (t4) {
+              var r3 = n3(e4, t4, false, this.currentSourceOffset, this.zipPlatform, this.encodeFileName);
+              this.push({ data: r3.fileRecord, meta: { percent: 0 } });
             } else this.accumulate = true;
-          }, s2.prototype.closedSource = function(e2) {
+          }, s3.prototype.closedSource = function(e4) {
             this.accumulate = false;
-            var t2 = this.streamFiles && !e2.file.dir, r2 = n(e2, t2, true, this.currentSourceOffset, this.zipPlatform, this.encodeFileName);
-            if (this.dirRecords.push(r2.dirRecord), t2) this.push({ data: (function(e3) {
-              return R.DATA_DESCRIPTOR + A(e3.crc32, 4) + A(e3.compressedSize, 4) + A(e3.uncompressedSize, 4);
-            })(e2), meta: { percent: 100 } });
-            else for (this.push({ data: r2.fileRecord, meta: { percent: 0 } }); this.contentBuffer.length; ) this.push(this.contentBuffer.shift());
+            var t4 = this.streamFiles && !e4.file.dir, r3 = n3(e4, t4, true, this.currentSourceOffset, this.zipPlatform, this.encodeFileName);
+            if (this.dirRecords.push(r3.dirRecord), t4) this.push({ data: (function(e5) {
+              return R.DATA_DESCRIPTOR + A(e5.crc32, 4) + A(e5.compressedSize, 4) + A(e5.uncompressedSize, 4);
+            })(e4), meta: { percent: 100 } });
+            else for (this.push({ data: r3.fileRecord, meta: { percent: 0 } }); this.contentBuffer.length; ) this.push(this.contentBuffer.shift());
             this.currentFile = null;
-          }, s2.prototype.flush = function() {
-            for (var e2 = this.bytesWritten, t2 = 0; t2 < this.dirRecords.length; t2++) this.push({ data: this.dirRecords[t2], meta: { percent: 100 } });
-            var r2 = this.bytesWritten - e2, n2 = (function(e3, t3, r3, n3, i2) {
-              var s3 = I.transformTo("string", i2(n3));
-              return R.CENTRAL_DIRECTORY_END + "\0\0\0\0" + A(e3, 2) + A(e3, 2) + A(t3, 4) + A(r3, 4) + A(s3.length, 2) + s3;
-            })(this.dirRecords.length, r2, e2, this.zipComment, this.encodeFileName);
-            this.push({ data: n2, meta: { percent: 100 } });
-          }, s2.prototype.prepareNextSource = function() {
+          }, s3.prototype.flush = function() {
+            for (var e4 = this.bytesWritten, t4 = 0; t4 < this.dirRecords.length; t4++) this.push({ data: this.dirRecords[t4], meta: { percent: 100 } });
+            var r3 = this.bytesWritten - e4, n4 = (function(e5, t5, r4, n5, i2) {
+              var s4 = I.transformTo("string", i2(n5));
+              return R.CENTRAL_DIRECTORY_END + "\0\0\0\0" + A(e5, 2) + A(e5, 2) + A(t5, 4) + A(r4, 4) + A(s4.length, 2) + s4;
+            })(this.dirRecords.length, r3, e4, this.zipComment, this.encodeFileName);
+            this.push({ data: n4, meta: { percent: 100 } });
+          }, s3.prototype.prepareNextSource = function() {
             this.previous = this._sources.shift(), this.openedSource(this.previous.streamInfo), this.isPaused ? this.previous.pause() : this.previous.resume();
-          }, s2.prototype.registerPrevious = function(e2) {
-            this._sources.push(e2);
-            var t2 = this;
-            return e2.on("data", function(e3) {
-              t2.processChunk(e3);
-            }), e2.on("end", function() {
-              t2.closedSource(t2.previous.streamInfo), t2._sources.length ? t2.prepareNextSource() : t2.end();
-            }), e2.on("error", function(e3) {
-              t2.error(e3);
+          }, s3.prototype.registerPrevious = function(e4) {
+            this._sources.push(e4);
+            var t4 = this;
+            return e4.on("data", function(e5) {
+              t4.processChunk(e5);
+            }), e4.on("end", function() {
+              t4.closedSource(t4.previous.streamInfo), t4._sources.length ? t4.prepareNextSource() : t4.end();
+            }), e4.on("error", function(e5) {
+              t4.error(e5);
             }), this;
-          }, s2.prototype.resume = function() {
+          }, s3.prototype.resume = function() {
             return !!i.prototype.resume.call(this) && (!this.previous && this._sources.length ? (this.prepareNextSource(), true) : this.previous || this._sources.length || this.generatedError ? void 0 : (this.end(), true));
-          }, s2.prototype.error = function(e2) {
-            var t2 = this._sources;
-            if (!i.prototype.error.call(this, e2)) return false;
-            for (var r2 = 0; r2 < t2.length; r2++) try {
-              t2[r2].error(e2);
-            } catch (e3) {
+          }, s3.prototype.error = function(e4) {
+            var t4 = this._sources;
+            if (!i.prototype.error.call(this, e4)) return false;
+            for (var r3 = 0; r3 < t4.length; r3++) try {
+              t4[r3].error(e4);
+            } catch (e5) {
             }
             return true;
-          }, s2.prototype.lock = function() {
+          }, s3.prototype.lock = function() {
             i.prototype.lock.call(this);
-            for (var e2 = this._sources, t2 = 0; t2 < e2.length; t2++) e2[t2].lock();
-          }, t.exports = s2;
-        }, { "../crc32": 4, "../signature": 23, "../stream/GenericWorker": 28, "../utf8": 31, "../utils": 32 }], 9: [function(e, t, r) {
+            for (var e4 = this._sources, t4 = 0; t4 < e4.length; t4++) e4[t4].lock();
+          }, t3.exports = s3;
+        }, { "../crc32": 4, "../signature": 23, "../stream/GenericWorker": 28, "../utf8": 31, "../utils": 32 }], 9: [function(e3, t3, r2) {
           "use strict";
-          var u2 = e("../compressions"), n = e("./ZipFileWorker");
-          r.generateWorker = function(e2, a, t2) {
-            var o = new n(a.streamFiles, t2, a.platform, a.encodeFileName), h = 0;
+          var u2 = e3("../compressions"), n3 = e3("./ZipFileWorker");
+          r2.generateWorker = function(e4, a, t4) {
+            var o2 = new n3(a.streamFiles, t4, a.platform, a.encodeFileName), h = 0;
             try {
-              e2.forEach(function(e3, t3) {
+              e4.forEach(function(e5, t5) {
                 h++;
-                var r2 = (function(e4, t4) {
-                  var r3 = e4 || t4, n3 = u2[r3];
-                  if (!n3) throw new Error(r3 + " is not a valid compression method !");
-                  return n3;
-                })(t3.options.compression, a.compression), n2 = t3.options.compressionOptions || a.compressionOptions || {}, i = t3.dir, s2 = t3.date;
-                t3._compressWorker(r2, n2).withStreamInfo("file", { name: e3, dir: i, date: s2, comment: t3.comment || "", unixPermissions: t3.unixPermissions, dosPermissions: t3.dosPermissions }).pipe(o);
-              }), o.entriesCount = h;
-            } catch (e3) {
-              o.error(e3);
+                var r3 = (function(e6, t6) {
+                  var r4 = e6 || t6, n5 = u2[r4];
+                  if (!n5) throw new Error(r4 + " is not a valid compression method !");
+                  return n5;
+                })(t5.options.compression, a.compression), n4 = t5.options.compressionOptions || a.compressionOptions || {}, i = t5.dir, s3 = t5.date;
+                t5._compressWorker(r3, n4).withStreamInfo("file", { name: e5, dir: i, date: s3, comment: t5.comment || "", unixPermissions: t5.unixPermissions, dosPermissions: t5.dosPermissions }).pipe(o2);
+              }), o2.entriesCount = h;
+            } catch (e5) {
+              o2.error(e5);
             }
-            return o;
+            return o2;
           };
-        }, { "../compressions": 3, "./ZipFileWorker": 8 }], 10: [function(e, t, r) {
+        }, { "../compressions": 3, "./ZipFileWorker": 8 }], 10: [function(e3, t3, r2) {
           "use strict";
-          function n() {
-            if (!(this instanceof n)) return new n();
+          function n3() {
+            if (!(this instanceof n3)) return new n3();
             if (arguments.length) throw new Error("The constructor with parameters has been removed in JSZip 3.0, please check the upgrade guide.");
             this.files = /* @__PURE__ */ Object.create(null), this.comment = null, this.root = "", this.clone = function() {
-              var e2 = new n();
-              for (var t2 in this) "function" != typeof this[t2] && (e2[t2] = this[t2]);
-              return e2;
+              var e4 = new n3();
+              for (var t4 in this) "function" != typeof this[t4] && (e4[t4] = this[t4]);
+              return e4;
             };
           }
-          (n.prototype = e("./object")).loadAsync = e("./load"), n.support = e("./support"), n.defaults = e("./defaults"), n.version = "3.10.1", n.loadAsync = function(e2, t2) {
-            return new n().loadAsync(e2, t2);
-          }, n.external = e("./external"), t.exports = n;
-        }, { "./defaults": 5, "./external": 6, "./load": 11, "./object": 15, "./support": 30 }], 11: [function(e, t, r) {
+          (n3.prototype = e3("./object")).loadAsync = e3("./load"), n3.support = e3("./support"), n3.defaults = e3("./defaults"), n3.version = "3.10.1", n3.loadAsync = function(e4, t4) {
+            return new n3().loadAsync(e4, t4);
+          }, n3.external = e3("./external"), t3.exports = n3;
+        }, { "./defaults": 5, "./external": 6, "./load": 11, "./object": 15, "./support": 30 }], 11: [function(e3, t3, r2) {
           "use strict";
-          var u2 = e("./utils"), i = e("./external"), n = e("./utf8"), s2 = e("./zipEntries"), a = e("./stream/Crc32Probe"), l = e("./nodejsUtils");
-          function f2(n2) {
-            return new i.Promise(function(e2, t2) {
-              var r2 = n2.decompressed.getContentWorker().pipe(new a());
-              r2.on("error", function(e3) {
-                t2(e3);
+          var u2 = e3("./utils"), i = e3("./external"), n3 = e3("./utf8"), s3 = e3("./zipEntries"), a = e3("./stream/Crc32Probe"), l2 = e3("./nodejsUtils");
+          function f3(n4) {
+            return new i.Promise(function(e4, t4) {
+              var r3 = n4.decompressed.getContentWorker().pipe(new a());
+              r3.on("error", function(e5) {
+                t4(e5);
               }).on("end", function() {
-                r2.streamInfo.crc32 !== n2.decompressed.crc32 ? t2(new Error("Corrupted zip : CRC32 mismatch")) : e2();
+                r3.streamInfo.crc32 !== n4.decompressed.crc32 ? t4(new Error("Corrupted zip : CRC32 mismatch")) : e4();
               }).resume();
             });
           }
-          t.exports = function(e2, o) {
+          t3.exports = function(e4, o2) {
             var h = this;
-            return o = u2.extend(o || {}, { base64: false, checkCRC32: false, optimizedBinaryString: false, createFolders: false, decodeFileName: n.utf8decode }), l.isNode && l.isStream(e2) ? i.Promise.reject(new Error("JSZip can't accept a stream when loading a zip file.")) : u2.prepareContent("the loaded zip file", e2, true, o.optimizedBinaryString, o.base64).then(function(e3) {
-              var t2 = new s2(o);
-              return t2.load(e3), t2;
-            }).then(function(e3) {
-              var t2 = [i.Promise.resolve(e3)], r2 = e3.files;
-              if (o.checkCRC32) for (var n2 = 0; n2 < r2.length; n2++) t2.push(f2(r2[n2]));
-              return i.Promise.all(t2);
-            }).then(function(e3) {
-              for (var t2 = e3.shift(), r2 = t2.files, n2 = 0; n2 < r2.length; n2++) {
-                var i2 = r2[n2], s3 = i2.fileNameStr, a2 = u2.resolve(i2.fileNameStr);
-                h.file(a2, i2.decompressed, { binary: true, optimizedBinaryString: true, date: i2.date, dir: i2.dir, comment: i2.fileCommentStr.length ? i2.fileCommentStr : null, unixPermissions: i2.unixPermissions, dosPermissions: i2.dosPermissions, createFolders: o.createFolders }), i2.dir || (h.file(a2).unsafeOriginalName = s3);
+            return o2 = u2.extend(o2 || {}, { base64: false, checkCRC32: false, optimizedBinaryString: false, createFolders: false, decodeFileName: n3.utf8decode }), l2.isNode && l2.isStream(e4) ? i.Promise.reject(new Error("JSZip can't accept a stream when loading a zip file.")) : u2.prepareContent("the loaded zip file", e4, true, o2.optimizedBinaryString, o2.base64).then(function(e5) {
+              var t4 = new s3(o2);
+              return t4.load(e5), t4;
+            }).then(function(e5) {
+              var t4 = [i.Promise.resolve(e5)], r3 = e5.files;
+              if (o2.checkCRC32) for (var n4 = 0; n4 < r3.length; n4++) t4.push(f3(r3[n4]));
+              return i.Promise.all(t4);
+            }).then(function(e5) {
+              for (var t4 = e5.shift(), r3 = t4.files, n4 = 0; n4 < r3.length; n4++) {
+                var i2 = r3[n4], s4 = i2.fileNameStr, a2 = u2.resolve(i2.fileNameStr);
+                h.file(a2, i2.decompressed, { binary: true, optimizedBinaryString: true, date: i2.date, dir: i2.dir, comment: i2.fileCommentStr.length ? i2.fileCommentStr : null, unixPermissions: i2.unixPermissions, dosPermissions: i2.dosPermissions, createFolders: o2.createFolders }), i2.dir || (h.file(a2).unsafeOriginalName = s4);
               }
-              return t2.zipComment.length && (h.comment = t2.zipComment), h;
+              return t4.zipComment.length && (h.comment = t4.zipComment), h;
             });
           };
-        }, { "./external": 6, "./nodejsUtils": 14, "./stream/Crc32Probe": 25, "./utf8": 31, "./utils": 32, "./zipEntries": 33 }], 12: [function(e, t, r) {
+        }, { "./external": 6, "./nodejsUtils": 14, "./stream/Crc32Probe": 25, "./utf8": 31, "./utils": 32, "./zipEntries": 33 }], 12: [function(e3, t3, r2) {
           "use strict";
-          var n = e("../utils"), i = e("../stream/GenericWorker");
-          function s2(e2, t2) {
-            i.call(this, "Nodejs stream input adapter for " + e2), this._upstreamEnded = false, this._bindStream(t2);
+          var n3 = e3("../utils"), i = e3("../stream/GenericWorker");
+          function s3(e4, t4) {
+            i.call(this, "Nodejs stream input adapter for " + e4), this._upstreamEnded = false, this._bindStream(t4);
           }
-          n.inherits(s2, i), s2.prototype._bindStream = function(e2) {
-            var t2 = this;
-            (this._stream = e2).pause(), e2.on("data", function(e3) {
-              t2.push({ data: e3, meta: { percent: 0 } });
-            }).on("error", function(e3) {
-              t2.isPaused ? this.generatedError = e3 : t2.error(e3);
+          n3.inherits(s3, i), s3.prototype._bindStream = function(e4) {
+            var t4 = this;
+            (this._stream = e4).pause(), e4.on("data", function(e5) {
+              t4.push({ data: e5, meta: { percent: 0 } });
+            }).on("error", function(e5) {
+              t4.isPaused ? this.generatedError = e5 : t4.error(e5);
             }).on("end", function() {
-              t2.isPaused ? t2._upstreamEnded = true : t2.end();
+              t4.isPaused ? t4._upstreamEnded = true : t4.end();
             });
-          }, s2.prototype.pause = function() {
+          }, s3.prototype.pause = function() {
             return !!i.prototype.pause.call(this) && (this._stream.pause(), true);
-          }, s2.prototype.resume = function() {
+          }, s3.prototype.resume = function() {
             return !!i.prototype.resume.call(this) && (this._upstreamEnded ? this.end() : this._stream.resume(), true);
-          }, t.exports = s2;
-        }, { "../stream/GenericWorker": 28, "../utils": 32 }], 13: [function(e, t, r) {
+          }, t3.exports = s3;
+        }, { "../stream/GenericWorker": 28, "../utils": 32 }], 13: [function(e3, t3, r2) {
           "use strict";
-          var i = e("readable-stream").Readable;
-          function n(e2, t2, r2) {
-            i.call(this, t2), this._helper = e2;
-            var n2 = this;
-            e2.on("data", function(e3, t3) {
-              n2.push(e3) || n2._helper.pause(), r2 && r2(t3);
-            }).on("error", function(e3) {
-              n2.emit("error", e3);
+          var i = e3("readable-stream").Readable;
+          function n3(e4, t4, r3) {
+            i.call(this, t4), this._helper = e4;
+            var n4 = this;
+            e4.on("data", function(e5, t5) {
+              n4.push(e5) || n4._helper.pause(), r3 && r3(t5);
+            }).on("error", function(e5) {
+              n4.emit("error", e5);
             }).on("end", function() {
-              n2.push(null);
+              n4.push(null);
             });
           }
-          e("../utils").inherits(n, i), n.prototype._read = function() {
+          e3("../utils").inherits(n3, i), n3.prototype._read = function() {
             this._helper.resume();
-          }, t.exports = n;
-        }, { "../utils": 32, "readable-stream": 16 }], 14: [function(e, t, r) {
+          }, t3.exports = n3;
+        }, { "../utils": 32, "readable-stream": 16 }], 14: [function(e3, t3, r2) {
           "use strict";
-          t.exports = { isNode: "undefined" != typeof Buffer, newBufferFrom: function(e2, t2) {
-            if (Buffer.from && Buffer.from !== Uint8Array.from) return Buffer.from(e2, t2);
-            if ("number" == typeof e2) throw new Error('The "data" argument must not be a number');
-            return new Buffer(e2, t2);
-          }, allocBuffer: function(e2) {
-            if (Buffer.alloc) return Buffer.alloc(e2);
-            var t2 = new Buffer(e2);
-            return t2.fill(0), t2;
-          }, isBuffer: function(e2) {
-            return Buffer.isBuffer(e2);
-          }, isStream: function(e2) {
-            return e2 && "function" == typeof e2.on && "function" == typeof e2.pause && "function" == typeof e2.resume;
+          t3.exports = { isNode: "undefined" != typeof Buffer, newBufferFrom: function(e4, t4) {
+            if (Buffer.from && Buffer.from !== Uint8Array.from) return Buffer.from(e4, t4);
+            if ("number" == typeof e4) throw new Error('The "data" argument must not be a number');
+            return new Buffer(e4, t4);
+          }, allocBuffer: function(e4) {
+            if (Buffer.alloc) return Buffer.alloc(e4);
+            var t4 = new Buffer(e4);
+            return t4.fill(0), t4;
+          }, isBuffer: function(e4) {
+            return Buffer.isBuffer(e4);
+          }, isStream: function(e4) {
+            return e4 && "function" == typeof e4.on && "function" == typeof e4.pause && "function" == typeof e4.resume;
           } };
-        }, {}], 15: [function(e, t, r) {
+        }, {}], 15: [function(e3, t3, r2) {
           "use strict";
-          function s2(e2, t2, r2) {
-            var n2, i2 = u2.getTypeOf(t2), s3 = u2.extend(r2 || {}, f2);
-            s3.date = s3.date || /* @__PURE__ */ new Date(), null !== s3.compression && (s3.compression = s3.compression.toUpperCase()), "string" == typeof s3.unixPermissions && (s3.unixPermissions = parseInt(s3.unixPermissions, 8)), s3.unixPermissions && 16384 & s3.unixPermissions && (s3.dir = true), s3.dosPermissions && 16 & s3.dosPermissions && (s3.dir = true), s3.dir && (e2 = g(e2)), s3.createFolders && (n2 = _(e2)) && b.call(this, n2, true);
-            var a2 = "string" === i2 && false === s3.binary && false === s3.base64;
-            r2 && void 0 !== r2.binary || (s3.binary = !a2), (t2 instanceof c && 0 === t2.uncompressedSize || s3.dir || !t2 || 0 === t2.length) && (s3.base64 = false, s3.binary = true, t2 = "", s3.compression = "STORE", i2 = "string");
-            var o2 = null;
-            o2 = t2 instanceof c || t2 instanceof l ? t2 : p.isNode && p.isStream(t2) ? new m(e2, t2) : u2.prepareContent(e2, t2, s3.binary, s3.optimizedBinaryString, s3.base64);
-            var h2 = new d(e2, o2, s3);
-            this.files[e2] = h2;
+          function s3(e4, t4, r3) {
+            var n4, i2 = u2.getTypeOf(t4), s4 = u2.extend(r3 || {}, f3);
+            s4.date = s4.date || /* @__PURE__ */ new Date(), null !== s4.compression && (s4.compression = s4.compression.toUpperCase()), "string" == typeof s4.unixPermissions && (s4.unixPermissions = parseInt(s4.unixPermissions, 8)), s4.unixPermissions && 16384 & s4.unixPermissions && (s4.dir = true), s4.dosPermissions && 16 & s4.dosPermissions && (s4.dir = true), s4.dir && (e4 = g(e4)), s4.createFolders && (n4 = _(e4)) && b2.call(this, n4, true);
+            var a2 = "string" === i2 && false === s4.binary && false === s4.base64;
+            r3 && void 0 !== r3.binary || (s4.binary = !a2), (t4 instanceof c && 0 === t4.uncompressedSize || s4.dir || !t4 || 0 === t4.length) && (s4.base64 = false, s4.binary = true, t4 = "", s4.compression = "STORE", i2 = "string");
+            var o3 = null;
+            o3 = t4 instanceof c || t4 instanceof l2 ? t4 : p2.isNode && p2.isStream(t4) ? new m(e4, t4) : u2.prepareContent(e4, t4, s4.binary, s4.optimizedBinaryString, s4.base64);
+            var h2 = new d(e4, o3, s4);
+            this.files[e4] = h2;
           }
-          var i = e("./utf8"), u2 = e("./utils"), l = e("./stream/GenericWorker"), a = e("./stream/StreamHelper"), f2 = e("./defaults"), c = e("./compressedObject"), d = e("./zipObject"), o = e("./generate"), p = e("./nodejsUtils"), m = e("./nodejs/NodejsStreamInputAdapter"), _ = function(e2) {
-            "/" === e2.slice(-1) && (e2 = e2.substring(0, e2.length - 1));
-            var t2 = e2.lastIndexOf("/");
-            return 0 < t2 ? e2.substring(0, t2) : "";
-          }, g = function(e2) {
-            return "/" !== e2.slice(-1) && (e2 += "/"), e2;
-          }, b = function(e2, t2) {
-            return t2 = void 0 !== t2 ? t2 : f2.createFolders, e2 = g(e2), this.files[e2] || s2.call(this, e2, null, { dir: true, createFolders: t2 }), this.files[e2];
+          var i = e3("./utf8"), u2 = e3("./utils"), l2 = e3("./stream/GenericWorker"), a = e3("./stream/StreamHelper"), f3 = e3("./defaults"), c = e3("./compressedObject"), d = e3("./zipObject"), o2 = e3("./generate"), p2 = e3("./nodejsUtils"), m = e3("./nodejs/NodejsStreamInputAdapter"), _ = function(e4) {
+            "/" === e4.slice(-1) && (e4 = e4.substring(0, e4.length - 1));
+            var t4 = e4.lastIndexOf("/");
+            return 0 < t4 ? e4.substring(0, t4) : "";
+          }, g = function(e4) {
+            return "/" !== e4.slice(-1) && (e4 += "/"), e4;
+          }, b2 = function(e4, t4) {
+            return t4 = void 0 !== t4 ? t4 : f3.createFolders, e4 = g(e4), this.files[e4] || s3.call(this, e4, null, { dir: true, createFolders: t4 }), this.files[e4];
           };
-          function h(e2) {
-            return "[object RegExp]" === Object.prototype.toString.call(e2);
+          function h(e4) {
+            return "[object RegExp]" === Object.prototype.toString.call(e4);
           }
-          var n = { load: function() {
+          var n3 = { load: function() {
             throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.");
-          }, forEach: function(e2) {
-            var t2, r2, n2;
-            for (t2 in this.files) n2 = this.files[t2], (r2 = t2.slice(this.root.length, t2.length)) && t2.slice(0, this.root.length) === this.root && e2(r2, n2);
-          }, filter: function(r2) {
-            var n2 = [];
-            return this.forEach(function(e2, t2) {
-              r2(e2, t2) && n2.push(t2);
-            }), n2;
-          }, file: function(e2, t2, r2) {
-            if (1 !== arguments.length) return e2 = this.root + e2, s2.call(this, e2, t2, r2), this;
-            if (h(e2)) {
-              var n2 = e2;
-              return this.filter(function(e3, t3) {
-                return !t3.dir && n2.test(e3);
+          }, forEach: function(e4) {
+            var t4, r3, n4;
+            for (t4 in this.files) n4 = this.files[t4], (r3 = t4.slice(this.root.length, t4.length)) && t4.slice(0, this.root.length) === this.root && e4(r3, n4);
+          }, filter: function(r3) {
+            var n4 = [];
+            return this.forEach(function(e4, t4) {
+              r3(e4, t4) && n4.push(t4);
+            }), n4;
+          }, file: function(e4, t4, r3) {
+            if (1 !== arguments.length) return e4 = this.root + e4, s3.call(this, e4, t4, r3), this;
+            if (h(e4)) {
+              var n4 = e4;
+              return this.filter(function(e5, t5) {
+                return !t5.dir && n4.test(e5);
               });
             }
-            var i2 = this.files[this.root + e2];
+            var i2 = this.files[this.root + e4];
             return i2 && !i2.dir ? i2 : null;
-          }, folder: function(r2) {
-            if (!r2) return this;
-            if (h(r2)) return this.filter(function(e3, t3) {
-              return t3.dir && r2.test(e3);
+          }, folder: function(r3) {
+            if (!r3) return this;
+            if (h(r3)) return this.filter(function(e5, t5) {
+              return t5.dir && r3.test(e5);
             });
-            var e2 = this.root + r2, t2 = b.call(this, e2), n2 = this.clone();
-            return n2.root = t2.name, n2;
-          }, remove: function(r2) {
-            r2 = this.root + r2;
-            var e2 = this.files[r2];
-            if (e2 || ("/" !== r2.slice(-1) && (r2 += "/"), e2 = this.files[r2]), e2 && !e2.dir) delete this.files[r2];
-            else for (var t2 = this.filter(function(e3, t3) {
-              return t3.name.slice(0, r2.length) === r2;
-            }), n2 = 0; n2 < t2.length; n2++) delete this.files[t2[n2].name];
+            var e4 = this.root + r3, t4 = b2.call(this, e4), n4 = this.clone();
+            return n4.root = t4.name, n4;
+          }, remove: function(r3) {
+            r3 = this.root + r3;
+            var e4 = this.files[r3];
+            if (e4 || ("/" !== r3.slice(-1) && (r3 += "/"), e4 = this.files[r3]), e4 && !e4.dir) delete this.files[r3];
+            else for (var t4 = this.filter(function(e5, t5) {
+              return t5.name.slice(0, r3.length) === r3;
+            }), n4 = 0; n4 < t4.length; n4++) delete this.files[t4[n4].name];
             return this;
           }, generate: function() {
             throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.");
-          }, generateInternalStream: function(e2) {
-            var t2, r2 = {};
+          }, generateInternalStream: function(e4) {
+            var t4, r3 = {};
             try {
-              if ((r2 = u2.extend(e2 || {}, { streamFiles: false, compression: "STORE", compressionOptions: null, type: "", platform: "DOS", comment: null, mimeType: "application/zip", encodeFileName: i.utf8encode })).type = r2.type.toLowerCase(), r2.compression = r2.compression.toUpperCase(), "binarystring" === r2.type && (r2.type = "string"), !r2.type) throw new Error("No output type specified.");
-              u2.checkSupport(r2.type), "darwin" !== r2.platform && "freebsd" !== r2.platform && "linux" !== r2.platform && "sunos" !== r2.platform || (r2.platform = "UNIX"), "win32" === r2.platform && (r2.platform = "DOS");
-              var n2 = r2.comment || this.comment || "";
-              t2 = o.generateWorker(this, r2, n2);
-            } catch (e3) {
-              (t2 = new l("error")).error(e3);
+              if ((r3 = u2.extend(e4 || {}, { streamFiles: false, compression: "STORE", compressionOptions: null, type: "", platform: "DOS", comment: null, mimeType: "application/zip", encodeFileName: i.utf8encode })).type = r3.type.toLowerCase(), r3.compression = r3.compression.toUpperCase(), "binarystring" === r3.type && (r3.type = "string"), !r3.type) throw new Error("No output type specified.");
+              u2.checkSupport(r3.type), "darwin" !== r3.platform && "freebsd" !== r3.platform && "linux" !== r3.platform && "sunos" !== r3.platform || (r3.platform = "UNIX"), "win32" === r3.platform && (r3.platform = "DOS");
+              var n4 = r3.comment || this.comment || "";
+              t4 = o2.generateWorker(this, r3, n4);
+            } catch (e5) {
+              (t4 = new l2("error")).error(e5);
             }
-            return new a(t2, r2.type || "string", r2.mimeType);
-          }, generateAsync: function(e2, t2) {
-            return this.generateInternalStream(e2).accumulate(t2);
-          }, generateNodeStream: function(e2, t2) {
-            return (e2 = e2 || {}).type || (e2.type = "nodebuffer"), this.generateInternalStream(e2).toNodejsStream(t2);
+            return new a(t4, r3.type || "string", r3.mimeType);
+          }, generateAsync: function(e4, t4) {
+            return this.generateInternalStream(e4).accumulate(t4);
+          }, generateNodeStream: function(e4, t4) {
+            return (e4 = e4 || {}).type || (e4.type = "nodebuffer"), this.generateInternalStream(e4).toNodejsStream(t4);
           } };
-          t.exports = n;
-        }, { "./compressedObject": 2, "./defaults": 5, "./generate": 9, "./nodejs/NodejsStreamInputAdapter": 12, "./nodejsUtils": 14, "./stream/GenericWorker": 28, "./stream/StreamHelper": 29, "./utf8": 31, "./utils": 32, "./zipObject": 35 }], 16: [function(e, t, r) {
+          t3.exports = n3;
+        }, { "./compressedObject": 2, "./defaults": 5, "./generate": 9, "./nodejs/NodejsStreamInputAdapter": 12, "./nodejsUtils": 14, "./stream/GenericWorker": 28, "./stream/StreamHelper": 29, "./utf8": 31, "./utils": 32, "./zipObject": 35 }], 16: [function(e3, t3, r2) {
           "use strict";
-          t.exports = e("stream");
-        }, { stream: void 0 }], 17: [function(e, t, r) {
+          t3.exports = e3("stream");
+        }, { stream: void 0 }], 17: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./DataReader");
-          function i(e2) {
-            n.call(this, e2);
-            for (var t2 = 0; t2 < this.data.length; t2++) e2[t2] = 255 & e2[t2];
+          var n3 = e3("./DataReader");
+          function i(e4) {
+            n3.call(this, e4);
+            for (var t4 = 0; t4 < this.data.length; t4++) e4[t4] = 255 & e4[t4];
           }
-          e("../utils").inherits(i, n), i.prototype.byteAt = function(e2) {
-            return this.data[this.zero + e2];
-          }, i.prototype.lastIndexOfSignature = function(e2) {
-            for (var t2 = e2.charCodeAt(0), r2 = e2.charCodeAt(1), n2 = e2.charCodeAt(2), i2 = e2.charCodeAt(3), s2 = this.length - 4; 0 <= s2; --s2) if (this.data[s2] === t2 && this.data[s2 + 1] === r2 && this.data[s2 + 2] === n2 && this.data[s2 + 3] === i2) return s2 - this.zero;
+          e3("../utils").inherits(i, n3), i.prototype.byteAt = function(e4) {
+            return this.data[this.zero + e4];
+          }, i.prototype.lastIndexOfSignature = function(e4) {
+            for (var t4 = e4.charCodeAt(0), r3 = e4.charCodeAt(1), n4 = e4.charCodeAt(2), i2 = e4.charCodeAt(3), s3 = this.length - 4; 0 <= s3; --s3) if (this.data[s3] === t4 && this.data[s3 + 1] === r3 && this.data[s3 + 2] === n4 && this.data[s3 + 3] === i2) return s3 - this.zero;
             return -1;
-          }, i.prototype.readAndCheckSignature = function(e2) {
-            var t2 = e2.charCodeAt(0), r2 = e2.charCodeAt(1), n2 = e2.charCodeAt(2), i2 = e2.charCodeAt(3), s2 = this.readData(4);
-            return t2 === s2[0] && r2 === s2[1] && n2 === s2[2] && i2 === s2[3];
-          }, i.prototype.readData = function(e2) {
-            if (this.checkOffset(e2), 0 === e2) return [];
-            var t2 = this.data.slice(this.zero + this.index, this.zero + this.index + e2);
-            return this.index += e2, t2;
-          }, t.exports = i;
-        }, { "../utils": 32, "./DataReader": 18 }], 18: [function(e, t, r) {
+          }, i.prototype.readAndCheckSignature = function(e4) {
+            var t4 = e4.charCodeAt(0), r3 = e4.charCodeAt(1), n4 = e4.charCodeAt(2), i2 = e4.charCodeAt(3), s3 = this.readData(4);
+            return t4 === s3[0] && r3 === s3[1] && n4 === s3[2] && i2 === s3[3];
+          }, i.prototype.readData = function(e4) {
+            if (this.checkOffset(e4), 0 === e4) return [];
+            var t4 = this.data.slice(this.zero + this.index, this.zero + this.index + e4);
+            return this.index += e4, t4;
+          }, t3.exports = i;
+        }, { "../utils": 32, "./DataReader": 18 }], 18: [function(e3, t3, r2) {
           "use strict";
-          var n = e("../utils");
-          function i(e2) {
-            this.data = e2, this.length = e2.length, this.index = 0, this.zero = 0;
+          var n3 = e3("../utils");
+          function i(e4) {
+            this.data = e4, this.length = e4.length, this.index = 0, this.zero = 0;
           }
-          i.prototype = { checkOffset: function(e2) {
-            this.checkIndex(this.index + e2);
-          }, checkIndex: function(e2) {
-            if (this.length < this.zero + e2 || e2 < 0) throw new Error("End of data reached (data length = " + this.length + ", asked index = " + e2 + "). Corrupted zip ?");
-          }, setIndex: function(e2) {
-            this.checkIndex(e2), this.index = e2;
-          }, skip: function(e2) {
-            this.setIndex(this.index + e2);
+          i.prototype = { checkOffset: function(e4) {
+            this.checkIndex(this.index + e4);
+          }, checkIndex: function(e4) {
+            if (this.length < this.zero + e4 || e4 < 0) throw new Error("End of data reached (data length = " + this.length + ", asked index = " + e4 + "). Corrupted zip ?");
+          }, setIndex: function(e4) {
+            this.checkIndex(e4), this.index = e4;
+          }, skip: function(e4) {
+            this.setIndex(this.index + e4);
           }, byteAt: function() {
-          }, readInt: function(e2) {
-            var t2, r2 = 0;
-            for (this.checkOffset(e2), t2 = this.index + e2 - 1; t2 >= this.index; t2--) r2 = (r2 << 8) + this.byteAt(t2);
-            return this.index += e2, r2;
-          }, readString: function(e2) {
-            return n.transformTo("string", this.readData(e2));
+          }, readInt: function(e4) {
+            var t4, r3 = 0;
+            for (this.checkOffset(e4), t4 = this.index + e4 - 1; t4 >= this.index; t4--) r3 = (r3 << 8) + this.byteAt(t4);
+            return this.index += e4, r3;
+          }, readString: function(e4) {
+            return n3.transformTo("string", this.readData(e4));
           }, readData: function() {
           }, lastIndexOfSignature: function() {
           }, readAndCheckSignature: function() {
           }, readDate: function() {
-            var e2 = this.readInt(4);
-            return new Date(Date.UTC(1980 + (e2 >> 25 & 127), (e2 >> 21 & 15) - 1, e2 >> 16 & 31, e2 >> 11 & 31, e2 >> 5 & 63, (31 & e2) << 1));
-          } }, t.exports = i;
-        }, { "../utils": 32 }], 19: [function(e, t, r) {
+            var e4 = this.readInt(4);
+            return new Date(Date.UTC(1980 + (e4 >> 25 & 127), (e4 >> 21 & 15) - 1, e4 >> 16 & 31, e4 >> 11 & 31, e4 >> 5 & 63, (31 & e4) << 1));
+          } }, t3.exports = i;
+        }, { "../utils": 32 }], 19: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./Uint8ArrayReader");
-          function i(e2) {
-            n.call(this, e2);
+          var n3 = e3("./Uint8ArrayReader");
+          function i(e4) {
+            n3.call(this, e4);
           }
-          e("../utils").inherits(i, n), i.prototype.readData = function(e2) {
-            this.checkOffset(e2);
-            var t2 = this.data.slice(this.zero + this.index, this.zero + this.index + e2);
-            return this.index += e2, t2;
-          }, t.exports = i;
-        }, { "../utils": 32, "./Uint8ArrayReader": 21 }], 20: [function(e, t, r) {
+          e3("../utils").inherits(i, n3), i.prototype.readData = function(e4) {
+            this.checkOffset(e4);
+            var t4 = this.data.slice(this.zero + this.index, this.zero + this.index + e4);
+            return this.index += e4, t4;
+          }, t3.exports = i;
+        }, { "../utils": 32, "./Uint8ArrayReader": 21 }], 20: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./DataReader");
-          function i(e2) {
-            n.call(this, e2);
+          var n3 = e3("./DataReader");
+          function i(e4) {
+            n3.call(this, e4);
           }
-          e("../utils").inherits(i, n), i.prototype.byteAt = function(e2) {
-            return this.data.charCodeAt(this.zero + e2);
-          }, i.prototype.lastIndexOfSignature = function(e2) {
-            return this.data.lastIndexOf(e2) - this.zero;
-          }, i.prototype.readAndCheckSignature = function(e2) {
-            return e2 === this.readData(4);
-          }, i.prototype.readData = function(e2) {
-            this.checkOffset(e2);
-            var t2 = this.data.slice(this.zero + this.index, this.zero + this.index + e2);
-            return this.index += e2, t2;
-          }, t.exports = i;
-        }, { "../utils": 32, "./DataReader": 18 }], 21: [function(e, t, r) {
+          e3("../utils").inherits(i, n3), i.prototype.byteAt = function(e4) {
+            return this.data.charCodeAt(this.zero + e4);
+          }, i.prototype.lastIndexOfSignature = function(e4) {
+            return this.data.lastIndexOf(e4) - this.zero;
+          }, i.prototype.readAndCheckSignature = function(e4) {
+            return e4 === this.readData(4);
+          }, i.prototype.readData = function(e4) {
+            this.checkOffset(e4);
+            var t4 = this.data.slice(this.zero + this.index, this.zero + this.index + e4);
+            return this.index += e4, t4;
+          }, t3.exports = i;
+        }, { "../utils": 32, "./DataReader": 18 }], 21: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./ArrayReader");
-          function i(e2) {
-            n.call(this, e2);
+          var n3 = e3("./ArrayReader");
+          function i(e4) {
+            n3.call(this, e4);
           }
-          e("../utils").inherits(i, n), i.prototype.readData = function(e2) {
-            if (this.checkOffset(e2), 0 === e2) return new Uint8Array(0);
-            var t2 = this.data.subarray(this.zero + this.index, this.zero + this.index + e2);
-            return this.index += e2, t2;
-          }, t.exports = i;
-        }, { "../utils": 32, "./ArrayReader": 17 }], 22: [function(e, t, r) {
+          e3("../utils").inherits(i, n3), i.prototype.readData = function(e4) {
+            if (this.checkOffset(e4), 0 === e4) return new Uint8Array(0);
+            var t4 = this.data.subarray(this.zero + this.index, this.zero + this.index + e4);
+            return this.index += e4, t4;
+          }, t3.exports = i;
+        }, { "../utils": 32, "./ArrayReader": 17 }], 22: [function(e3, t3, r2) {
           "use strict";
-          var n = e("../utils"), i = e("../support"), s2 = e("./ArrayReader"), a = e("./StringReader"), o = e("./NodeBufferReader"), h = e("./Uint8ArrayReader");
-          t.exports = function(e2) {
-            var t2 = n.getTypeOf(e2);
-            return n.checkSupport(t2), "string" !== t2 || i.uint8array ? "nodebuffer" === t2 ? new o(e2) : i.uint8array ? new h(n.transformTo("uint8array", e2)) : new s2(n.transformTo("array", e2)) : new a(e2);
+          var n3 = e3("../utils"), i = e3("../support"), s3 = e3("./ArrayReader"), a = e3("./StringReader"), o2 = e3("./NodeBufferReader"), h = e3("./Uint8ArrayReader");
+          t3.exports = function(e4) {
+            var t4 = n3.getTypeOf(e4);
+            return n3.checkSupport(t4), "string" !== t4 || i.uint8array ? "nodebuffer" === t4 ? new o2(e4) : i.uint8array ? new h(n3.transformTo("uint8array", e4)) : new s3(n3.transformTo("array", e4)) : new a(e4);
           };
-        }, { "../support": 30, "../utils": 32, "./ArrayReader": 17, "./NodeBufferReader": 19, "./StringReader": 20, "./Uint8ArrayReader": 21 }], 23: [function(e, t, r) {
+        }, { "../support": 30, "../utils": 32, "./ArrayReader": 17, "./NodeBufferReader": 19, "./StringReader": 20, "./Uint8ArrayReader": 21 }], 23: [function(e3, t3, r2) {
           "use strict";
-          r.LOCAL_FILE_HEADER = "PK", r.CENTRAL_FILE_HEADER = "PK", r.CENTRAL_DIRECTORY_END = "PK", r.ZIP64_CENTRAL_DIRECTORY_LOCATOR = "PK\x07", r.ZIP64_CENTRAL_DIRECTORY_END = "PK", r.DATA_DESCRIPTOR = "PK\x07\b";
-        }, {}], 24: [function(e, t, r) {
+          r2.LOCAL_FILE_HEADER = "PK", r2.CENTRAL_FILE_HEADER = "PK", r2.CENTRAL_DIRECTORY_END = "PK", r2.ZIP64_CENTRAL_DIRECTORY_LOCATOR = "PK\x07", r2.ZIP64_CENTRAL_DIRECTORY_END = "PK", r2.DATA_DESCRIPTOR = "PK\x07\b";
+        }, {}], 24: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./GenericWorker"), i = e("../utils");
-          function s2(e2) {
-            n.call(this, "ConvertWorker to " + e2), this.destType = e2;
+          var n3 = e3("./GenericWorker"), i = e3("../utils");
+          function s3(e4) {
+            n3.call(this, "ConvertWorker to " + e4), this.destType = e4;
           }
-          i.inherits(s2, n), s2.prototype.processChunk = function(e2) {
-            this.push({ data: i.transformTo(this.destType, e2.data), meta: e2.meta });
-          }, t.exports = s2;
-        }, { "../utils": 32, "./GenericWorker": 28 }], 25: [function(e, t, r) {
+          i.inherits(s3, n3), s3.prototype.processChunk = function(e4) {
+            this.push({ data: i.transformTo(this.destType, e4.data), meta: e4.meta });
+          }, t3.exports = s3;
+        }, { "../utils": 32, "./GenericWorker": 28 }], 25: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./GenericWorker"), i = e("../crc32");
-          function s2() {
-            n.call(this, "Crc32Probe"), this.withStreamInfo("crc32", 0);
+          var n3 = e3("./GenericWorker"), i = e3("../crc32");
+          function s3() {
+            n3.call(this, "Crc32Probe"), this.withStreamInfo("crc32", 0);
           }
-          e("../utils").inherits(s2, n), s2.prototype.processChunk = function(e2) {
-            this.streamInfo.crc32 = i(e2.data, this.streamInfo.crc32 || 0), this.push(e2);
-          }, t.exports = s2;
-        }, { "../crc32": 4, "../utils": 32, "./GenericWorker": 28 }], 26: [function(e, t, r) {
+          e3("../utils").inherits(s3, n3), s3.prototype.processChunk = function(e4) {
+            this.streamInfo.crc32 = i(e4.data, this.streamInfo.crc32 || 0), this.push(e4);
+          }, t3.exports = s3;
+        }, { "../crc32": 4, "../utils": 32, "./GenericWorker": 28 }], 26: [function(e3, t3, r2) {
           "use strict";
-          var n = e("../utils"), i = e("./GenericWorker");
-          function s2(e2) {
-            i.call(this, "DataLengthProbe for " + e2), this.propName = e2, this.withStreamInfo(e2, 0);
+          var n3 = e3("../utils"), i = e3("./GenericWorker");
+          function s3(e4) {
+            i.call(this, "DataLengthProbe for " + e4), this.propName = e4, this.withStreamInfo(e4, 0);
           }
-          n.inherits(s2, i), s2.prototype.processChunk = function(e2) {
-            if (e2) {
-              var t2 = this.streamInfo[this.propName] || 0;
-              this.streamInfo[this.propName] = t2 + e2.data.length;
+          n3.inherits(s3, i), s3.prototype.processChunk = function(e4) {
+            if (e4) {
+              var t4 = this.streamInfo[this.propName] || 0;
+              this.streamInfo[this.propName] = t4 + e4.data.length;
             }
-            i.prototype.processChunk.call(this, e2);
-          }, t.exports = s2;
-        }, { "../utils": 32, "./GenericWorker": 28 }], 27: [function(e, t, r) {
+            i.prototype.processChunk.call(this, e4);
+          }, t3.exports = s3;
+        }, { "../utils": 32, "./GenericWorker": 28 }], 27: [function(e3, t3, r2) {
           "use strict";
-          var n = e("../utils"), i = e("./GenericWorker");
-          function s2(e2) {
+          var n3 = e3("../utils"), i = e3("./GenericWorker");
+          function s3(e4) {
             i.call(this, "DataWorker");
-            var t2 = this;
-            this.dataIsReady = false, this.index = 0, this.max = 0, this.data = null, this.type = "", this._tickScheduled = false, e2.then(function(e3) {
-              t2.dataIsReady = true, t2.data = e3, t2.max = e3 && e3.length || 0, t2.type = n.getTypeOf(e3), t2.isPaused || t2._tickAndRepeat();
-            }, function(e3) {
-              t2.error(e3);
+            var t4 = this;
+            this.dataIsReady = false, this.index = 0, this.max = 0, this.data = null, this.type = "", this._tickScheduled = false, e4.then(function(e5) {
+              t4.dataIsReady = true, t4.data = e5, t4.max = e5 && e5.length || 0, t4.type = n3.getTypeOf(e5), t4.isPaused || t4._tickAndRepeat();
+            }, function(e5) {
+              t4.error(e5);
             });
           }
-          n.inherits(s2, i), s2.prototype.cleanUp = function() {
+          n3.inherits(s3, i), s3.prototype.cleanUp = function() {
             i.prototype.cleanUp.call(this), this.data = null;
-          }, s2.prototype.resume = function() {
-            return !!i.prototype.resume.call(this) && (!this._tickScheduled && this.dataIsReady && (this._tickScheduled = true, n.delay(this._tickAndRepeat, [], this)), true);
-          }, s2.prototype._tickAndRepeat = function() {
-            this._tickScheduled = false, this.isPaused || this.isFinished || (this._tick(), this.isFinished || (n.delay(this._tickAndRepeat, [], this), this._tickScheduled = true));
-          }, s2.prototype._tick = function() {
+          }, s3.prototype.resume = function() {
+            return !!i.prototype.resume.call(this) && (!this._tickScheduled && this.dataIsReady && (this._tickScheduled = true, n3.delay(this._tickAndRepeat, [], this)), true);
+          }, s3.prototype._tickAndRepeat = function() {
+            this._tickScheduled = false, this.isPaused || this.isFinished || (this._tick(), this.isFinished || (n3.delay(this._tickAndRepeat, [], this), this._tickScheduled = true));
+          }, s3.prototype._tick = function() {
             if (this.isPaused || this.isFinished) return false;
-            var e2 = null, t2 = Math.min(this.max, this.index + 16384);
+            var e4 = null, t4 = Math.min(this.max, this.index + 16384);
             if (this.index >= this.max) return this.end();
             switch (this.type) {
               case "string":
-                e2 = this.data.substring(this.index, t2);
+                e4 = this.data.substring(this.index, t4);
                 break;
               case "uint8array":
-                e2 = this.data.subarray(this.index, t2);
+                e4 = this.data.subarray(this.index, t4);
                 break;
               case "array":
               case "nodebuffer":
-                e2 = this.data.slice(this.index, t2);
+                e4 = this.data.slice(this.index, t4);
             }
-            return this.index = t2, this.push({ data: e2, meta: { percent: this.max ? this.index / this.max * 100 : 0 } });
-          }, t.exports = s2;
-        }, { "../utils": 32, "./GenericWorker": 28 }], 28: [function(e, t, r) {
+            return this.index = t4, this.push({ data: e4, meta: { percent: this.max ? this.index / this.max * 100 : 0 } });
+          }, t3.exports = s3;
+        }, { "../utils": 32, "./GenericWorker": 28 }], 28: [function(e3, t3, r2) {
           "use strict";
-          function n(e2) {
-            this.name = e2 || "default", this.streamInfo = {}, this.generatedError = null, this.extraStreamInfo = {}, this.isPaused = true, this.isFinished = false, this.isLocked = false, this._listeners = { data: [], end: [], error: [] }, this.previous = null;
+          function n3(e4) {
+            this.name = e4 || "default", this.streamInfo = {}, this.generatedError = null, this.extraStreamInfo = {}, this.isPaused = true, this.isFinished = false, this.isLocked = false, this._listeners = { data: [], end: [], error: [] }, this.previous = null;
           }
-          n.prototype = { push: function(e2) {
-            this.emit("data", e2);
+          n3.prototype = { push: function(e4) {
+            this.emit("data", e4);
           }, end: function() {
             if (this.isFinished) return false;
             this.flush();
             try {
               this.emit("end"), this.cleanUp(), this.isFinished = true;
-            } catch (e2) {
-              this.emit("error", e2);
+            } catch (e4) {
+              this.emit("error", e4);
             }
             return true;
-          }, error: function(e2) {
-            return !this.isFinished && (this.isPaused ? this.generatedError = e2 : (this.isFinished = true, this.emit("error", e2), this.previous && this.previous.error(e2), this.cleanUp()), true);
-          }, on: function(e2, t2) {
-            return this._listeners[e2].push(t2), this;
+          }, error: function(e4) {
+            return !this.isFinished && (this.isPaused ? this.generatedError = e4 : (this.isFinished = true, this.emit("error", e4), this.previous && this.previous.error(e4), this.cleanUp()), true);
+          }, on: function(e4, t4) {
+            return this._listeners[e4].push(t4), this;
           }, cleanUp: function() {
             this.streamInfo = this.generatedError = this.extraStreamInfo = null, this._listeners = [];
-          }, emit: function(e2, t2) {
-            if (this._listeners[e2]) for (var r2 = 0; r2 < this._listeners[e2].length; r2++) this._listeners[e2][r2].call(this, t2);
-          }, pipe: function(e2) {
-            return e2.registerPrevious(this);
-          }, registerPrevious: function(e2) {
+          }, emit: function(e4, t4) {
+            if (this._listeners[e4]) for (var r3 = 0; r3 < this._listeners[e4].length; r3++) this._listeners[e4][r3].call(this, t4);
+          }, pipe: function(e4) {
+            return e4.registerPrevious(this);
+          }, registerPrevious: function(e4) {
             if (this.isLocked) throw new Error("The stream '" + this + "' has already been used.");
-            this.streamInfo = e2.streamInfo, this.mergeStreamInfo(), this.previous = e2;
-            var t2 = this;
-            return e2.on("data", function(e3) {
-              t2.processChunk(e3);
-            }), e2.on("end", function() {
-              t2.end();
-            }), e2.on("error", function(e3) {
-              t2.error(e3);
+            this.streamInfo = e4.streamInfo, this.mergeStreamInfo(), this.previous = e4;
+            var t4 = this;
+            return e4.on("data", function(e5) {
+              t4.processChunk(e5);
+            }), e4.on("end", function() {
+              t4.end();
+            }), e4.on("error", function(e5) {
+              t4.error(e5);
             }), this;
           }, pause: function() {
             return !this.isPaused && !this.isFinished && (this.isPaused = true, this.previous && this.previous.pause(), true);
           }, resume: function() {
             if (!this.isPaused || this.isFinished) return false;
-            var e2 = this.isPaused = false;
-            return this.generatedError && (this.error(this.generatedError), e2 = true), this.previous && this.previous.resume(), !e2;
+            var e4 = this.isPaused = false;
+            return this.generatedError && (this.error(this.generatedError), e4 = true), this.previous && this.previous.resume(), !e4;
           }, flush: function() {
-          }, processChunk: function(e2) {
-            this.push(e2);
-          }, withStreamInfo: function(e2, t2) {
-            return this.extraStreamInfo[e2] = t2, this.mergeStreamInfo(), this;
+          }, processChunk: function(e4) {
+            this.push(e4);
+          }, withStreamInfo: function(e4, t4) {
+            return this.extraStreamInfo[e4] = t4, this.mergeStreamInfo(), this;
           }, mergeStreamInfo: function() {
-            for (var e2 in this.extraStreamInfo) Object.prototype.hasOwnProperty.call(this.extraStreamInfo, e2) && (this.streamInfo[e2] = this.extraStreamInfo[e2]);
+            for (var e4 in this.extraStreamInfo) Object.prototype.hasOwnProperty.call(this.extraStreamInfo, e4) && (this.streamInfo[e4] = this.extraStreamInfo[e4]);
           }, lock: function() {
             if (this.isLocked) throw new Error("The stream '" + this + "' has already been used.");
             this.isLocked = true, this.previous && this.previous.lock();
           }, toString: function() {
-            var e2 = "Worker " + this.name;
-            return this.previous ? this.previous + " -> " + e2 : e2;
-          } }, t.exports = n;
-        }, {}], 29: [function(e, t, r) {
+            var e4 = "Worker " + this.name;
+            return this.previous ? this.previous + " -> " + e4 : e4;
+          } }, t3.exports = n3;
+        }, {}], 29: [function(e3, t3, r2) {
           "use strict";
-          var h = e("../utils"), i = e("./ConvertWorker"), s2 = e("./GenericWorker"), u2 = e("../base64"), n = e("../support"), a = e("../external"), o = null;
-          if (n.nodestream) try {
-            o = e("../nodejs/NodejsStreamOutputAdapter");
-          } catch (e2) {
+          var h = e3("../utils"), i = e3("./ConvertWorker"), s3 = e3("./GenericWorker"), u2 = e3("../base64"), n3 = e3("../support"), a = e3("../external"), o2 = null;
+          if (n3.nodestream) try {
+            o2 = e3("../nodejs/NodejsStreamOutputAdapter");
+          } catch (e4) {
           }
-          function l(e2, o2) {
-            return new a.Promise(function(t2, r2) {
-              var n2 = [], i2 = e2._internalType, s3 = e2._outputType, a2 = e2._mimeType;
-              e2.on("data", function(e3, t3) {
-                n2.push(e3), o2 && o2(t3);
-              }).on("error", function(e3) {
-                n2 = [], r2(e3);
+          function l2(e4, o3) {
+            return new a.Promise(function(t4, r3) {
+              var n4 = [], i2 = e4._internalType, s4 = e4._outputType, a2 = e4._mimeType;
+              e4.on("data", function(e5, t5) {
+                n4.push(e5), o3 && o3(t5);
+              }).on("error", function(e5) {
+                n4 = [], r3(e5);
               }).on("end", function() {
                 try {
-                  var e3 = (function(e4, t3, r3) {
-                    switch (e4) {
+                  var e5 = (function(e6, t5, r4) {
+                    switch (e6) {
                       case "blob":
-                        return h.newBlob(h.transformTo("arraybuffer", t3), r3);
+                        return h.newBlob(h.transformTo("arraybuffer", t5), r4);
                       case "base64":
-                        return u2.encode(t3);
+                        return u2.encode(t5);
                       default:
-                        return h.transformTo(e4, t3);
+                        return h.transformTo(e6, t5);
                     }
-                  })(s3, (function(e4, t3) {
-                    var r3, n3 = 0, i3 = null, s4 = 0;
-                    for (r3 = 0; r3 < t3.length; r3++) s4 += t3[r3].length;
-                    switch (e4) {
+                  })(s4, (function(e6, t5) {
+                    var r4, n5 = 0, i3 = null, s5 = 0;
+                    for (r4 = 0; r4 < t5.length; r4++) s5 += t5[r4].length;
+                    switch (e6) {
                       case "string":
-                        return t3.join("");
+                        return t5.join("");
                       case "array":
-                        return Array.prototype.concat.apply([], t3);
+                        return Array.prototype.concat.apply([], t5);
                       case "uint8array":
-                        for (i3 = new Uint8Array(s4), r3 = 0; r3 < t3.length; r3++) i3.set(t3[r3], n3), n3 += t3[r3].length;
+                        for (i3 = new Uint8Array(s5), r4 = 0; r4 < t5.length; r4++) i3.set(t5[r4], n5), n5 += t5[r4].length;
                         return i3;
                       case "nodebuffer":
-                        return Buffer.concat(t3);
+                        return Buffer.concat(t5);
                       default:
-                        throw new Error("concat : unsupported type '" + e4 + "'");
+                        throw new Error("concat : unsupported type '" + e6 + "'");
                     }
-                  })(i2, n2), a2);
-                  t2(e3);
-                } catch (e4) {
-                  r2(e4);
+                  })(i2, n4), a2);
+                  t4(e5);
+                } catch (e6) {
+                  r3(e6);
                 }
-                n2 = [];
+                n4 = [];
               }).resume();
             });
           }
-          function f2(e2, t2, r2) {
-            var n2 = t2;
-            switch (t2) {
+          function f3(e4, t4, r3) {
+            var n4 = t4;
+            switch (t4) {
               case "blob":
               case "arraybuffer":
-                n2 = "uint8array";
+                n4 = "uint8array";
                 break;
               case "base64":
-                n2 = "string";
+                n4 = "string";
             }
             try {
-              this._internalType = n2, this._outputType = t2, this._mimeType = r2, h.checkSupport(n2), this._worker = e2.pipe(new i(n2)), e2.lock();
-            } catch (e3) {
-              this._worker = new s2("error"), this._worker.error(e3);
+              this._internalType = n4, this._outputType = t4, this._mimeType = r3, h.checkSupport(n4), this._worker = e4.pipe(new i(n4)), e4.lock();
+            } catch (e5) {
+              this._worker = new s3("error"), this._worker.error(e5);
             }
           }
-          f2.prototype = { accumulate: function(e2) {
-            return l(this, e2);
-          }, on: function(e2, t2) {
-            var r2 = this;
-            return "data" === e2 ? this._worker.on(e2, function(e3) {
-              t2.call(r2, e3.data, e3.meta);
-            }) : this._worker.on(e2, function() {
-              h.delay(t2, arguments, r2);
+          f3.prototype = { accumulate: function(e4) {
+            return l2(this, e4);
+          }, on: function(e4, t4) {
+            var r3 = this;
+            return "data" === e4 ? this._worker.on(e4, function(e5) {
+              t4.call(r3, e5.data, e5.meta);
+            }) : this._worker.on(e4, function() {
+              h.delay(t4, arguments, r3);
             }), this;
           }, resume: function() {
             return h.delay(this._worker.resume, [], this._worker), this;
           }, pause: function() {
             return this._worker.pause(), this;
-          }, toNodejsStream: function(e2) {
+          }, toNodejsStream: function(e4) {
             if (h.checkSupport("nodestream"), "nodebuffer" !== this._outputType) throw new Error(this._outputType + " is not supported by this method");
-            return new o(this, { objectMode: "nodebuffer" !== this._outputType }, e2);
-          } }, t.exports = f2;
-        }, { "../base64": 1, "../external": 6, "../nodejs/NodejsStreamOutputAdapter": 13, "../support": 30, "../utils": 32, "./ConvertWorker": 24, "./GenericWorker": 28 }], 30: [function(e, t, r) {
+            return new o2(this, { objectMode: "nodebuffer" !== this._outputType }, e4);
+          } }, t3.exports = f3;
+        }, { "../base64": 1, "../external": 6, "../nodejs/NodejsStreamOutputAdapter": 13, "../support": 30, "../utils": 32, "./ConvertWorker": 24, "./GenericWorker": 28 }], 30: [function(e3, t3, r2) {
           "use strict";
-          if (r.base64 = true, r.array = true, r.string = true, r.arraybuffer = "undefined" != typeof ArrayBuffer && "undefined" != typeof Uint8Array, r.nodebuffer = "undefined" != typeof Buffer, r.uint8array = "undefined" != typeof Uint8Array, "undefined" == typeof ArrayBuffer) r.blob = false;
+          if (r2.base64 = true, r2.array = true, r2.string = true, r2.arraybuffer = "undefined" != typeof ArrayBuffer && "undefined" != typeof Uint8Array, r2.nodebuffer = "undefined" != typeof Buffer, r2.uint8array = "undefined" != typeof Uint8Array, "undefined" == typeof ArrayBuffer) r2.blob = false;
           else {
-            var n = new ArrayBuffer(0);
+            var n3 = new ArrayBuffer(0);
             try {
-              r.blob = 0 === new Blob([n], { type: "application/zip" }).size;
-            } catch (e2) {
+              r2.blob = 0 === new Blob([n3], { type: "application/zip" }).size;
+            } catch (e4) {
               try {
                 var i = new (self.BlobBuilder || self.WebKitBlobBuilder || self.MozBlobBuilder || self.MSBlobBuilder)();
-                i.append(n), r.blob = 0 === i.getBlob("application/zip").size;
-              } catch (e3) {
-                r.blob = false;
+                i.append(n3), r2.blob = 0 === i.getBlob("application/zip").size;
+              } catch (e5) {
+                r2.blob = false;
               }
             }
           }
           try {
-            r.nodestream = !!e("readable-stream").Readable;
-          } catch (e2) {
-            r.nodestream = false;
+            r2.nodestream = !!e3("readable-stream").Readable;
+          } catch (e4) {
+            r2.nodestream = false;
           }
-        }, { "readable-stream": 16 }], 31: [function(e, t, s2) {
+        }, { "readable-stream": 16 }], 31: [function(e3, t3, s3) {
           "use strict";
-          for (var o = e("./utils"), h = e("./support"), r = e("./nodejsUtils"), n = e("./stream/GenericWorker"), u2 = new Array(256), i = 0; i < 256; i++) u2[i] = 252 <= i ? 6 : 248 <= i ? 5 : 240 <= i ? 4 : 224 <= i ? 3 : 192 <= i ? 2 : 1;
+          for (var o2 = e3("./utils"), h = e3("./support"), r2 = e3("./nodejsUtils"), n3 = e3("./stream/GenericWorker"), u2 = new Array(256), i = 0; i < 256; i++) u2[i] = 252 <= i ? 6 : 248 <= i ? 5 : 240 <= i ? 4 : 224 <= i ? 3 : 192 <= i ? 2 : 1;
           u2[254] = u2[254] = 1;
           function a() {
-            n.call(this, "utf-8 decode"), this.leftOver = null;
+            n3.call(this, "utf-8 decode"), this.leftOver = null;
           }
-          function l() {
-            n.call(this, "utf-8 encode");
+          function l2() {
+            n3.call(this, "utf-8 encode");
           }
-          s2.utf8encode = function(e2) {
-            return h.nodebuffer ? r.newBufferFrom(e2, "utf-8") : (function(e3) {
-              var t2, r2, n2, i2, s3, a2 = e3.length, o2 = 0;
-              for (i2 = 0; i2 < a2; i2++) 55296 == (64512 & (r2 = e3.charCodeAt(i2))) && i2 + 1 < a2 && 56320 == (64512 & (n2 = e3.charCodeAt(i2 + 1))) && (r2 = 65536 + (r2 - 55296 << 10) + (n2 - 56320), i2++), o2 += r2 < 128 ? 1 : r2 < 2048 ? 2 : r2 < 65536 ? 3 : 4;
-              for (t2 = h.uint8array ? new Uint8Array(o2) : new Array(o2), i2 = s3 = 0; s3 < o2; i2++) 55296 == (64512 & (r2 = e3.charCodeAt(i2))) && i2 + 1 < a2 && 56320 == (64512 & (n2 = e3.charCodeAt(i2 + 1))) && (r2 = 65536 + (r2 - 55296 << 10) + (n2 - 56320), i2++), r2 < 128 ? t2[s3++] = r2 : (r2 < 2048 ? t2[s3++] = 192 | r2 >>> 6 : (r2 < 65536 ? t2[s3++] = 224 | r2 >>> 12 : (t2[s3++] = 240 | r2 >>> 18, t2[s3++] = 128 | r2 >>> 12 & 63), t2[s3++] = 128 | r2 >>> 6 & 63), t2[s3++] = 128 | 63 & r2);
-              return t2;
-            })(e2);
-          }, s2.utf8decode = function(e2) {
-            return h.nodebuffer ? o.transformTo("nodebuffer", e2).toString("utf-8") : (function(e3) {
-              var t2, r2, n2, i2, s3 = e3.length, a2 = new Array(2 * s3);
-              for (t2 = r2 = 0; t2 < s3; ) if ((n2 = e3[t2++]) < 128) a2[r2++] = n2;
-              else if (4 < (i2 = u2[n2])) a2[r2++] = 65533, t2 += i2 - 1;
+          s3.utf8encode = function(e4) {
+            return h.nodebuffer ? r2.newBufferFrom(e4, "utf-8") : (function(e5) {
+              var t4, r3, n4, i2, s4, a2 = e5.length, o3 = 0;
+              for (i2 = 0; i2 < a2; i2++) 55296 == (64512 & (r3 = e5.charCodeAt(i2))) && i2 + 1 < a2 && 56320 == (64512 & (n4 = e5.charCodeAt(i2 + 1))) && (r3 = 65536 + (r3 - 55296 << 10) + (n4 - 56320), i2++), o3 += r3 < 128 ? 1 : r3 < 2048 ? 2 : r3 < 65536 ? 3 : 4;
+              for (t4 = h.uint8array ? new Uint8Array(o3) : new Array(o3), i2 = s4 = 0; s4 < o3; i2++) 55296 == (64512 & (r3 = e5.charCodeAt(i2))) && i2 + 1 < a2 && 56320 == (64512 & (n4 = e5.charCodeAt(i2 + 1))) && (r3 = 65536 + (r3 - 55296 << 10) + (n4 - 56320), i2++), r3 < 128 ? t4[s4++] = r3 : (r3 < 2048 ? t4[s4++] = 192 | r3 >>> 6 : (r3 < 65536 ? t4[s4++] = 224 | r3 >>> 12 : (t4[s4++] = 240 | r3 >>> 18, t4[s4++] = 128 | r3 >>> 12 & 63), t4[s4++] = 128 | r3 >>> 6 & 63), t4[s4++] = 128 | 63 & r3);
+              return t4;
+            })(e4);
+          }, s3.utf8decode = function(e4) {
+            return h.nodebuffer ? o2.transformTo("nodebuffer", e4).toString("utf-8") : (function(e5) {
+              var t4, r3, n4, i2, s4 = e5.length, a2 = new Array(2 * s4);
+              for (t4 = r3 = 0; t4 < s4; ) if ((n4 = e5[t4++]) < 128) a2[r3++] = n4;
+              else if (4 < (i2 = u2[n4])) a2[r3++] = 65533, t4 += i2 - 1;
               else {
-                for (n2 &= 2 === i2 ? 31 : 3 === i2 ? 15 : 7; 1 < i2 && t2 < s3; ) n2 = n2 << 6 | 63 & e3[t2++], i2--;
-                1 < i2 ? a2[r2++] = 65533 : n2 < 65536 ? a2[r2++] = n2 : (n2 -= 65536, a2[r2++] = 55296 | n2 >> 10 & 1023, a2[r2++] = 56320 | 1023 & n2);
+                for (n4 &= 2 === i2 ? 31 : 3 === i2 ? 15 : 7; 1 < i2 && t4 < s4; ) n4 = n4 << 6 | 63 & e5[t4++], i2--;
+                1 < i2 ? a2[r3++] = 65533 : n4 < 65536 ? a2[r3++] = n4 : (n4 -= 65536, a2[r3++] = 55296 | n4 >> 10 & 1023, a2[r3++] = 56320 | 1023 & n4);
               }
-              return a2.length !== r2 && (a2.subarray ? a2 = a2.subarray(0, r2) : a2.length = r2), o.applyFromCharCode(a2);
-            })(e2 = o.transformTo(h.uint8array ? "uint8array" : "array", e2));
-          }, o.inherits(a, n), a.prototype.processChunk = function(e2) {
-            var t2 = o.transformTo(h.uint8array ? "uint8array" : "array", e2.data);
+              return a2.length !== r3 && (a2.subarray ? a2 = a2.subarray(0, r3) : a2.length = r3), o2.applyFromCharCode(a2);
+            })(e4 = o2.transformTo(h.uint8array ? "uint8array" : "array", e4));
+          }, o2.inherits(a, n3), a.prototype.processChunk = function(e4) {
+            var t4 = o2.transformTo(h.uint8array ? "uint8array" : "array", e4.data);
             if (this.leftOver && this.leftOver.length) {
               if (h.uint8array) {
-                var r2 = t2;
-                (t2 = new Uint8Array(r2.length + this.leftOver.length)).set(this.leftOver, 0), t2.set(r2, this.leftOver.length);
-              } else t2 = this.leftOver.concat(t2);
+                var r3 = t4;
+                (t4 = new Uint8Array(r3.length + this.leftOver.length)).set(this.leftOver, 0), t4.set(r3, this.leftOver.length);
+              } else t4 = this.leftOver.concat(t4);
               this.leftOver = null;
             }
-            var n2 = (function(e3, t3) {
-              var r3;
-              for ((t3 = t3 || e3.length) > e3.length && (t3 = e3.length), r3 = t3 - 1; 0 <= r3 && 128 == (192 & e3[r3]); ) r3--;
-              return r3 < 0 ? t3 : 0 === r3 ? t3 : r3 + u2[e3[r3]] > t3 ? r3 : t3;
-            })(t2), i2 = t2;
-            n2 !== t2.length && (h.uint8array ? (i2 = t2.subarray(0, n2), this.leftOver = t2.subarray(n2, t2.length)) : (i2 = t2.slice(0, n2), this.leftOver = t2.slice(n2, t2.length))), this.push({ data: s2.utf8decode(i2), meta: e2.meta });
+            var n4 = (function(e5, t5) {
+              var r4;
+              for ((t5 = t5 || e5.length) > e5.length && (t5 = e5.length), r4 = t5 - 1; 0 <= r4 && 128 == (192 & e5[r4]); ) r4--;
+              return r4 < 0 ? t5 : 0 === r4 ? t5 : r4 + u2[e5[r4]] > t5 ? r4 : t5;
+            })(t4), i2 = t4;
+            n4 !== t4.length && (h.uint8array ? (i2 = t4.subarray(0, n4), this.leftOver = t4.subarray(n4, t4.length)) : (i2 = t4.slice(0, n4), this.leftOver = t4.slice(n4, t4.length))), this.push({ data: s3.utf8decode(i2), meta: e4.meta });
           }, a.prototype.flush = function() {
-            this.leftOver && this.leftOver.length && (this.push({ data: s2.utf8decode(this.leftOver), meta: {} }), this.leftOver = null);
-          }, s2.Utf8DecodeWorker = a, o.inherits(l, n), l.prototype.processChunk = function(e2) {
-            this.push({ data: s2.utf8encode(e2.data), meta: e2.meta });
-          }, s2.Utf8EncodeWorker = l;
-        }, { "./nodejsUtils": 14, "./stream/GenericWorker": 28, "./support": 30, "./utils": 32 }], 32: [function(e, t, a) {
+            this.leftOver && this.leftOver.length && (this.push({ data: s3.utf8decode(this.leftOver), meta: {} }), this.leftOver = null);
+          }, s3.Utf8DecodeWorker = a, o2.inherits(l2, n3), l2.prototype.processChunk = function(e4) {
+            this.push({ data: s3.utf8encode(e4.data), meta: e4.meta });
+          }, s3.Utf8EncodeWorker = l2;
+        }, { "./nodejsUtils": 14, "./stream/GenericWorker": 28, "./support": 30, "./utils": 32 }], 32: [function(e3, t3, a) {
           "use strict";
-          var o = e("./support"), h = e("./base64"), r = e("./nodejsUtils"), u2 = e("./external");
-          function n(e2) {
-            return e2;
+          var o2 = e3("./support"), h = e3("./base64"), r2 = e3("./nodejsUtils"), u2 = e3("./external");
+          function n3(e4) {
+            return e4;
           }
-          function l(e2, t2) {
-            for (var r2 = 0; r2 < e2.length; ++r2) t2[r2] = 255 & e2.charCodeAt(r2);
-            return t2;
+          function l2(e4, t4) {
+            for (var r3 = 0; r3 < e4.length; ++r3) t4[r3] = 255 & e4.charCodeAt(r3);
+            return t4;
           }
-          e("setimmediate"), a.newBlob = function(t2, r2) {
+          e3("setimmediate"), a.newBlob = function(t4, r3) {
             a.checkSupport("blob");
             try {
-              return new Blob([t2], { type: r2 });
-            } catch (e2) {
+              return new Blob([t4], { type: r3 });
+            } catch (e4) {
               try {
-                var n2 = new (self.BlobBuilder || self.WebKitBlobBuilder || self.MozBlobBuilder || self.MSBlobBuilder)();
-                return n2.append(t2), n2.getBlob(r2);
-              } catch (e3) {
+                var n4 = new (self.BlobBuilder || self.WebKitBlobBuilder || self.MozBlobBuilder || self.MSBlobBuilder)();
+                return n4.append(t4), n4.getBlob(r3);
+              } catch (e5) {
                 throw new Error("Bug : can't construct the Blob.");
               }
             }
           };
-          var i = { stringifyByChunk: function(e2, t2, r2) {
-            var n2 = [], i2 = 0, s3 = e2.length;
-            if (s3 <= r2) return String.fromCharCode.apply(null, e2);
-            for (; i2 < s3; ) "array" === t2 || "nodebuffer" === t2 ? n2.push(String.fromCharCode.apply(null, e2.slice(i2, Math.min(i2 + r2, s3)))) : n2.push(String.fromCharCode.apply(null, e2.subarray(i2, Math.min(i2 + r2, s3)))), i2 += r2;
-            return n2.join("");
-          }, stringifyByChar: function(e2) {
-            for (var t2 = "", r2 = 0; r2 < e2.length; r2++) t2 += String.fromCharCode(e2[r2]);
-            return t2;
+          var i = { stringifyByChunk: function(e4, t4, r3) {
+            var n4 = [], i2 = 0, s4 = e4.length;
+            if (s4 <= r3) return String.fromCharCode.apply(null, e4);
+            for (; i2 < s4; ) "array" === t4 || "nodebuffer" === t4 ? n4.push(String.fromCharCode.apply(null, e4.slice(i2, Math.min(i2 + r3, s4)))) : n4.push(String.fromCharCode.apply(null, e4.subarray(i2, Math.min(i2 + r3, s4)))), i2 += r3;
+            return n4.join("");
+          }, stringifyByChar: function(e4) {
+            for (var t4 = "", r3 = 0; r3 < e4.length; r3++) t4 += String.fromCharCode(e4[r3]);
+            return t4;
           }, applyCanBeUsed: { uint8array: (function() {
             try {
-              return o.uint8array && 1 === String.fromCharCode.apply(null, new Uint8Array(1)).length;
-            } catch (e2) {
+              return o2.uint8array && 1 === String.fromCharCode.apply(null, new Uint8Array(1)).length;
+            } catch (e4) {
               return false;
             }
           })(), nodebuffer: (function() {
             try {
-              return o.nodebuffer && 1 === String.fromCharCode.apply(null, r.allocBuffer(1)).length;
-            } catch (e2) {
+              return o2.nodebuffer && 1 === String.fromCharCode.apply(null, r2.allocBuffer(1)).length;
+            } catch (e4) {
               return false;
             }
           })() } };
-          function s2(e2) {
-            var t2 = 65536, r2 = a.getTypeOf(e2), n2 = true;
-            if ("uint8array" === r2 ? n2 = i.applyCanBeUsed.uint8array : "nodebuffer" === r2 && (n2 = i.applyCanBeUsed.nodebuffer), n2) for (; 1 < t2; ) try {
-              return i.stringifyByChunk(e2, r2, t2);
-            } catch (e3) {
-              t2 = Math.floor(t2 / 2);
+          function s3(e4) {
+            var t4 = 65536, r3 = a.getTypeOf(e4), n4 = true;
+            if ("uint8array" === r3 ? n4 = i.applyCanBeUsed.uint8array : "nodebuffer" === r3 && (n4 = i.applyCanBeUsed.nodebuffer), n4) for (; 1 < t4; ) try {
+              return i.stringifyByChunk(e4, r3, t4);
+            } catch (e5) {
+              t4 = Math.floor(t4 / 2);
             }
-            return i.stringifyByChar(e2);
+            return i.stringifyByChar(e4);
           }
-          function f2(e2, t2) {
-            for (var r2 = 0; r2 < e2.length; r2++) t2[r2] = e2[r2];
-            return t2;
+          function f3(e4, t4) {
+            for (var r3 = 0; r3 < e4.length; r3++) t4[r3] = e4[r3];
+            return t4;
           }
-          a.applyFromCharCode = s2;
+          a.applyFromCharCode = s3;
           var c = {};
-          c.string = { string: n, array: function(e2) {
-            return l(e2, new Array(e2.length));
-          }, arraybuffer: function(e2) {
-            return c.string.uint8array(e2).buffer;
-          }, uint8array: function(e2) {
-            return l(e2, new Uint8Array(e2.length));
-          }, nodebuffer: function(e2) {
-            return l(e2, r.allocBuffer(e2.length));
-          } }, c.array = { string: s2, array: n, arraybuffer: function(e2) {
-            return new Uint8Array(e2).buffer;
-          }, uint8array: function(e2) {
-            return new Uint8Array(e2);
-          }, nodebuffer: function(e2) {
-            return r.newBufferFrom(e2);
-          } }, c.arraybuffer = { string: function(e2) {
-            return s2(new Uint8Array(e2));
-          }, array: function(e2) {
-            return f2(new Uint8Array(e2), new Array(e2.byteLength));
-          }, arraybuffer: n, uint8array: function(e2) {
-            return new Uint8Array(e2);
-          }, nodebuffer: function(e2) {
-            return r.newBufferFrom(new Uint8Array(e2));
-          } }, c.uint8array = { string: s2, array: function(e2) {
-            return f2(e2, new Array(e2.length));
-          }, arraybuffer: function(e2) {
-            return e2.buffer;
-          }, uint8array: n, nodebuffer: function(e2) {
-            return r.newBufferFrom(e2);
-          } }, c.nodebuffer = { string: s2, array: function(e2) {
-            return f2(e2, new Array(e2.length));
-          }, arraybuffer: function(e2) {
-            return c.nodebuffer.uint8array(e2).buffer;
-          }, uint8array: function(e2) {
-            return f2(e2, new Uint8Array(e2.length));
-          }, nodebuffer: n }, a.transformTo = function(e2, t2) {
-            if (t2 = t2 || "", !e2) return t2;
-            a.checkSupport(e2);
-            var r2 = a.getTypeOf(t2);
-            return c[r2][e2](t2);
-          }, a.resolve = function(e2) {
-            for (var t2 = e2.split("/"), r2 = [], n2 = 0; n2 < t2.length; n2++) {
-              var i2 = t2[n2];
-              "." === i2 || "" === i2 && 0 !== n2 && n2 !== t2.length - 1 || (".." === i2 ? r2.pop() : r2.push(i2));
+          c.string = { string: n3, array: function(e4) {
+            return l2(e4, new Array(e4.length));
+          }, arraybuffer: function(e4) {
+            return c.string.uint8array(e4).buffer;
+          }, uint8array: function(e4) {
+            return l2(e4, new Uint8Array(e4.length));
+          }, nodebuffer: function(e4) {
+            return l2(e4, r2.allocBuffer(e4.length));
+          } }, c.array = { string: s3, array: n3, arraybuffer: function(e4) {
+            return new Uint8Array(e4).buffer;
+          }, uint8array: function(e4) {
+            return new Uint8Array(e4);
+          }, nodebuffer: function(e4) {
+            return r2.newBufferFrom(e4);
+          } }, c.arraybuffer = { string: function(e4) {
+            return s3(new Uint8Array(e4));
+          }, array: function(e4) {
+            return f3(new Uint8Array(e4), new Array(e4.byteLength));
+          }, arraybuffer: n3, uint8array: function(e4) {
+            return new Uint8Array(e4);
+          }, nodebuffer: function(e4) {
+            return r2.newBufferFrom(new Uint8Array(e4));
+          } }, c.uint8array = { string: s3, array: function(e4) {
+            return f3(e4, new Array(e4.length));
+          }, arraybuffer: function(e4) {
+            return e4.buffer;
+          }, uint8array: n3, nodebuffer: function(e4) {
+            return r2.newBufferFrom(e4);
+          } }, c.nodebuffer = { string: s3, array: function(e4) {
+            return f3(e4, new Array(e4.length));
+          }, arraybuffer: function(e4) {
+            return c.nodebuffer.uint8array(e4).buffer;
+          }, uint8array: function(e4) {
+            return f3(e4, new Uint8Array(e4.length));
+          }, nodebuffer: n3 }, a.transformTo = function(e4, t4) {
+            if (t4 = t4 || "", !e4) return t4;
+            a.checkSupport(e4);
+            var r3 = a.getTypeOf(t4);
+            return c[r3][e4](t4);
+          }, a.resolve = function(e4) {
+            for (var t4 = e4.split("/"), r3 = [], n4 = 0; n4 < t4.length; n4++) {
+              var i2 = t4[n4];
+              "." === i2 || "" === i2 && 0 !== n4 && n4 !== t4.length - 1 || (".." === i2 ? r3.pop() : r3.push(i2));
             }
-            return r2.join("/");
-          }, a.getTypeOf = function(e2) {
-            return "string" == typeof e2 ? "string" : "[object Array]" === Object.prototype.toString.call(e2) ? "array" : o.nodebuffer && r.isBuffer(e2) ? "nodebuffer" : o.uint8array && e2 instanceof Uint8Array ? "uint8array" : o.arraybuffer && e2 instanceof ArrayBuffer ? "arraybuffer" : void 0;
-          }, a.checkSupport = function(e2) {
-            if (!o[e2.toLowerCase()]) throw new Error(e2 + " is not supported by this platform");
-          }, a.MAX_VALUE_16BITS = 65535, a.MAX_VALUE_32BITS = -1, a.pretty = function(e2) {
-            var t2, r2, n2 = "";
-            for (r2 = 0; r2 < (e2 || "").length; r2++) n2 += "\\x" + ((t2 = e2.charCodeAt(r2)) < 16 ? "0" : "") + t2.toString(16).toUpperCase();
-            return n2;
-          }, a.delay = function(e2, t2, r2) {
+            return r3.join("/");
+          }, a.getTypeOf = function(e4) {
+            return "string" == typeof e4 ? "string" : "[object Array]" === Object.prototype.toString.call(e4) ? "array" : o2.nodebuffer && r2.isBuffer(e4) ? "nodebuffer" : o2.uint8array && e4 instanceof Uint8Array ? "uint8array" : o2.arraybuffer && e4 instanceof ArrayBuffer ? "arraybuffer" : void 0;
+          }, a.checkSupport = function(e4) {
+            if (!o2[e4.toLowerCase()]) throw new Error(e4 + " is not supported by this platform");
+          }, a.MAX_VALUE_16BITS = 65535, a.MAX_VALUE_32BITS = -1, a.pretty = function(e4) {
+            var t4, r3, n4 = "";
+            for (r3 = 0; r3 < (e4 || "").length; r3++) n4 += "\\x" + ((t4 = e4.charCodeAt(r3)) < 16 ? "0" : "") + t4.toString(16).toUpperCase();
+            return n4;
+          }, a.delay = function(e4, t4, r3) {
             setImmediate(function() {
-              e2.apply(r2 || null, t2 || []);
+              e4.apply(r3 || null, t4 || []);
             });
-          }, a.inherits = function(e2, t2) {
-            function r2() {
+          }, a.inherits = function(e4, t4) {
+            function r3() {
             }
-            r2.prototype = t2.prototype, e2.prototype = new r2();
+            r3.prototype = t4.prototype, e4.prototype = new r3();
           }, a.extend = function() {
-            var e2, t2, r2 = {};
-            for (e2 = 0; e2 < arguments.length; e2++) for (t2 in arguments[e2]) Object.prototype.hasOwnProperty.call(arguments[e2], t2) && void 0 === r2[t2] && (r2[t2] = arguments[e2][t2]);
-            return r2;
-          }, a.prepareContent = function(r2, e2, n2, i2, s3) {
-            return u2.Promise.resolve(e2).then(function(n3) {
-              return o.blob && (n3 instanceof Blob || -1 !== ["[object File]", "[object Blob]"].indexOf(Object.prototype.toString.call(n3))) && "undefined" != typeof FileReader ? new u2.Promise(function(t2, r3) {
-                var e3 = new FileReader();
-                e3.onload = function(e4) {
-                  t2(e4.target.result);
-                }, e3.onerror = function(e4) {
-                  r3(e4.target.error);
-                }, e3.readAsArrayBuffer(n3);
-              }) : n3;
-            }).then(function(e3) {
-              var t2 = a.getTypeOf(e3);
-              return t2 ? ("arraybuffer" === t2 ? e3 = a.transformTo("uint8array", e3) : "string" === t2 && (s3 ? e3 = h.decode(e3) : n2 && true !== i2 && (e3 = (function(e4) {
-                return l(e4, o.uint8array ? new Uint8Array(e4.length) : new Array(e4.length));
-              })(e3))), e3) : u2.Promise.reject(new Error("Can't read the data of '" + r2 + "'. Is it in a supported JavaScript type (String, Blob, ArrayBuffer, etc) ?"));
+            var e4, t4, r3 = {};
+            for (e4 = 0; e4 < arguments.length; e4++) for (t4 in arguments[e4]) Object.prototype.hasOwnProperty.call(arguments[e4], t4) && void 0 === r3[t4] && (r3[t4] = arguments[e4][t4]);
+            return r3;
+          }, a.prepareContent = function(r3, e4, n4, i2, s4) {
+            return u2.Promise.resolve(e4).then(function(n5) {
+              return o2.blob && (n5 instanceof Blob || -1 !== ["[object File]", "[object Blob]"].indexOf(Object.prototype.toString.call(n5))) && "undefined" != typeof FileReader ? new u2.Promise(function(t4, r4) {
+                var e5 = new FileReader();
+                e5.onload = function(e6) {
+                  t4(e6.target.result);
+                }, e5.onerror = function(e6) {
+                  r4(e6.target.error);
+                }, e5.readAsArrayBuffer(n5);
+              }) : n5;
+            }).then(function(e5) {
+              var t4 = a.getTypeOf(e5);
+              return t4 ? ("arraybuffer" === t4 ? e5 = a.transformTo("uint8array", e5) : "string" === t4 && (s4 ? e5 = h.decode(e5) : n4 && true !== i2 && (e5 = (function(e6) {
+                return l2(e6, o2.uint8array ? new Uint8Array(e6.length) : new Array(e6.length));
+              })(e5))), e5) : u2.Promise.reject(new Error("Can't read the data of '" + r3 + "'. Is it in a supported JavaScript type (String, Blob, ArrayBuffer, etc) ?"));
             });
           };
-        }, { "./base64": 1, "./external": 6, "./nodejsUtils": 14, "./support": 30, setimmediate: 54 }], 33: [function(e, t, r) {
+        }, { "./base64": 1, "./external": 6, "./nodejsUtils": 14, "./support": 30, setimmediate: 54 }], 33: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./reader/readerFor"), i = e("./utils"), s2 = e("./signature"), a = e("./zipEntry"), o = e("./support");
-          function h(e2) {
-            this.files = [], this.loadOptions = e2;
+          var n3 = e3("./reader/readerFor"), i = e3("./utils"), s3 = e3("./signature"), a = e3("./zipEntry"), o2 = e3("./support");
+          function h(e4) {
+            this.files = [], this.loadOptions = e4;
           }
-          h.prototype = { checkSignature: function(e2) {
-            if (!this.reader.readAndCheckSignature(e2)) {
+          h.prototype = { checkSignature: function(e4) {
+            if (!this.reader.readAndCheckSignature(e4)) {
               this.reader.index -= 4;
-              var t2 = this.reader.readString(4);
-              throw new Error("Corrupted zip or bug: unexpected signature (" + i.pretty(t2) + ", expected " + i.pretty(e2) + ")");
+              var t4 = this.reader.readString(4);
+              throw new Error("Corrupted zip or bug: unexpected signature (" + i.pretty(t4) + ", expected " + i.pretty(e4) + ")");
             }
-          }, isSignature: function(e2, t2) {
-            var r2 = this.reader.index;
-            this.reader.setIndex(e2);
-            var n2 = this.reader.readString(4) === t2;
-            return this.reader.setIndex(r2), n2;
+          }, isSignature: function(e4, t4) {
+            var r3 = this.reader.index;
+            this.reader.setIndex(e4);
+            var n4 = this.reader.readString(4) === t4;
+            return this.reader.setIndex(r3), n4;
           }, readBlockEndOfCentral: function() {
             this.diskNumber = this.reader.readInt(2), this.diskWithCentralDirStart = this.reader.readInt(2), this.centralDirRecordsOnThisDisk = this.reader.readInt(2), this.centralDirRecords = this.reader.readInt(2), this.centralDirSize = this.reader.readInt(4), this.centralDirOffset = this.reader.readInt(4), this.zipCommentLength = this.reader.readInt(2);
-            var e2 = this.reader.readData(this.zipCommentLength), t2 = o.uint8array ? "uint8array" : "array", r2 = i.transformTo(t2, e2);
-            this.zipComment = this.loadOptions.decodeFileName(r2);
+            var e4 = this.reader.readData(this.zipCommentLength), t4 = o2.uint8array ? "uint8array" : "array", r3 = i.transformTo(t4, e4);
+            this.zipComment = this.loadOptions.decodeFileName(r3);
           }, readBlockZip64EndOfCentral: function() {
             this.zip64EndOfCentralSize = this.reader.readInt(8), this.reader.skip(4), this.diskNumber = this.reader.readInt(4), this.diskWithCentralDirStart = this.reader.readInt(4), this.centralDirRecordsOnThisDisk = this.reader.readInt(8), this.centralDirRecords = this.reader.readInt(8), this.centralDirSize = this.reader.readInt(8), this.centralDirOffset = this.reader.readInt(8), this.zip64ExtensibleData = {};
-            for (var e2, t2, r2, n2 = this.zip64EndOfCentralSize - 44; 0 < n2; ) e2 = this.reader.readInt(2), t2 = this.reader.readInt(4), r2 = this.reader.readData(t2), this.zip64ExtensibleData[e2] = { id: e2, length: t2, value: r2 };
+            for (var e4, t4, r3, n4 = this.zip64EndOfCentralSize - 44; 0 < n4; ) e4 = this.reader.readInt(2), t4 = this.reader.readInt(4), r3 = this.reader.readData(t4), this.zip64ExtensibleData[e4] = { id: e4, length: t4, value: r3 };
           }, readBlockZip64EndOfCentralLocator: function() {
             if (this.diskWithZip64CentralDirStart = this.reader.readInt(4), this.relativeOffsetEndOfZip64CentralDir = this.reader.readInt(8), this.disksCount = this.reader.readInt(4), 1 < this.disksCount) throw new Error("Multi-volumes zip are not supported");
           }, readLocalFiles: function() {
-            var e2, t2;
-            for (e2 = 0; e2 < this.files.length; e2++) t2 = this.files[e2], this.reader.setIndex(t2.localHeaderOffset), this.checkSignature(s2.LOCAL_FILE_HEADER), t2.readLocalPart(this.reader), t2.handleUTF8(), t2.processAttributes();
+            var e4, t4;
+            for (e4 = 0; e4 < this.files.length; e4++) t4 = this.files[e4], this.reader.setIndex(t4.localHeaderOffset), this.checkSignature(s3.LOCAL_FILE_HEADER), t4.readLocalPart(this.reader), t4.handleUTF8(), t4.processAttributes();
           }, readCentralDir: function() {
-            var e2;
-            for (this.reader.setIndex(this.centralDirOffset); this.reader.readAndCheckSignature(s2.CENTRAL_FILE_HEADER); ) (e2 = new a({ zip64: this.zip64 }, this.loadOptions)).readCentralPart(this.reader), this.files.push(e2);
+            var e4;
+            for (this.reader.setIndex(this.centralDirOffset); this.reader.readAndCheckSignature(s3.CENTRAL_FILE_HEADER); ) (e4 = new a({ zip64: this.zip64 }, this.loadOptions)).readCentralPart(this.reader), this.files.push(e4);
             if (this.centralDirRecords !== this.files.length && 0 !== this.centralDirRecords && 0 === this.files.length) throw new Error("Corrupted zip or bug: expected " + this.centralDirRecords + " records in central dir, got " + this.files.length);
           }, readEndOfCentral: function() {
-            var e2 = this.reader.lastIndexOfSignature(s2.CENTRAL_DIRECTORY_END);
-            if (e2 < 0) throw !this.isSignature(0, s2.LOCAL_FILE_HEADER) ? new Error("Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html") : new Error("Corrupted zip: can't find end of central directory");
-            this.reader.setIndex(e2);
-            var t2 = e2;
-            if (this.checkSignature(s2.CENTRAL_DIRECTORY_END), this.readBlockEndOfCentral(), this.diskNumber === i.MAX_VALUE_16BITS || this.diskWithCentralDirStart === i.MAX_VALUE_16BITS || this.centralDirRecordsOnThisDisk === i.MAX_VALUE_16BITS || this.centralDirRecords === i.MAX_VALUE_16BITS || this.centralDirSize === i.MAX_VALUE_32BITS || this.centralDirOffset === i.MAX_VALUE_32BITS) {
-              if (this.zip64 = true, (e2 = this.reader.lastIndexOfSignature(s2.ZIP64_CENTRAL_DIRECTORY_LOCATOR)) < 0) throw new Error("Corrupted zip: can't find the ZIP64 end of central directory locator");
-              if (this.reader.setIndex(e2), this.checkSignature(s2.ZIP64_CENTRAL_DIRECTORY_LOCATOR), this.readBlockZip64EndOfCentralLocator(), !this.isSignature(this.relativeOffsetEndOfZip64CentralDir, s2.ZIP64_CENTRAL_DIRECTORY_END) && (this.relativeOffsetEndOfZip64CentralDir = this.reader.lastIndexOfSignature(s2.ZIP64_CENTRAL_DIRECTORY_END), this.relativeOffsetEndOfZip64CentralDir < 0)) throw new Error("Corrupted zip: can't find the ZIP64 end of central directory");
-              this.reader.setIndex(this.relativeOffsetEndOfZip64CentralDir), this.checkSignature(s2.ZIP64_CENTRAL_DIRECTORY_END), this.readBlockZip64EndOfCentral();
+            var e4 = this.reader.lastIndexOfSignature(s3.CENTRAL_DIRECTORY_END);
+            if (e4 < 0) throw !this.isSignature(0, s3.LOCAL_FILE_HEADER) ? new Error("Can't find end of central directory : is this a zip file ? If it is, see https://stuk.github.io/jszip/documentation/howto/read_zip.html") : new Error("Corrupted zip: can't find end of central directory");
+            this.reader.setIndex(e4);
+            var t4 = e4;
+            if (this.checkSignature(s3.CENTRAL_DIRECTORY_END), this.readBlockEndOfCentral(), this.diskNumber === i.MAX_VALUE_16BITS || this.diskWithCentralDirStart === i.MAX_VALUE_16BITS || this.centralDirRecordsOnThisDisk === i.MAX_VALUE_16BITS || this.centralDirRecords === i.MAX_VALUE_16BITS || this.centralDirSize === i.MAX_VALUE_32BITS || this.centralDirOffset === i.MAX_VALUE_32BITS) {
+              if (this.zip64 = true, (e4 = this.reader.lastIndexOfSignature(s3.ZIP64_CENTRAL_DIRECTORY_LOCATOR)) < 0) throw new Error("Corrupted zip: can't find the ZIP64 end of central directory locator");
+              if (this.reader.setIndex(e4), this.checkSignature(s3.ZIP64_CENTRAL_DIRECTORY_LOCATOR), this.readBlockZip64EndOfCentralLocator(), !this.isSignature(this.relativeOffsetEndOfZip64CentralDir, s3.ZIP64_CENTRAL_DIRECTORY_END) && (this.relativeOffsetEndOfZip64CentralDir = this.reader.lastIndexOfSignature(s3.ZIP64_CENTRAL_DIRECTORY_END), this.relativeOffsetEndOfZip64CentralDir < 0)) throw new Error("Corrupted zip: can't find the ZIP64 end of central directory");
+              this.reader.setIndex(this.relativeOffsetEndOfZip64CentralDir), this.checkSignature(s3.ZIP64_CENTRAL_DIRECTORY_END), this.readBlockZip64EndOfCentral();
             }
-            var r2 = this.centralDirOffset + this.centralDirSize;
-            this.zip64 && (r2 += 20, r2 += 12 + this.zip64EndOfCentralSize);
-            var n2 = t2 - r2;
-            if (0 < n2) this.isSignature(t2, s2.CENTRAL_FILE_HEADER) || (this.reader.zero = n2);
-            else if (n2 < 0) throw new Error("Corrupted zip: missing " + Math.abs(n2) + " bytes.");
-          }, prepareReader: function(e2) {
-            this.reader = n(e2);
-          }, load: function(e2) {
-            this.prepareReader(e2), this.readEndOfCentral(), this.readCentralDir(), this.readLocalFiles();
-          } }, t.exports = h;
-        }, { "./reader/readerFor": 22, "./signature": 23, "./support": 30, "./utils": 32, "./zipEntry": 34 }], 34: [function(e, t, r) {
+            var r3 = this.centralDirOffset + this.centralDirSize;
+            this.zip64 && (r3 += 20, r3 += 12 + this.zip64EndOfCentralSize);
+            var n4 = t4 - r3;
+            if (0 < n4) this.isSignature(t4, s3.CENTRAL_FILE_HEADER) || (this.reader.zero = n4);
+            else if (n4 < 0) throw new Error("Corrupted zip: missing " + Math.abs(n4) + " bytes.");
+          }, prepareReader: function(e4) {
+            this.reader = n3(e4);
+          }, load: function(e4) {
+            this.prepareReader(e4), this.readEndOfCentral(), this.readCentralDir(), this.readLocalFiles();
+          } }, t3.exports = h;
+        }, { "./reader/readerFor": 22, "./signature": 23, "./support": 30, "./utils": 32, "./zipEntry": 34 }], 34: [function(e3, t3, r2) {
           "use strict";
-          var n = e("./reader/readerFor"), s2 = e("./utils"), i = e("./compressedObject"), a = e("./crc32"), o = e("./utf8"), h = e("./compressions"), u2 = e("./support");
-          function l(e2, t2) {
-            this.options = e2, this.loadOptions = t2;
+          var n3 = e3("./reader/readerFor"), s3 = e3("./utils"), i = e3("./compressedObject"), a = e3("./crc32"), o2 = e3("./utf8"), h = e3("./compressions"), u2 = e3("./support");
+          function l2(e4, t4) {
+            this.options = e4, this.loadOptions = t4;
           }
-          l.prototype = { isEncrypted: function() {
+          l2.prototype = { isEncrypted: function() {
             return 1 == (1 & this.bitFlag);
           }, useUTF8: function() {
             return 2048 == (2048 & this.bitFlag);
-          }, readLocalPart: function(e2) {
-            var t2, r2;
-            if (e2.skip(22), this.fileNameLength = e2.readInt(2), r2 = e2.readInt(2), this.fileName = e2.readData(this.fileNameLength), e2.skip(r2), -1 === this.compressedSize || -1 === this.uncompressedSize) throw new Error("Bug or corrupted zip : didn't get enough information from the central directory (compressedSize === -1 || uncompressedSize === -1)");
-            if (null === (t2 = (function(e3) {
-              for (var t3 in h) if (Object.prototype.hasOwnProperty.call(h, t3) && h[t3].magic === e3) return h[t3];
+          }, readLocalPart: function(e4) {
+            var t4, r3;
+            if (e4.skip(22), this.fileNameLength = e4.readInt(2), r3 = e4.readInt(2), this.fileName = e4.readData(this.fileNameLength), e4.skip(r3), -1 === this.compressedSize || -1 === this.uncompressedSize) throw new Error("Bug or corrupted zip : didn't get enough information from the central directory (compressedSize === -1 || uncompressedSize === -1)");
+            if (null === (t4 = (function(e5) {
+              for (var t5 in h) if (Object.prototype.hasOwnProperty.call(h, t5) && h[t5].magic === e5) return h[t5];
               return null;
-            })(this.compressionMethod))) throw new Error("Corrupted zip : compression " + s2.pretty(this.compressionMethod) + " unknown (inner file : " + s2.transformTo("string", this.fileName) + ")");
-            this.decompressed = new i(this.compressedSize, this.uncompressedSize, this.crc32, t2, e2.readData(this.compressedSize));
-          }, readCentralPart: function(e2) {
-            this.versionMadeBy = e2.readInt(2), e2.skip(2), this.bitFlag = e2.readInt(2), this.compressionMethod = e2.readString(2), this.date = e2.readDate(), this.crc32 = e2.readInt(4), this.compressedSize = e2.readInt(4), this.uncompressedSize = e2.readInt(4);
-            var t2 = e2.readInt(2);
-            if (this.extraFieldsLength = e2.readInt(2), this.fileCommentLength = e2.readInt(2), this.diskNumberStart = e2.readInt(2), this.internalFileAttributes = e2.readInt(2), this.externalFileAttributes = e2.readInt(4), this.localHeaderOffset = e2.readInt(4), this.isEncrypted()) throw new Error("Encrypted zip are not supported");
-            e2.skip(t2), this.readExtraFields(e2), this.parseZIP64ExtraField(e2), this.fileComment = e2.readData(this.fileCommentLength);
+            })(this.compressionMethod))) throw new Error("Corrupted zip : compression " + s3.pretty(this.compressionMethod) + " unknown (inner file : " + s3.transformTo("string", this.fileName) + ")");
+            this.decompressed = new i(this.compressedSize, this.uncompressedSize, this.crc32, t4, e4.readData(this.compressedSize));
+          }, readCentralPart: function(e4) {
+            this.versionMadeBy = e4.readInt(2), e4.skip(2), this.bitFlag = e4.readInt(2), this.compressionMethod = e4.readString(2), this.date = e4.readDate(), this.crc32 = e4.readInt(4), this.compressedSize = e4.readInt(4), this.uncompressedSize = e4.readInt(4);
+            var t4 = e4.readInt(2);
+            if (this.extraFieldsLength = e4.readInt(2), this.fileCommentLength = e4.readInt(2), this.diskNumberStart = e4.readInt(2), this.internalFileAttributes = e4.readInt(2), this.externalFileAttributes = e4.readInt(4), this.localHeaderOffset = e4.readInt(4), this.isEncrypted()) throw new Error("Encrypted zip are not supported");
+            e4.skip(t4), this.readExtraFields(e4), this.parseZIP64ExtraField(e4), this.fileComment = e4.readData(this.fileCommentLength);
           }, processAttributes: function() {
             this.unixPermissions = null, this.dosPermissions = null;
-            var e2 = this.versionMadeBy >> 8;
-            this.dir = !!(16 & this.externalFileAttributes), 0 == e2 && (this.dosPermissions = 63 & this.externalFileAttributes), 3 == e2 && (this.unixPermissions = this.externalFileAttributes >> 16 & 65535), this.dir || "/" !== this.fileNameStr.slice(-1) || (this.dir = true);
+            var e4 = this.versionMadeBy >> 8;
+            this.dir = !!(16 & this.externalFileAttributes), 0 == e4 && (this.dosPermissions = 63 & this.externalFileAttributes), 3 == e4 && (this.unixPermissions = this.externalFileAttributes >> 16 & 65535), this.dir || "/" !== this.fileNameStr.slice(-1) || (this.dir = true);
           }, parseZIP64ExtraField: function() {
             if (this.extraFields[1]) {
-              var e2 = n(this.extraFields[1].value);
-              this.uncompressedSize === s2.MAX_VALUE_32BITS && (this.uncompressedSize = e2.readInt(8)), this.compressedSize === s2.MAX_VALUE_32BITS && (this.compressedSize = e2.readInt(8)), this.localHeaderOffset === s2.MAX_VALUE_32BITS && (this.localHeaderOffset = e2.readInt(8)), this.diskNumberStart === s2.MAX_VALUE_32BITS && (this.diskNumberStart = e2.readInt(4));
+              var e4 = n3(this.extraFields[1].value);
+              this.uncompressedSize === s3.MAX_VALUE_32BITS && (this.uncompressedSize = e4.readInt(8)), this.compressedSize === s3.MAX_VALUE_32BITS && (this.compressedSize = e4.readInt(8)), this.localHeaderOffset === s3.MAX_VALUE_32BITS && (this.localHeaderOffset = e4.readInt(8)), this.diskNumberStart === s3.MAX_VALUE_32BITS && (this.diskNumberStart = e4.readInt(4));
             }
-          }, readExtraFields: function(e2) {
-            var t2, r2, n2, i2 = e2.index + this.extraFieldsLength;
-            for (this.extraFields || (this.extraFields = {}); e2.index + 4 < i2; ) t2 = e2.readInt(2), r2 = e2.readInt(2), n2 = e2.readData(r2), this.extraFields[t2] = { id: t2, length: r2, value: n2 };
-            e2.setIndex(i2);
+          }, readExtraFields: function(e4) {
+            var t4, r3, n4, i2 = e4.index + this.extraFieldsLength;
+            for (this.extraFields || (this.extraFields = {}); e4.index + 4 < i2; ) t4 = e4.readInt(2), r3 = e4.readInt(2), n4 = e4.readData(r3), this.extraFields[t4] = { id: t4, length: r3, value: n4 };
+            e4.setIndex(i2);
           }, handleUTF8: function() {
-            var e2 = u2.uint8array ? "uint8array" : "array";
-            if (this.useUTF8()) this.fileNameStr = o.utf8decode(this.fileName), this.fileCommentStr = o.utf8decode(this.fileComment);
+            var e4 = u2.uint8array ? "uint8array" : "array";
+            if (this.useUTF8()) this.fileNameStr = o2.utf8decode(this.fileName), this.fileCommentStr = o2.utf8decode(this.fileComment);
             else {
-              var t2 = this.findExtraFieldUnicodePath();
-              if (null !== t2) this.fileNameStr = t2;
+              var t4 = this.findExtraFieldUnicodePath();
+              if (null !== t4) this.fileNameStr = t4;
               else {
-                var r2 = s2.transformTo(e2, this.fileName);
-                this.fileNameStr = this.loadOptions.decodeFileName(r2);
+                var r3 = s3.transformTo(e4, this.fileName);
+                this.fileNameStr = this.loadOptions.decodeFileName(r3);
               }
-              var n2 = this.findExtraFieldUnicodeComment();
-              if (null !== n2) this.fileCommentStr = n2;
+              var n4 = this.findExtraFieldUnicodeComment();
+              if (null !== n4) this.fileCommentStr = n4;
               else {
-                var i2 = s2.transformTo(e2, this.fileComment);
+                var i2 = s3.transformTo(e4, this.fileComment);
                 this.fileCommentStr = this.loadOptions.decodeFileName(i2);
               }
             }
           }, findExtraFieldUnicodePath: function() {
-            var e2 = this.extraFields[28789];
-            if (e2) {
-              var t2 = n(e2.value);
-              return 1 !== t2.readInt(1) ? null : a(this.fileName) !== t2.readInt(4) ? null : o.utf8decode(t2.readData(e2.length - 5));
+            var e4 = this.extraFields[28789];
+            if (e4) {
+              var t4 = n3(e4.value);
+              return 1 !== t4.readInt(1) ? null : a(this.fileName) !== t4.readInt(4) ? null : o2.utf8decode(t4.readData(e4.length - 5));
             }
             return null;
           }, findExtraFieldUnicodeComment: function() {
-            var e2 = this.extraFields[25461];
-            if (e2) {
-              var t2 = n(e2.value);
-              return 1 !== t2.readInt(1) ? null : a(this.fileComment) !== t2.readInt(4) ? null : o.utf8decode(t2.readData(e2.length - 5));
+            var e4 = this.extraFields[25461];
+            if (e4) {
+              var t4 = n3(e4.value);
+              return 1 !== t4.readInt(1) ? null : a(this.fileComment) !== t4.readInt(4) ? null : o2.utf8decode(t4.readData(e4.length - 5));
             }
             return null;
-          } }, t.exports = l;
-        }, { "./compressedObject": 2, "./compressions": 3, "./crc32": 4, "./reader/readerFor": 22, "./support": 30, "./utf8": 31, "./utils": 32 }], 35: [function(e, t, r) {
+          } }, t3.exports = l2;
+        }, { "./compressedObject": 2, "./compressions": 3, "./crc32": 4, "./reader/readerFor": 22, "./support": 30, "./utf8": 31, "./utils": 32 }], 35: [function(e3, t3, r2) {
           "use strict";
-          function n(e2, t2, r2) {
-            this.name = e2, this.dir = r2.dir, this.date = r2.date, this.comment = r2.comment, this.unixPermissions = r2.unixPermissions, this.dosPermissions = r2.dosPermissions, this._data = t2, this._dataBinary = r2.binary, this.options = { compression: r2.compression, compressionOptions: r2.compressionOptions };
+          function n3(e4, t4, r3) {
+            this.name = e4, this.dir = r3.dir, this.date = r3.date, this.comment = r3.comment, this.unixPermissions = r3.unixPermissions, this.dosPermissions = r3.dosPermissions, this._data = t4, this._dataBinary = r3.binary, this.options = { compression: r3.compression, compressionOptions: r3.compressionOptions };
           }
-          var s2 = e("./stream/StreamHelper"), i = e("./stream/DataWorker"), a = e("./utf8"), o = e("./compressedObject"), h = e("./stream/GenericWorker");
-          n.prototype = { internalStream: function(e2) {
-            var t2 = null, r2 = "string";
+          var s3 = e3("./stream/StreamHelper"), i = e3("./stream/DataWorker"), a = e3("./utf8"), o2 = e3("./compressedObject"), h = e3("./stream/GenericWorker");
+          n3.prototype = { internalStream: function(e4) {
+            var t4 = null, r3 = "string";
             try {
-              if (!e2) throw new Error("No output type specified.");
-              var n2 = "string" === (r2 = e2.toLowerCase()) || "text" === r2;
-              "binarystring" !== r2 && "text" !== r2 || (r2 = "string"), t2 = this._decompressWorker();
+              if (!e4) throw new Error("No output type specified.");
+              var n4 = "string" === (r3 = e4.toLowerCase()) || "text" === r3;
+              "binarystring" !== r3 && "text" !== r3 || (r3 = "string"), t4 = this._decompressWorker();
               var i2 = !this._dataBinary;
-              i2 && !n2 && (t2 = t2.pipe(new a.Utf8EncodeWorker())), !i2 && n2 && (t2 = t2.pipe(new a.Utf8DecodeWorker()));
-            } catch (e3) {
-              (t2 = new h("error")).error(e3);
+              i2 && !n4 && (t4 = t4.pipe(new a.Utf8EncodeWorker())), !i2 && n4 && (t4 = t4.pipe(new a.Utf8DecodeWorker()));
+            } catch (e5) {
+              (t4 = new h("error")).error(e5);
             }
-            return new s2(t2, r2, "");
-          }, async: function(e2, t2) {
-            return this.internalStream(e2).accumulate(t2);
-          }, nodeStream: function(e2, t2) {
-            return this.internalStream(e2 || "nodebuffer").toNodejsStream(t2);
-          }, _compressWorker: function(e2, t2) {
-            if (this._data instanceof o && this._data.compression.magic === e2.magic) return this._data.getCompressedWorker();
-            var r2 = this._decompressWorker();
-            return this._dataBinary || (r2 = r2.pipe(new a.Utf8EncodeWorker())), o.createWorkerFrom(r2, e2, t2);
+            return new s3(t4, r3, "");
+          }, async: function(e4, t4) {
+            return this.internalStream(e4).accumulate(t4);
+          }, nodeStream: function(e4, t4) {
+            return this.internalStream(e4 || "nodebuffer").toNodejsStream(t4);
+          }, _compressWorker: function(e4, t4) {
+            if (this._data instanceof o2 && this._data.compression.magic === e4.magic) return this._data.getCompressedWorker();
+            var r3 = this._decompressWorker();
+            return this._dataBinary || (r3 = r3.pipe(new a.Utf8EncodeWorker())), o2.createWorkerFrom(r3, e4, t4);
           }, _decompressWorker: function() {
-            return this._data instanceof o ? this._data.getContentWorker() : this._data instanceof h ? this._data : new i(this._data);
+            return this._data instanceof o2 ? this._data.getContentWorker() : this._data instanceof h ? this._data : new i(this._data);
           } };
-          for (var u2 = ["asText", "asBinary", "asNodeBuffer", "asUint8Array", "asArrayBuffer"], l = function() {
+          for (var u2 = ["asText", "asBinary", "asNodeBuffer", "asUint8Array", "asArrayBuffer"], l2 = function() {
             throw new Error("This method has been removed in JSZip 3.0, please check the upgrade guide.");
-          }, f2 = 0; f2 < u2.length; f2++) n.prototype[u2[f2]] = l;
-          t.exports = n;
-        }, { "./compressedObject": 2, "./stream/DataWorker": 27, "./stream/GenericWorker": 28, "./stream/StreamHelper": 29, "./utf8": 31 }], 36: [function(e, l, t) {
-          (function(t2) {
+          }, f3 = 0; f3 < u2.length; f3++) n3.prototype[u2[f3]] = l2;
+          t3.exports = n3;
+        }, { "./compressedObject": 2, "./stream/DataWorker": 27, "./stream/GenericWorker": 28, "./stream/StreamHelper": 29, "./utf8": 31 }], 36: [function(e3, l2, t3) {
+          (function(t4) {
             "use strict";
-            var r, n, e2 = t2.MutationObserver || t2.WebKitMutationObserver;
-            if (e2) {
-              var i = 0, s2 = new e2(u2), a = t2.document.createTextNode("");
-              s2.observe(a, { characterData: true }), r = function() {
+            var r2, n3, e4 = t4.MutationObserver || t4.WebKitMutationObserver;
+            if (e4) {
+              var i = 0, s3 = new e4(u2), a = t4.document.createTextNode("");
+              s3.observe(a, { characterData: true }), r2 = function() {
                 a.data = i = ++i % 2;
               };
-            } else if (t2.setImmediate || void 0 === t2.MessageChannel) r = "document" in t2 && "onreadystatechange" in t2.document.createElement("script") ? function() {
-              var e3 = t2.document.createElement("script");
-              e3.onreadystatechange = function() {
-                u2(), e3.onreadystatechange = null, e3.parentNode.removeChild(e3), e3 = null;
-              }, t2.document.documentElement.appendChild(e3);
+            } else if (t4.setImmediate || void 0 === t4.MessageChannel) r2 = "document" in t4 && "onreadystatechange" in t4.document.createElement("script") ? function() {
+              var e5 = t4.document.createElement("script");
+              e5.onreadystatechange = function() {
+                u2(), e5.onreadystatechange = null, e5.parentNode.removeChild(e5), e5 = null;
+              }, t4.document.documentElement.appendChild(e5);
             } : function() {
               setTimeout(u2, 0);
             };
             else {
-              var o = new t2.MessageChannel();
-              o.port1.onmessage = u2, r = function() {
-                o.port2.postMessage(0);
+              var o2 = new t4.MessageChannel();
+              o2.port1.onmessage = u2, r2 = function() {
+                o2.port2.postMessage(0);
               };
             }
             var h = [];
             function u2() {
-              var e3, t3;
-              n = true;
-              for (var r2 = h.length; r2; ) {
-                for (t3 = h, h = [], e3 = -1; ++e3 < r2; ) t3[e3]();
-                r2 = h.length;
+              var e5, t5;
+              n3 = true;
+              for (var r3 = h.length; r3; ) {
+                for (t5 = h, h = [], e5 = -1; ++e5 < r3; ) t5[e5]();
+                r3 = h.length;
               }
-              n = false;
+              n3 = false;
             }
-            l.exports = function(e3) {
-              1 !== h.push(e3) || n || r();
+            l2.exports = function(e5) {
+              1 !== h.push(e5) || n3 || r2();
             };
           }).call(this, "undefined" != typeof global ? global : "undefined" != typeof self ? self : "undefined" != typeof window ? window : {});
-        }, {}], 37: [function(e, t, r) {
+        }, {}], 37: [function(e3, t3, r2) {
           "use strict";
-          var i = e("immediate");
+          var i = e3("immediate");
           function u2() {
           }
-          var l = {}, s2 = ["REJECTED"], a = ["FULFILLED"], n = ["PENDING"];
-          function o(e2) {
-            if ("function" != typeof e2) throw new TypeError("resolver must be a function");
-            this.state = n, this.queue = [], this.outcome = void 0, e2 !== u2 && d(this, e2);
+          var l2 = {}, s3 = ["REJECTED"], a = ["FULFILLED"], n3 = ["PENDING"];
+          function o2(e4) {
+            if ("function" != typeof e4) throw new TypeError("resolver must be a function");
+            this.state = n3, this.queue = [], this.outcome = void 0, e4 !== u2 && d(this, e4);
           }
-          function h(e2, t2, r2) {
-            this.promise = e2, "function" == typeof t2 && (this.onFulfilled = t2, this.callFulfilled = this.otherCallFulfilled), "function" == typeof r2 && (this.onRejected = r2, this.callRejected = this.otherCallRejected);
+          function h(e4, t4, r3) {
+            this.promise = e4, "function" == typeof t4 && (this.onFulfilled = t4, this.callFulfilled = this.otherCallFulfilled), "function" == typeof r3 && (this.onRejected = r3, this.callRejected = this.otherCallRejected);
           }
-          function f2(t2, r2, n2) {
+          function f3(t4, r3, n4) {
             i(function() {
-              var e2;
+              var e4;
               try {
-                e2 = r2(n2);
-              } catch (e3) {
-                return l.reject(t2, e3);
+                e4 = r3(n4);
+              } catch (e5) {
+                return l2.reject(t4, e5);
               }
-              e2 === t2 ? l.reject(t2, new TypeError("Cannot resolve promise with itself")) : l.resolve(t2, e2);
+              e4 === t4 ? l2.reject(t4, new TypeError("Cannot resolve promise with itself")) : l2.resolve(t4, e4);
             });
           }
-          function c(e2) {
-            var t2 = e2 && e2.then;
-            if (e2 && ("object" == typeof e2 || "function" == typeof e2) && "function" == typeof t2) return function() {
-              t2.apply(e2, arguments);
+          function c(e4) {
+            var t4 = e4 && e4.then;
+            if (e4 && ("object" == typeof e4 || "function" == typeof e4) && "function" == typeof t4) return function() {
+              t4.apply(e4, arguments);
             };
           }
-          function d(t2, e2) {
-            var r2 = false;
-            function n2(e3) {
-              r2 || (r2 = true, l.reject(t2, e3));
+          function d(t4, e4) {
+            var r3 = false;
+            function n4(e5) {
+              r3 || (r3 = true, l2.reject(t4, e5));
             }
-            function i2(e3) {
-              r2 || (r2 = true, l.resolve(t2, e3));
+            function i2(e5) {
+              r3 || (r3 = true, l2.resolve(t4, e5));
             }
-            var s3 = p(function() {
-              e2(i2, n2);
+            var s4 = p2(function() {
+              e4(i2, n4);
             });
-            "error" === s3.status && n2(s3.value);
+            "error" === s4.status && n4(s4.value);
           }
-          function p(e2, t2) {
-            var r2 = {};
+          function p2(e4, t4) {
+            var r3 = {};
             try {
-              r2.value = e2(t2), r2.status = "success";
-            } catch (e3) {
-              r2.status = "error", r2.value = e3;
+              r3.value = e4(t4), r3.status = "success";
+            } catch (e5) {
+              r3.status = "error", r3.value = e5;
             }
-            return r2;
+            return r3;
           }
-          (t.exports = o).prototype.finally = function(t2) {
-            if ("function" != typeof t2) return this;
-            var r2 = this.constructor;
-            return this.then(function(e2) {
-              return r2.resolve(t2()).then(function() {
-                return e2;
+          (t3.exports = o2).prototype.finally = function(t4) {
+            if ("function" != typeof t4) return this;
+            var r3 = this.constructor;
+            return this.then(function(e4) {
+              return r3.resolve(t4()).then(function() {
+                return e4;
               });
-            }, function(e2) {
-              return r2.resolve(t2()).then(function() {
-                throw e2;
+            }, function(e4) {
+              return r3.resolve(t4()).then(function() {
+                throw e4;
               });
             });
-          }, o.prototype.catch = function(e2) {
-            return this.then(null, e2);
-          }, o.prototype.then = function(e2, t2) {
-            if ("function" != typeof e2 && this.state === a || "function" != typeof t2 && this.state === s2) return this;
-            var r2 = new this.constructor(u2);
-            this.state !== n ? f2(r2, this.state === a ? e2 : t2, this.outcome) : this.queue.push(new h(r2, e2, t2));
-            return r2;
-          }, h.prototype.callFulfilled = function(e2) {
-            l.resolve(this.promise, e2);
-          }, h.prototype.otherCallFulfilled = function(e2) {
-            f2(this.promise, this.onFulfilled, e2);
-          }, h.prototype.callRejected = function(e2) {
-            l.reject(this.promise, e2);
-          }, h.prototype.otherCallRejected = function(e2) {
-            f2(this.promise, this.onRejected, e2);
-          }, l.resolve = function(e2, t2) {
-            var r2 = p(c, t2);
-            if ("error" === r2.status) return l.reject(e2, r2.value);
-            var n2 = r2.value;
-            if (n2) d(e2, n2);
+          }, o2.prototype.catch = function(e4) {
+            return this.then(null, e4);
+          }, o2.prototype.then = function(e4, t4) {
+            if ("function" != typeof e4 && this.state === a || "function" != typeof t4 && this.state === s3) return this;
+            var r3 = new this.constructor(u2);
+            this.state !== n3 ? f3(r3, this.state === a ? e4 : t4, this.outcome) : this.queue.push(new h(r3, e4, t4));
+            return r3;
+          }, h.prototype.callFulfilled = function(e4) {
+            l2.resolve(this.promise, e4);
+          }, h.prototype.otherCallFulfilled = function(e4) {
+            f3(this.promise, this.onFulfilled, e4);
+          }, h.prototype.callRejected = function(e4) {
+            l2.reject(this.promise, e4);
+          }, h.prototype.otherCallRejected = function(e4) {
+            f3(this.promise, this.onRejected, e4);
+          }, l2.resolve = function(e4, t4) {
+            var r3 = p2(c, t4);
+            if ("error" === r3.status) return l2.reject(e4, r3.value);
+            var n4 = r3.value;
+            if (n4) d(e4, n4);
             else {
-              e2.state = a, e2.outcome = t2;
-              for (var i2 = -1, s3 = e2.queue.length; ++i2 < s3; ) e2.queue[i2].callFulfilled(t2);
+              e4.state = a, e4.outcome = t4;
+              for (var i2 = -1, s4 = e4.queue.length; ++i2 < s4; ) e4.queue[i2].callFulfilled(t4);
             }
-            return e2;
-          }, l.reject = function(e2, t2) {
-            e2.state = s2, e2.outcome = t2;
-            for (var r2 = -1, n2 = e2.queue.length; ++r2 < n2; ) e2.queue[r2].callRejected(t2);
-            return e2;
-          }, o.resolve = function(e2) {
-            if (e2 instanceof this) return e2;
-            return l.resolve(new this(u2), e2);
-          }, o.reject = function(e2) {
-            var t2 = new this(u2);
-            return l.reject(t2, e2);
-          }, o.all = function(e2) {
-            var r2 = this;
-            if ("[object Array]" !== Object.prototype.toString.call(e2)) return this.reject(new TypeError("must be an array"));
-            var n2 = e2.length, i2 = false;
-            if (!n2) return this.resolve([]);
-            var s3 = new Array(n2), a2 = 0, t2 = -1, o2 = new this(u2);
-            for (; ++t2 < n2; ) h2(e2[t2], t2);
-            return o2;
-            function h2(e3, t3) {
-              r2.resolve(e3).then(function(e4) {
-                s3[t3] = e4, ++a2 !== n2 || i2 || (i2 = true, l.resolve(o2, s3));
-              }, function(e4) {
-                i2 || (i2 = true, l.reject(o2, e4));
+            return e4;
+          }, l2.reject = function(e4, t4) {
+            e4.state = s3, e4.outcome = t4;
+            for (var r3 = -1, n4 = e4.queue.length; ++r3 < n4; ) e4.queue[r3].callRejected(t4);
+            return e4;
+          }, o2.resolve = function(e4) {
+            if (e4 instanceof this) return e4;
+            return l2.resolve(new this(u2), e4);
+          }, o2.reject = function(e4) {
+            var t4 = new this(u2);
+            return l2.reject(t4, e4);
+          }, o2.all = function(e4) {
+            var r3 = this;
+            if ("[object Array]" !== Object.prototype.toString.call(e4)) return this.reject(new TypeError("must be an array"));
+            var n4 = e4.length, i2 = false;
+            if (!n4) return this.resolve([]);
+            var s4 = new Array(n4), a2 = 0, t4 = -1, o3 = new this(u2);
+            for (; ++t4 < n4; ) h2(e4[t4], t4);
+            return o3;
+            function h2(e5, t5) {
+              r3.resolve(e5).then(function(e6) {
+                s4[t5] = e6, ++a2 !== n4 || i2 || (i2 = true, l2.resolve(o3, s4));
+              }, function(e6) {
+                i2 || (i2 = true, l2.reject(o3, e6));
               });
             }
-          }, o.race = function(e2) {
-            var t2 = this;
-            if ("[object Array]" !== Object.prototype.toString.call(e2)) return this.reject(new TypeError("must be an array"));
-            var r2 = e2.length, n2 = false;
-            if (!r2) return this.resolve([]);
-            var i2 = -1, s3 = new this(u2);
-            for (; ++i2 < r2; ) a2 = e2[i2], t2.resolve(a2).then(function(e3) {
-              n2 || (n2 = true, l.resolve(s3, e3));
-            }, function(e3) {
-              n2 || (n2 = true, l.reject(s3, e3));
+          }, o2.race = function(e4) {
+            var t4 = this;
+            if ("[object Array]" !== Object.prototype.toString.call(e4)) return this.reject(new TypeError("must be an array"));
+            var r3 = e4.length, n4 = false;
+            if (!r3) return this.resolve([]);
+            var i2 = -1, s4 = new this(u2);
+            for (; ++i2 < r3; ) a2 = e4[i2], t4.resolve(a2).then(function(e5) {
+              n4 || (n4 = true, l2.resolve(s4, e5));
+            }, function(e5) {
+              n4 || (n4 = true, l2.reject(s4, e5));
             });
             var a2;
-            return s3;
+            return s4;
           };
-        }, { immediate: 36 }], 38: [function(e, t, r) {
+        }, { immediate: 36 }], 38: [function(e3, t3, r2) {
           "use strict";
-          var n = {};
-          (0, e("./lib/utils/common").assign)(n, e("./lib/deflate"), e("./lib/inflate"), e("./lib/zlib/constants")), t.exports = n;
-        }, { "./lib/deflate": 39, "./lib/inflate": 40, "./lib/utils/common": 41, "./lib/zlib/constants": 44 }], 39: [function(e, t, r) {
+          var n3 = {};
+          (0, e3("./lib/utils/common").assign)(n3, e3("./lib/deflate"), e3("./lib/inflate"), e3("./lib/zlib/constants")), t3.exports = n3;
+        }, { "./lib/deflate": 39, "./lib/inflate": 40, "./lib/utils/common": 41, "./lib/zlib/constants": 44 }], 39: [function(e3, t3, r2) {
           "use strict";
-          var a = e("./zlib/deflate"), o = e("./utils/common"), h = e("./utils/strings"), i = e("./zlib/messages"), s2 = e("./zlib/zstream"), u2 = Object.prototype.toString, l = 0, f2 = -1, c = 0, d = 8;
-          function p(e2) {
-            if (!(this instanceof p)) return new p(e2);
-            this.options = o.assign({ level: f2, method: d, chunkSize: 16384, windowBits: 15, memLevel: 8, strategy: c, to: "" }, e2 || {});
-            var t2 = this.options;
-            t2.raw && 0 < t2.windowBits ? t2.windowBits = -t2.windowBits : t2.gzip && 0 < t2.windowBits && t2.windowBits < 16 && (t2.windowBits += 16), this.err = 0, this.msg = "", this.ended = false, this.chunks = [], this.strm = new s2(), this.strm.avail_out = 0;
-            var r2 = a.deflateInit2(this.strm, t2.level, t2.method, t2.windowBits, t2.memLevel, t2.strategy);
-            if (r2 !== l) throw new Error(i[r2]);
-            if (t2.header && a.deflateSetHeader(this.strm, t2.header), t2.dictionary) {
-              var n2;
-              if (n2 = "string" == typeof t2.dictionary ? h.string2buf(t2.dictionary) : "[object ArrayBuffer]" === u2.call(t2.dictionary) ? new Uint8Array(t2.dictionary) : t2.dictionary, (r2 = a.deflateSetDictionary(this.strm, n2)) !== l) throw new Error(i[r2]);
+          var a = e3("./zlib/deflate"), o2 = e3("./utils/common"), h = e3("./utils/strings"), i = e3("./zlib/messages"), s3 = e3("./zlib/zstream"), u2 = Object.prototype.toString, l2 = 0, f3 = -1, c = 0, d = 8;
+          function p2(e4) {
+            if (!(this instanceof p2)) return new p2(e4);
+            this.options = o2.assign({ level: f3, method: d, chunkSize: 16384, windowBits: 15, memLevel: 8, strategy: c, to: "" }, e4 || {});
+            var t4 = this.options;
+            t4.raw && 0 < t4.windowBits ? t4.windowBits = -t4.windowBits : t4.gzip && 0 < t4.windowBits && t4.windowBits < 16 && (t4.windowBits += 16), this.err = 0, this.msg = "", this.ended = false, this.chunks = [], this.strm = new s3(), this.strm.avail_out = 0;
+            var r3 = a.deflateInit2(this.strm, t4.level, t4.method, t4.windowBits, t4.memLevel, t4.strategy);
+            if (r3 !== l2) throw new Error(i[r3]);
+            if (t4.header && a.deflateSetHeader(this.strm, t4.header), t4.dictionary) {
+              var n4;
+              if (n4 = "string" == typeof t4.dictionary ? h.string2buf(t4.dictionary) : "[object ArrayBuffer]" === u2.call(t4.dictionary) ? new Uint8Array(t4.dictionary) : t4.dictionary, (r3 = a.deflateSetDictionary(this.strm, n4)) !== l2) throw new Error(i[r3]);
               this._dict_set = true;
             }
           }
-          function n(e2, t2) {
-            var r2 = new p(t2);
-            if (r2.push(e2, true), r2.err) throw r2.msg || i[r2.err];
-            return r2.result;
+          function n3(e4, t4) {
+            var r3 = new p2(t4);
+            if (r3.push(e4, true), r3.err) throw r3.msg || i[r3.err];
+            return r3.result;
           }
-          p.prototype.push = function(e2, t2) {
-            var r2, n2, i2 = this.strm, s3 = this.options.chunkSize;
+          p2.prototype.push = function(e4, t4) {
+            var r3, n4, i2 = this.strm, s4 = this.options.chunkSize;
             if (this.ended) return false;
-            n2 = t2 === ~~t2 ? t2 : true === t2 ? 4 : 0, "string" == typeof e2 ? i2.input = h.string2buf(e2) : "[object ArrayBuffer]" === u2.call(e2) ? i2.input = new Uint8Array(e2) : i2.input = e2, i2.next_in = 0, i2.avail_in = i2.input.length;
+            n4 = t4 === ~~t4 ? t4 : true === t4 ? 4 : 0, "string" == typeof e4 ? i2.input = h.string2buf(e4) : "[object ArrayBuffer]" === u2.call(e4) ? i2.input = new Uint8Array(e4) : i2.input = e4, i2.next_in = 0, i2.avail_in = i2.input.length;
             do {
-              if (0 === i2.avail_out && (i2.output = new o.Buf8(s3), i2.next_out = 0, i2.avail_out = s3), 1 !== (r2 = a.deflate(i2, n2)) && r2 !== l) return this.onEnd(r2), !(this.ended = true);
-              0 !== i2.avail_out && (0 !== i2.avail_in || 4 !== n2 && 2 !== n2) || ("string" === this.options.to ? this.onData(h.buf2binstring(o.shrinkBuf(i2.output, i2.next_out))) : this.onData(o.shrinkBuf(i2.output, i2.next_out)));
-            } while ((0 < i2.avail_in || 0 === i2.avail_out) && 1 !== r2);
-            return 4 === n2 ? (r2 = a.deflateEnd(this.strm), this.onEnd(r2), this.ended = true, r2 === l) : 2 !== n2 || (this.onEnd(l), !(i2.avail_out = 0));
-          }, p.prototype.onData = function(e2) {
-            this.chunks.push(e2);
-          }, p.prototype.onEnd = function(e2) {
-            e2 === l && ("string" === this.options.to ? this.result = this.chunks.join("") : this.result = o.flattenChunks(this.chunks)), this.chunks = [], this.err = e2, this.msg = this.strm.msg;
-          }, r.Deflate = p, r.deflate = n, r.deflateRaw = function(e2, t2) {
-            return (t2 = t2 || {}).raw = true, n(e2, t2);
-          }, r.gzip = function(e2, t2) {
-            return (t2 = t2 || {}).gzip = true, n(e2, t2);
+              if (0 === i2.avail_out && (i2.output = new o2.Buf8(s4), i2.next_out = 0, i2.avail_out = s4), 1 !== (r3 = a.deflate(i2, n4)) && r3 !== l2) return this.onEnd(r3), !(this.ended = true);
+              0 !== i2.avail_out && (0 !== i2.avail_in || 4 !== n4 && 2 !== n4) || ("string" === this.options.to ? this.onData(h.buf2binstring(o2.shrinkBuf(i2.output, i2.next_out))) : this.onData(o2.shrinkBuf(i2.output, i2.next_out)));
+            } while ((0 < i2.avail_in || 0 === i2.avail_out) && 1 !== r3);
+            return 4 === n4 ? (r3 = a.deflateEnd(this.strm), this.onEnd(r3), this.ended = true, r3 === l2) : 2 !== n4 || (this.onEnd(l2), !(i2.avail_out = 0));
+          }, p2.prototype.onData = function(e4) {
+            this.chunks.push(e4);
+          }, p2.prototype.onEnd = function(e4) {
+            e4 === l2 && ("string" === this.options.to ? this.result = this.chunks.join("") : this.result = o2.flattenChunks(this.chunks)), this.chunks = [], this.err = e4, this.msg = this.strm.msg;
+          }, r2.Deflate = p2, r2.deflate = n3, r2.deflateRaw = function(e4, t4) {
+            return (t4 = t4 || {}).raw = true, n3(e4, t4);
+          }, r2.gzip = function(e4, t4) {
+            return (t4 = t4 || {}).gzip = true, n3(e4, t4);
           };
-        }, { "./utils/common": 41, "./utils/strings": 42, "./zlib/deflate": 46, "./zlib/messages": 51, "./zlib/zstream": 53 }], 40: [function(e, t, r) {
+        }, { "./utils/common": 41, "./utils/strings": 42, "./zlib/deflate": 46, "./zlib/messages": 51, "./zlib/zstream": 53 }], 40: [function(e3, t3, r2) {
           "use strict";
-          var c = e("./zlib/inflate"), d = e("./utils/common"), p = e("./utils/strings"), m = e("./zlib/constants"), n = e("./zlib/messages"), i = e("./zlib/zstream"), s2 = e("./zlib/gzheader"), _ = Object.prototype.toString;
-          function a(e2) {
-            if (!(this instanceof a)) return new a(e2);
-            this.options = d.assign({ chunkSize: 16384, windowBits: 0, to: "" }, e2 || {});
-            var t2 = this.options;
-            t2.raw && 0 <= t2.windowBits && t2.windowBits < 16 && (t2.windowBits = -t2.windowBits, 0 === t2.windowBits && (t2.windowBits = -15)), !(0 <= t2.windowBits && t2.windowBits < 16) || e2 && e2.windowBits || (t2.windowBits += 32), 15 < t2.windowBits && t2.windowBits < 48 && 0 == (15 & t2.windowBits) && (t2.windowBits |= 15), this.err = 0, this.msg = "", this.ended = false, this.chunks = [], this.strm = new i(), this.strm.avail_out = 0;
-            var r2 = c.inflateInit2(this.strm, t2.windowBits);
-            if (r2 !== m.Z_OK) throw new Error(n[r2]);
-            this.header = new s2(), c.inflateGetHeader(this.strm, this.header);
+          var c = e3("./zlib/inflate"), d = e3("./utils/common"), p2 = e3("./utils/strings"), m = e3("./zlib/constants"), n3 = e3("./zlib/messages"), i = e3("./zlib/zstream"), s3 = e3("./zlib/gzheader"), _ = Object.prototype.toString;
+          function a(e4) {
+            if (!(this instanceof a)) return new a(e4);
+            this.options = d.assign({ chunkSize: 16384, windowBits: 0, to: "" }, e4 || {});
+            var t4 = this.options;
+            t4.raw && 0 <= t4.windowBits && t4.windowBits < 16 && (t4.windowBits = -t4.windowBits, 0 === t4.windowBits && (t4.windowBits = -15)), !(0 <= t4.windowBits && t4.windowBits < 16) || e4 && e4.windowBits || (t4.windowBits += 32), 15 < t4.windowBits && t4.windowBits < 48 && 0 == (15 & t4.windowBits) && (t4.windowBits |= 15), this.err = 0, this.msg = "", this.ended = false, this.chunks = [], this.strm = new i(), this.strm.avail_out = 0;
+            var r3 = c.inflateInit2(this.strm, t4.windowBits);
+            if (r3 !== m.Z_OK) throw new Error(n3[r3]);
+            this.header = new s3(), c.inflateGetHeader(this.strm, this.header);
           }
-          function o(e2, t2) {
-            var r2 = new a(t2);
-            if (r2.push(e2, true), r2.err) throw r2.msg || n[r2.err];
-            return r2.result;
+          function o2(e4, t4) {
+            var r3 = new a(t4);
+            if (r3.push(e4, true), r3.err) throw r3.msg || n3[r3.err];
+            return r3.result;
           }
-          a.prototype.push = function(e2, t2) {
-            var r2, n2, i2, s3, a2, o2, h = this.strm, u2 = this.options.chunkSize, l = this.options.dictionary, f2 = false;
+          a.prototype.push = function(e4, t4) {
+            var r3, n4, i2, s4, a2, o3, h = this.strm, u2 = this.options.chunkSize, l2 = this.options.dictionary, f3 = false;
             if (this.ended) return false;
-            n2 = t2 === ~~t2 ? t2 : true === t2 ? m.Z_FINISH : m.Z_NO_FLUSH, "string" == typeof e2 ? h.input = p.binstring2buf(e2) : "[object ArrayBuffer]" === _.call(e2) ? h.input = new Uint8Array(e2) : h.input = e2, h.next_in = 0, h.avail_in = h.input.length;
+            n4 = t4 === ~~t4 ? t4 : true === t4 ? m.Z_FINISH : m.Z_NO_FLUSH, "string" == typeof e4 ? h.input = p2.binstring2buf(e4) : "[object ArrayBuffer]" === _.call(e4) ? h.input = new Uint8Array(e4) : h.input = e4, h.next_in = 0, h.avail_in = h.input.length;
             do {
-              if (0 === h.avail_out && (h.output = new d.Buf8(u2), h.next_out = 0, h.avail_out = u2), (r2 = c.inflate(h, m.Z_NO_FLUSH)) === m.Z_NEED_DICT && l && (o2 = "string" == typeof l ? p.string2buf(l) : "[object ArrayBuffer]" === _.call(l) ? new Uint8Array(l) : l, r2 = c.inflateSetDictionary(this.strm, o2)), r2 === m.Z_BUF_ERROR && true === f2 && (r2 = m.Z_OK, f2 = false), r2 !== m.Z_STREAM_END && r2 !== m.Z_OK) return this.onEnd(r2), !(this.ended = true);
-              h.next_out && (0 !== h.avail_out && r2 !== m.Z_STREAM_END && (0 !== h.avail_in || n2 !== m.Z_FINISH && n2 !== m.Z_SYNC_FLUSH) || ("string" === this.options.to ? (i2 = p.utf8border(h.output, h.next_out), s3 = h.next_out - i2, a2 = p.buf2string(h.output, i2), h.next_out = s3, h.avail_out = u2 - s3, s3 && d.arraySet(h.output, h.output, i2, s3, 0), this.onData(a2)) : this.onData(d.shrinkBuf(h.output, h.next_out)))), 0 === h.avail_in && 0 === h.avail_out && (f2 = true);
-            } while ((0 < h.avail_in || 0 === h.avail_out) && r2 !== m.Z_STREAM_END);
-            return r2 === m.Z_STREAM_END && (n2 = m.Z_FINISH), n2 === m.Z_FINISH ? (r2 = c.inflateEnd(this.strm), this.onEnd(r2), this.ended = true, r2 === m.Z_OK) : n2 !== m.Z_SYNC_FLUSH || (this.onEnd(m.Z_OK), !(h.avail_out = 0));
-          }, a.prototype.onData = function(e2) {
-            this.chunks.push(e2);
-          }, a.prototype.onEnd = function(e2) {
-            e2 === m.Z_OK && ("string" === this.options.to ? this.result = this.chunks.join("") : this.result = d.flattenChunks(this.chunks)), this.chunks = [], this.err = e2, this.msg = this.strm.msg;
-          }, r.Inflate = a, r.inflate = o, r.inflateRaw = function(e2, t2) {
-            return (t2 = t2 || {}).raw = true, o(e2, t2);
-          }, r.ungzip = o;
-        }, { "./utils/common": 41, "./utils/strings": 42, "./zlib/constants": 44, "./zlib/gzheader": 47, "./zlib/inflate": 49, "./zlib/messages": 51, "./zlib/zstream": 53 }], 41: [function(e, t, r) {
+              if (0 === h.avail_out && (h.output = new d.Buf8(u2), h.next_out = 0, h.avail_out = u2), (r3 = c.inflate(h, m.Z_NO_FLUSH)) === m.Z_NEED_DICT && l2 && (o3 = "string" == typeof l2 ? p2.string2buf(l2) : "[object ArrayBuffer]" === _.call(l2) ? new Uint8Array(l2) : l2, r3 = c.inflateSetDictionary(this.strm, o3)), r3 === m.Z_BUF_ERROR && true === f3 && (r3 = m.Z_OK, f3 = false), r3 !== m.Z_STREAM_END && r3 !== m.Z_OK) return this.onEnd(r3), !(this.ended = true);
+              h.next_out && (0 !== h.avail_out && r3 !== m.Z_STREAM_END && (0 !== h.avail_in || n4 !== m.Z_FINISH && n4 !== m.Z_SYNC_FLUSH) || ("string" === this.options.to ? (i2 = p2.utf8border(h.output, h.next_out), s4 = h.next_out - i2, a2 = p2.buf2string(h.output, i2), h.next_out = s4, h.avail_out = u2 - s4, s4 && d.arraySet(h.output, h.output, i2, s4, 0), this.onData(a2)) : this.onData(d.shrinkBuf(h.output, h.next_out)))), 0 === h.avail_in && 0 === h.avail_out && (f3 = true);
+            } while ((0 < h.avail_in || 0 === h.avail_out) && r3 !== m.Z_STREAM_END);
+            return r3 === m.Z_STREAM_END && (n4 = m.Z_FINISH), n4 === m.Z_FINISH ? (r3 = c.inflateEnd(this.strm), this.onEnd(r3), this.ended = true, r3 === m.Z_OK) : n4 !== m.Z_SYNC_FLUSH || (this.onEnd(m.Z_OK), !(h.avail_out = 0));
+          }, a.prototype.onData = function(e4) {
+            this.chunks.push(e4);
+          }, a.prototype.onEnd = function(e4) {
+            e4 === m.Z_OK && ("string" === this.options.to ? this.result = this.chunks.join("") : this.result = d.flattenChunks(this.chunks)), this.chunks = [], this.err = e4, this.msg = this.strm.msg;
+          }, r2.Inflate = a, r2.inflate = o2, r2.inflateRaw = function(e4, t4) {
+            return (t4 = t4 || {}).raw = true, o2(e4, t4);
+          }, r2.ungzip = o2;
+        }, { "./utils/common": 41, "./utils/strings": 42, "./zlib/constants": 44, "./zlib/gzheader": 47, "./zlib/inflate": 49, "./zlib/messages": 51, "./zlib/zstream": 53 }], 41: [function(e3, t3, r2) {
           "use strict";
-          var n = "undefined" != typeof Uint8Array && "undefined" != typeof Uint16Array && "undefined" != typeof Int32Array;
-          r.assign = function(e2) {
-            for (var t2 = Array.prototype.slice.call(arguments, 1); t2.length; ) {
-              var r2 = t2.shift();
-              if (r2) {
-                if ("object" != typeof r2) throw new TypeError(r2 + "must be non-object");
-                for (var n2 in r2) r2.hasOwnProperty(n2) && (e2[n2] = r2[n2]);
+          var n3 = "undefined" != typeof Uint8Array && "undefined" != typeof Uint16Array && "undefined" != typeof Int32Array;
+          r2.assign = function(e4) {
+            for (var t4 = Array.prototype.slice.call(arguments, 1); t4.length; ) {
+              var r3 = t4.shift();
+              if (r3) {
+                if ("object" != typeof r3) throw new TypeError(r3 + "must be non-object");
+                for (var n4 in r3) r3.hasOwnProperty(n4) && (e4[n4] = r3[n4]);
               }
             }
-            return e2;
-          }, r.shrinkBuf = function(e2, t2) {
-            return e2.length === t2 ? e2 : e2.subarray ? e2.subarray(0, t2) : (e2.length = t2, e2);
+            return e4;
+          }, r2.shrinkBuf = function(e4, t4) {
+            return e4.length === t4 ? e4 : e4.subarray ? e4.subarray(0, t4) : (e4.length = t4, e4);
           };
-          var i = { arraySet: function(e2, t2, r2, n2, i2) {
-            if (t2.subarray && e2.subarray) e2.set(t2.subarray(r2, r2 + n2), i2);
-            else for (var s3 = 0; s3 < n2; s3++) e2[i2 + s3] = t2[r2 + s3];
-          }, flattenChunks: function(e2) {
-            var t2, r2, n2, i2, s3, a;
-            for (t2 = n2 = 0, r2 = e2.length; t2 < r2; t2++) n2 += e2[t2].length;
-            for (a = new Uint8Array(n2), t2 = i2 = 0, r2 = e2.length; t2 < r2; t2++) s3 = e2[t2], a.set(s3, i2), i2 += s3.length;
+          var i = { arraySet: function(e4, t4, r3, n4, i2) {
+            if (t4.subarray && e4.subarray) e4.set(t4.subarray(r3, r3 + n4), i2);
+            else for (var s4 = 0; s4 < n4; s4++) e4[i2 + s4] = t4[r3 + s4];
+          }, flattenChunks: function(e4) {
+            var t4, r3, n4, i2, s4, a;
+            for (t4 = n4 = 0, r3 = e4.length; t4 < r3; t4++) n4 += e4[t4].length;
+            for (a = new Uint8Array(n4), t4 = i2 = 0, r3 = e4.length; t4 < r3; t4++) s4 = e4[t4], a.set(s4, i2), i2 += s4.length;
             return a;
-          } }, s2 = { arraySet: function(e2, t2, r2, n2, i2) {
-            for (var s3 = 0; s3 < n2; s3++) e2[i2 + s3] = t2[r2 + s3];
-          }, flattenChunks: function(e2) {
-            return [].concat.apply([], e2);
+          } }, s3 = { arraySet: function(e4, t4, r3, n4, i2) {
+            for (var s4 = 0; s4 < n4; s4++) e4[i2 + s4] = t4[r3 + s4];
+          }, flattenChunks: function(e4) {
+            return [].concat.apply([], e4);
           } };
-          r.setTyped = function(e2) {
-            e2 ? (r.Buf8 = Uint8Array, r.Buf16 = Uint16Array, r.Buf32 = Int32Array, r.assign(r, i)) : (r.Buf8 = Array, r.Buf16 = Array, r.Buf32 = Array, r.assign(r, s2));
-          }, r.setTyped(n);
-        }, {}], 42: [function(e, t, r) {
+          r2.setTyped = function(e4) {
+            e4 ? (r2.Buf8 = Uint8Array, r2.Buf16 = Uint16Array, r2.Buf32 = Int32Array, r2.assign(r2, i)) : (r2.Buf8 = Array, r2.Buf16 = Array, r2.Buf32 = Array, r2.assign(r2, s3));
+          }, r2.setTyped(n3);
+        }, {}], 42: [function(e3, t3, r2) {
           "use strict";
-          var h = e("./common"), i = true, s2 = true;
+          var h = e3("./common"), i = true, s3 = true;
           try {
             String.fromCharCode.apply(null, [0]);
-          } catch (e2) {
+          } catch (e4) {
             i = false;
           }
           try {
             String.fromCharCode.apply(null, new Uint8Array(1));
-          } catch (e2) {
-            s2 = false;
+          } catch (e4) {
+            s3 = false;
           }
-          for (var u2 = new h.Buf8(256), n = 0; n < 256; n++) u2[n] = 252 <= n ? 6 : 248 <= n ? 5 : 240 <= n ? 4 : 224 <= n ? 3 : 192 <= n ? 2 : 1;
-          function l(e2, t2) {
-            if (t2 < 65537 && (e2.subarray && s2 || !e2.subarray && i)) return String.fromCharCode.apply(null, h.shrinkBuf(e2, t2));
-            for (var r2 = "", n2 = 0; n2 < t2; n2++) r2 += String.fromCharCode(e2[n2]);
-            return r2;
+          for (var u2 = new h.Buf8(256), n3 = 0; n3 < 256; n3++) u2[n3] = 252 <= n3 ? 6 : 248 <= n3 ? 5 : 240 <= n3 ? 4 : 224 <= n3 ? 3 : 192 <= n3 ? 2 : 1;
+          function l2(e4, t4) {
+            if (t4 < 65537 && (e4.subarray && s3 || !e4.subarray && i)) return String.fromCharCode.apply(null, h.shrinkBuf(e4, t4));
+            for (var r3 = "", n4 = 0; n4 < t4; n4++) r3 += String.fromCharCode(e4[n4]);
+            return r3;
           }
-          u2[254] = u2[254] = 1, r.string2buf = function(e2) {
-            var t2, r2, n2, i2, s3, a = e2.length, o = 0;
-            for (i2 = 0; i2 < a; i2++) 55296 == (64512 & (r2 = e2.charCodeAt(i2))) && i2 + 1 < a && 56320 == (64512 & (n2 = e2.charCodeAt(i2 + 1))) && (r2 = 65536 + (r2 - 55296 << 10) + (n2 - 56320), i2++), o += r2 < 128 ? 1 : r2 < 2048 ? 2 : r2 < 65536 ? 3 : 4;
-            for (t2 = new h.Buf8(o), i2 = s3 = 0; s3 < o; i2++) 55296 == (64512 & (r2 = e2.charCodeAt(i2))) && i2 + 1 < a && 56320 == (64512 & (n2 = e2.charCodeAt(i2 + 1))) && (r2 = 65536 + (r2 - 55296 << 10) + (n2 - 56320), i2++), r2 < 128 ? t2[s3++] = r2 : (r2 < 2048 ? t2[s3++] = 192 | r2 >>> 6 : (r2 < 65536 ? t2[s3++] = 224 | r2 >>> 12 : (t2[s3++] = 240 | r2 >>> 18, t2[s3++] = 128 | r2 >>> 12 & 63), t2[s3++] = 128 | r2 >>> 6 & 63), t2[s3++] = 128 | 63 & r2);
-            return t2;
-          }, r.buf2binstring = function(e2) {
-            return l(e2, e2.length);
-          }, r.binstring2buf = function(e2) {
-            for (var t2 = new h.Buf8(e2.length), r2 = 0, n2 = t2.length; r2 < n2; r2++) t2[r2] = e2.charCodeAt(r2);
-            return t2;
-          }, r.buf2string = function(e2, t2) {
-            var r2, n2, i2, s3, a = t2 || e2.length, o = new Array(2 * a);
-            for (r2 = n2 = 0; r2 < a; ) if ((i2 = e2[r2++]) < 128) o[n2++] = i2;
-            else if (4 < (s3 = u2[i2])) o[n2++] = 65533, r2 += s3 - 1;
+          u2[254] = u2[254] = 1, r2.string2buf = function(e4) {
+            var t4, r3, n4, i2, s4, a = e4.length, o2 = 0;
+            for (i2 = 0; i2 < a; i2++) 55296 == (64512 & (r3 = e4.charCodeAt(i2))) && i2 + 1 < a && 56320 == (64512 & (n4 = e4.charCodeAt(i2 + 1))) && (r3 = 65536 + (r3 - 55296 << 10) + (n4 - 56320), i2++), o2 += r3 < 128 ? 1 : r3 < 2048 ? 2 : r3 < 65536 ? 3 : 4;
+            for (t4 = new h.Buf8(o2), i2 = s4 = 0; s4 < o2; i2++) 55296 == (64512 & (r3 = e4.charCodeAt(i2))) && i2 + 1 < a && 56320 == (64512 & (n4 = e4.charCodeAt(i2 + 1))) && (r3 = 65536 + (r3 - 55296 << 10) + (n4 - 56320), i2++), r3 < 128 ? t4[s4++] = r3 : (r3 < 2048 ? t4[s4++] = 192 | r3 >>> 6 : (r3 < 65536 ? t4[s4++] = 224 | r3 >>> 12 : (t4[s4++] = 240 | r3 >>> 18, t4[s4++] = 128 | r3 >>> 12 & 63), t4[s4++] = 128 | r3 >>> 6 & 63), t4[s4++] = 128 | 63 & r3);
+            return t4;
+          }, r2.buf2binstring = function(e4) {
+            return l2(e4, e4.length);
+          }, r2.binstring2buf = function(e4) {
+            for (var t4 = new h.Buf8(e4.length), r3 = 0, n4 = t4.length; r3 < n4; r3++) t4[r3] = e4.charCodeAt(r3);
+            return t4;
+          }, r2.buf2string = function(e4, t4) {
+            var r3, n4, i2, s4, a = t4 || e4.length, o2 = new Array(2 * a);
+            for (r3 = n4 = 0; r3 < a; ) if ((i2 = e4[r3++]) < 128) o2[n4++] = i2;
+            else if (4 < (s4 = u2[i2])) o2[n4++] = 65533, r3 += s4 - 1;
             else {
-              for (i2 &= 2 === s3 ? 31 : 3 === s3 ? 15 : 7; 1 < s3 && r2 < a; ) i2 = i2 << 6 | 63 & e2[r2++], s3--;
-              1 < s3 ? o[n2++] = 65533 : i2 < 65536 ? o[n2++] = i2 : (i2 -= 65536, o[n2++] = 55296 | i2 >> 10 & 1023, o[n2++] = 56320 | 1023 & i2);
+              for (i2 &= 2 === s4 ? 31 : 3 === s4 ? 15 : 7; 1 < s4 && r3 < a; ) i2 = i2 << 6 | 63 & e4[r3++], s4--;
+              1 < s4 ? o2[n4++] = 65533 : i2 < 65536 ? o2[n4++] = i2 : (i2 -= 65536, o2[n4++] = 55296 | i2 >> 10 & 1023, o2[n4++] = 56320 | 1023 & i2);
             }
-            return l(o, n2);
-          }, r.utf8border = function(e2, t2) {
-            var r2;
-            for ((t2 = t2 || e2.length) > e2.length && (t2 = e2.length), r2 = t2 - 1; 0 <= r2 && 128 == (192 & e2[r2]); ) r2--;
-            return r2 < 0 ? t2 : 0 === r2 ? t2 : r2 + u2[e2[r2]] > t2 ? r2 : t2;
+            return l2(o2, n4);
+          }, r2.utf8border = function(e4, t4) {
+            var r3;
+            for ((t4 = t4 || e4.length) > e4.length && (t4 = e4.length), r3 = t4 - 1; 0 <= r3 && 128 == (192 & e4[r3]); ) r3--;
+            return r3 < 0 ? t4 : 0 === r3 ? t4 : r3 + u2[e4[r3]] > t4 ? r3 : t4;
           };
-        }, { "./common": 41 }], 43: [function(e, t, r) {
+        }, { "./common": 41 }], 43: [function(e3, t3, r2) {
           "use strict";
-          t.exports = function(e2, t2, r2, n) {
-            for (var i = 65535 & e2 | 0, s2 = e2 >>> 16 & 65535 | 0, a = 0; 0 !== r2; ) {
-              for (r2 -= a = 2e3 < r2 ? 2e3 : r2; s2 = s2 + (i = i + t2[n++] | 0) | 0, --a; ) ;
-              i %= 65521, s2 %= 65521;
+          t3.exports = function(e4, t4, r3, n3) {
+            for (var i = 65535 & e4 | 0, s3 = e4 >>> 16 & 65535 | 0, a = 0; 0 !== r3; ) {
+              for (r3 -= a = 2e3 < r3 ? 2e3 : r3; s3 = s3 + (i = i + t4[n3++] | 0) | 0, --a; ) ;
+              i %= 65521, s3 %= 65521;
             }
-            return i | s2 << 16 | 0;
+            return i | s3 << 16 | 0;
           };
-        }, {}], 44: [function(e, t, r) {
+        }, {}], 44: [function(e3, t3, r2) {
           "use strict";
-          t.exports = { Z_NO_FLUSH: 0, Z_PARTIAL_FLUSH: 1, Z_SYNC_FLUSH: 2, Z_FULL_FLUSH: 3, Z_FINISH: 4, Z_BLOCK: 5, Z_TREES: 6, Z_OK: 0, Z_STREAM_END: 1, Z_NEED_DICT: 2, Z_ERRNO: -1, Z_STREAM_ERROR: -2, Z_DATA_ERROR: -3, Z_BUF_ERROR: -5, Z_NO_COMPRESSION: 0, Z_BEST_SPEED: 1, Z_BEST_COMPRESSION: 9, Z_DEFAULT_COMPRESSION: -1, Z_FILTERED: 1, Z_HUFFMAN_ONLY: 2, Z_RLE: 3, Z_FIXED: 4, Z_DEFAULT_STRATEGY: 0, Z_BINARY: 0, Z_TEXT: 1, Z_UNKNOWN: 2, Z_DEFLATED: 8 };
-        }, {}], 45: [function(e, t, r) {
+          t3.exports = { Z_NO_FLUSH: 0, Z_PARTIAL_FLUSH: 1, Z_SYNC_FLUSH: 2, Z_FULL_FLUSH: 3, Z_FINISH: 4, Z_BLOCK: 5, Z_TREES: 6, Z_OK: 0, Z_STREAM_END: 1, Z_NEED_DICT: 2, Z_ERRNO: -1, Z_STREAM_ERROR: -2, Z_DATA_ERROR: -3, Z_BUF_ERROR: -5, Z_NO_COMPRESSION: 0, Z_BEST_SPEED: 1, Z_BEST_COMPRESSION: 9, Z_DEFAULT_COMPRESSION: -1, Z_FILTERED: 1, Z_HUFFMAN_ONLY: 2, Z_RLE: 3, Z_FIXED: 4, Z_DEFAULT_STRATEGY: 0, Z_BINARY: 0, Z_TEXT: 1, Z_UNKNOWN: 2, Z_DEFLATED: 8 };
+        }, {}], 45: [function(e3, t3, r2) {
           "use strict";
-          var o = (function() {
-            for (var e2, t2 = [], r2 = 0; r2 < 256; r2++) {
-              e2 = r2;
-              for (var n = 0; n < 8; n++) e2 = 1 & e2 ? 3988292384 ^ e2 >>> 1 : e2 >>> 1;
-              t2[r2] = e2;
+          var o2 = (function() {
+            for (var e4, t4 = [], r3 = 0; r3 < 256; r3++) {
+              e4 = r3;
+              for (var n3 = 0; n3 < 8; n3++) e4 = 1 & e4 ? 3988292384 ^ e4 >>> 1 : e4 >>> 1;
+              t4[r3] = e4;
             }
-            return t2;
+            return t4;
           })();
-          t.exports = function(e2, t2, r2, n) {
-            var i = o, s2 = n + r2;
-            e2 ^= -1;
-            for (var a = n; a < s2; a++) e2 = e2 >>> 8 ^ i[255 & (e2 ^ t2[a])];
-            return -1 ^ e2;
+          t3.exports = function(e4, t4, r3, n3) {
+            var i = o2, s3 = n3 + r3;
+            e4 ^= -1;
+            for (var a = n3; a < s3; a++) e4 = e4 >>> 8 ^ i[255 & (e4 ^ t4[a])];
+            return -1 ^ e4;
           };
-        }, {}], 46: [function(e, t, r) {
+        }, {}], 46: [function(e3, t3, r2) {
           "use strict";
-          var h, c = e("../utils/common"), u2 = e("./trees"), d = e("./adler32"), p = e("./crc32"), n = e("./messages"), l = 0, f2 = 4, m = 0, _ = -2, g = -1, b = 4, i = 2, v = 8, y = 9, s2 = 286, a = 30, o = 19, w = 2 * s2 + 1, k = 15, x = 3, S = 258, z = S + x + 1, C = 42, E = 113, A = 1, I = 2, O = 3, B = 4;
-          function R(e2, t2) {
-            return e2.msg = n[t2], t2;
+          var h, c = e3("../utils/common"), u2 = e3("./trees"), d = e3("./adler32"), p2 = e3("./crc32"), n3 = e3("./messages"), l2 = 0, f3 = 4, m = 0, _ = -2, g = -1, b2 = 4, i = 2, v = 8, y = 9, s3 = 286, a = 30, o2 = 19, w = 2 * s3 + 1, k = 15, x = 3, S = 258, z = S + x + 1, C = 42, E = 113, A = 1, I = 2, O = 3, B = 4;
+          function R(e4, t4) {
+            return e4.msg = n3[t4], t4;
           }
-          function T(e2) {
-            return (e2 << 1) - (4 < e2 ? 9 : 0);
+          function T8(e4) {
+            return (e4 << 1) - (4 < e4 ? 9 : 0);
           }
-          function D(e2) {
-            for (var t2 = e2.length; 0 <= --t2; ) e2[t2] = 0;
+          function D(e4) {
+            for (var t4 = e4.length; 0 <= --t4; ) e4[t4] = 0;
           }
-          function F(e2) {
-            var t2 = e2.state, r2 = t2.pending;
-            r2 > e2.avail_out && (r2 = e2.avail_out), 0 !== r2 && (c.arraySet(e2.output, t2.pending_buf, t2.pending_out, r2, e2.next_out), e2.next_out += r2, t2.pending_out += r2, e2.total_out += r2, e2.avail_out -= r2, t2.pending -= r2, 0 === t2.pending && (t2.pending_out = 0));
+          function F(e4) {
+            var t4 = e4.state, r3 = t4.pending;
+            r3 > e4.avail_out && (r3 = e4.avail_out), 0 !== r3 && (c.arraySet(e4.output, t4.pending_buf, t4.pending_out, r3, e4.next_out), e4.next_out += r3, t4.pending_out += r3, e4.total_out += r3, e4.avail_out -= r3, t4.pending -= r3, 0 === t4.pending && (t4.pending_out = 0));
           }
-          function N(e2, t2) {
-            u2._tr_flush_block(e2, 0 <= e2.block_start ? e2.block_start : -1, e2.strstart - e2.block_start, t2), e2.block_start = e2.strstart, F(e2.strm);
+          function N(e4, t4) {
+            u2._tr_flush_block(e4, 0 <= e4.block_start ? e4.block_start : -1, e4.strstart - e4.block_start, t4), e4.block_start = e4.strstart, F(e4.strm);
           }
-          function U(e2, t2) {
-            e2.pending_buf[e2.pending++] = t2;
+          function U(e4, t4) {
+            e4.pending_buf[e4.pending++] = t4;
           }
-          function P(e2, t2) {
-            e2.pending_buf[e2.pending++] = t2 >>> 8 & 255, e2.pending_buf[e2.pending++] = 255 & t2;
+          function P(e4, t4) {
+            e4.pending_buf[e4.pending++] = t4 >>> 8 & 255, e4.pending_buf[e4.pending++] = 255 & t4;
           }
-          function L(e2, t2) {
-            var r2, n2, i2 = e2.max_chain_length, s3 = e2.strstart, a2 = e2.prev_length, o2 = e2.nice_match, h2 = e2.strstart > e2.w_size - z ? e2.strstart - (e2.w_size - z) : 0, u3 = e2.window, l2 = e2.w_mask, f3 = e2.prev, c2 = e2.strstart + S, d2 = u3[s3 + a2 - 1], p2 = u3[s3 + a2];
-            e2.prev_length >= e2.good_match && (i2 >>= 2), o2 > e2.lookahead && (o2 = e2.lookahead);
+          function L(e4, t4) {
+            var r3, n4, i2 = e4.max_chain_length, s4 = e4.strstart, a2 = e4.prev_length, o3 = e4.nice_match, h2 = e4.strstart > e4.w_size - z ? e4.strstart - (e4.w_size - z) : 0, u3 = e4.window, l3 = e4.w_mask, f4 = e4.prev, c2 = e4.strstart + S, d2 = u3[s4 + a2 - 1], p3 = u3[s4 + a2];
+            e4.prev_length >= e4.good_match && (i2 >>= 2), o3 > e4.lookahead && (o3 = e4.lookahead);
             do {
-              if (u3[(r2 = t2) + a2] === p2 && u3[r2 + a2 - 1] === d2 && u3[r2] === u3[s3] && u3[++r2] === u3[s3 + 1]) {
-                s3 += 2, r2++;
+              if (u3[(r3 = t4) + a2] === p3 && u3[r3 + a2 - 1] === d2 && u3[r3] === u3[s4] && u3[++r3] === u3[s4 + 1]) {
+                s4 += 2, r3++;
                 do {
-                } while (u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && u3[++s3] === u3[++r2] && s3 < c2);
-                if (n2 = S - (c2 - s3), s3 = c2 - S, a2 < n2) {
-                  if (e2.match_start = t2, o2 <= (a2 = n2)) break;
-                  d2 = u3[s3 + a2 - 1], p2 = u3[s3 + a2];
+                } while (u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && u3[++s4] === u3[++r3] && s4 < c2);
+                if (n4 = S - (c2 - s4), s4 = c2 - S, a2 < n4) {
+                  if (e4.match_start = t4, o3 <= (a2 = n4)) break;
+                  d2 = u3[s4 + a2 - 1], p3 = u3[s4 + a2];
                 }
               }
-            } while ((t2 = f3[t2 & l2]) > h2 && 0 != --i2);
-            return a2 <= e2.lookahead ? a2 : e2.lookahead;
+            } while ((t4 = f4[t4 & l3]) > h2 && 0 != --i2);
+            return a2 <= e4.lookahead ? a2 : e4.lookahead;
           }
-          function j(e2) {
-            var t2, r2, n2, i2, s3, a2, o2, h2, u3, l2, f3 = e2.w_size;
+          function j(e4) {
+            var t4, r3, n4, i2, s4, a2, o3, h2, u3, l3, f4 = e4.w_size;
             do {
-              if (i2 = e2.window_size - e2.lookahead - e2.strstart, e2.strstart >= f3 + (f3 - z)) {
-                for (c.arraySet(e2.window, e2.window, f3, f3, 0), e2.match_start -= f3, e2.strstart -= f3, e2.block_start -= f3, t2 = r2 = e2.hash_size; n2 = e2.head[--t2], e2.head[t2] = f3 <= n2 ? n2 - f3 : 0, --r2; ) ;
-                for (t2 = r2 = f3; n2 = e2.prev[--t2], e2.prev[t2] = f3 <= n2 ? n2 - f3 : 0, --r2; ) ;
-                i2 += f3;
+              if (i2 = e4.window_size - e4.lookahead - e4.strstart, e4.strstart >= f4 + (f4 - z)) {
+                for (c.arraySet(e4.window, e4.window, f4, f4, 0), e4.match_start -= f4, e4.strstart -= f4, e4.block_start -= f4, t4 = r3 = e4.hash_size; n4 = e4.head[--t4], e4.head[t4] = f4 <= n4 ? n4 - f4 : 0, --r3; ) ;
+                for (t4 = r3 = f4; n4 = e4.prev[--t4], e4.prev[t4] = f4 <= n4 ? n4 - f4 : 0, --r3; ) ;
+                i2 += f4;
               }
-              if (0 === e2.strm.avail_in) break;
-              if (a2 = e2.strm, o2 = e2.window, h2 = e2.strstart + e2.lookahead, u3 = i2, l2 = void 0, l2 = a2.avail_in, u3 < l2 && (l2 = u3), r2 = 0 === l2 ? 0 : (a2.avail_in -= l2, c.arraySet(o2, a2.input, a2.next_in, l2, h2), 1 === a2.state.wrap ? a2.adler = d(a2.adler, o2, l2, h2) : 2 === a2.state.wrap && (a2.adler = p(a2.adler, o2, l2, h2)), a2.next_in += l2, a2.total_in += l2, l2), e2.lookahead += r2, e2.lookahead + e2.insert >= x) for (s3 = e2.strstart - e2.insert, e2.ins_h = e2.window[s3], e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[s3 + 1]) & e2.hash_mask; e2.insert && (e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[s3 + x - 1]) & e2.hash_mask, e2.prev[s3 & e2.w_mask] = e2.head[e2.ins_h], e2.head[e2.ins_h] = s3, s3++, e2.insert--, !(e2.lookahead + e2.insert < x)); ) ;
-            } while (e2.lookahead < z && 0 !== e2.strm.avail_in);
+              if (0 === e4.strm.avail_in) break;
+              if (a2 = e4.strm, o3 = e4.window, h2 = e4.strstart + e4.lookahead, u3 = i2, l3 = void 0, l3 = a2.avail_in, u3 < l3 && (l3 = u3), r3 = 0 === l3 ? 0 : (a2.avail_in -= l3, c.arraySet(o3, a2.input, a2.next_in, l3, h2), 1 === a2.state.wrap ? a2.adler = d(a2.adler, o3, l3, h2) : 2 === a2.state.wrap && (a2.adler = p2(a2.adler, o3, l3, h2)), a2.next_in += l3, a2.total_in += l3, l3), e4.lookahead += r3, e4.lookahead + e4.insert >= x) for (s4 = e4.strstart - e4.insert, e4.ins_h = e4.window[s4], e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[s4 + 1]) & e4.hash_mask; e4.insert && (e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[s4 + x - 1]) & e4.hash_mask, e4.prev[s4 & e4.w_mask] = e4.head[e4.ins_h], e4.head[e4.ins_h] = s4, s4++, e4.insert--, !(e4.lookahead + e4.insert < x)); ) ;
+            } while (e4.lookahead < z && 0 !== e4.strm.avail_in);
           }
-          function Z(e2, t2) {
-            for (var r2, n2; ; ) {
-              if (e2.lookahead < z) {
-                if (j(e2), e2.lookahead < z && t2 === l) return A;
-                if (0 === e2.lookahead) break;
+          function Z(e4, t4) {
+            for (var r3, n4; ; ) {
+              if (e4.lookahead < z) {
+                if (j(e4), e4.lookahead < z && t4 === l2) return A;
+                if (0 === e4.lookahead) break;
               }
-              if (r2 = 0, e2.lookahead >= x && (e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[e2.strstart + x - 1]) & e2.hash_mask, r2 = e2.prev[e2.strstart & e2.w_mask] = e2.head[e2.ins_h], e2.head[e2.ins_h] = e2.strstart), 0 !== r2 && e2.strstart - r2 <= e2.w_size - z && (e2.match_length = L(e2, r2)), e2.match_length >= x) if (n2 = u2._tr_tally(e2, e2.strstart - e2.match_start, e2.match_length - x), e2.lookahead -= e2.match_length, e2.match_length <= e2.max_lazy_match && e2.lookahead >= x) {
-                for (e2.match_length--; e2.strstart++, e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[e2.strstart + x - 1]) & e2.hash_mask, r2 = e2.prev[e2.strstart & e2.w_mask] = e2.head[e2.ins_h], e2.head[e2.ins_h] = e2.strstart, 0 != --e2.match_length; ) ;
-                e2.strstart++;
-              } else e2.strstart += e2.match_length, e2.match_length = 0, e2.ins_h = e2.window[e2.strstart], e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[e2.strstart + 1]) & e2.hash_mask;
-              else n2 = u2._tr_tally(e2, 0, e2.window[e2.strstart]), e2.lookahead--, e2.strstart++;
-              if (n2 && (N(e2, false), 0 === e2.strm.avail_out)) return A;
+              if (r3 = 0, e4.lookahead >= x && (e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[e4.strstart + x - 1]) & e4.hash_mask, r3 = e4.prev[e4.strstart & e4.w_mask] = e4.head[e4.ins_h], e4.head[e4.ins_h] = e4.strstart), 0 !== r3 && e4.strstart - r3 <= e4.w_size - z && (e4.match_length = L(e4, r3)), e4.match_length >= x) if (n4 = u2._tr_tally(e4, e4.strstart - e4.match_start, e4.match_length - x), e4.lookahead -= e4.match_length, e4.match_length <= e4.max_lazy_match && e4.lookahead >= x) {
+                for (e4.match_length--; e4.strstart++, e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[e4.strstart + x - 1]) & e4.hash_mask, r3 = e4.prev[e4.strstart & e4.w_mask] = e4.head[e4.ins_h], e4.head[e4.ins_h] = e4.strstart, 0 != --e4.match_length; ) ;
+                e4.strstart++;
+              } else e4.strstart += e4.match_length, e4.match_length = 0, e4.ins_h = e4.window[e4.strstart], e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[e4.strstart + 1]) & e4.hash_mask;
+              else n4 = u2._tr_tally(e4, 0, e4.window[e4.strstart]), e4.lookahead--, e4.strstart++;
+              if (n4 && (N(e4, false), 0 === e4.strm.avail_out)) return A;
             }
-            return e2.insert = e2.strstart < x - 1 ? e2.strstart : x - 1, t2 === f2 ? (N(e2, true), 0 === e2.strm.avail_out ? O : B) : e2.last_lit && (N(e2, false), 0 === e2.strm.avail_out) ? A : I;
+            return e4.insert = e4.strstart < x - 1 ? e4.strstart : x - 1, t4 === f3 ? (N(e4, true), 0 === e4.strm.avail_out ? O : B) : e4.last_lit && (N(e4, false), 0 === e4.strm.avail_out) ? A : I;
           }
-          function W(e2, t2) {
-            for (var r2, n2, i2; ; ) {
-              if (e2.lookahead < z) {
-                if (j(e2), e2.lookahead < z && t2 === l) return A;
-                if (0 === e2.lookahead) break;
+          function W(e4, t4) {
+            for (var r3, n4, i2; ; ) {
+              if (e4.lookahead < z) {
+                if (j(e4), e4.lookahead < z && t4 === l2) return A;
+                if (0 === e4.lookahead) break;
               }
-              if (r2 = 0, e2.lookahead >= x && (e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[e2.strstart + x - 1]) & e2.hash_mask, r2 = e2.prev[e2.strstart & e2.w_mask] = e2.head[e2.ins_h], e2.head[e2.ins_h] = e2.strstart), e2.prev_length = e2.match_length, e2.prev_match = e2.match_start, e2.match_length = x - 1, 0 !== r2 && e2.prev_length < e2.max_lazy_match && e2.strstart - r2 <= e2.w_size - z && (e2.match_length = L(e2, r2), e2.match_length <= 5 && (1 === e2.strategy || e2.match_length === x && 4096 < e2.strstart - e2.match_start) && (e2.match_length = x - 1)), e2.prev_length >= x && e2.match_length <= e2.prev_length) {
-                for (i2 = e2.strstart + e2.lookahead - x, n2 = u2._tr_tally(e2, e2.strstart - 1 - e2.prev_match, e2.prev_length - x), e2.lookahead -= e2.prev_length - 1, e2.prev_length -= 2; ++e2.strstart <= i2 && (e2.ins_h = (e2.ins_h << e2.hash_shift ^ e2.window[e2.strstart + x - 1]) & e2.hash_mask, r2 = e2.prev[e2.strstart & e2.w_mask] = e2.head[e2.ins_h], e2.head[e2.ins_h] = e2.strstart), 0 != --e2.prev_length; ) ;
-                if (e2.match_available = 0, e2.match_length = x - 1, e2.strstart++, n2 && (N(e2, false), 0 === e2.strm.avail_out)) return A;
-              } else if (e2.match_available) {
-                if ((n2 = u2._tr_tally(e2, 0, e2.window[e2.strstart - 1])) && N(e2, false), e2.strstart++, e2.lookahead--, 0 === e2.strm.avail_out) return A;
-              } else e2.match_available = 1, e2.strstart++, e2.lookahead--;
+              if (r3 = 0, e4.lookahead >= x && (e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[e4.strstart + x - 1]) & e4.hash_mask, r3 = e4.prev[e4.strstart & e4.w_mask] = e4.head[e4.ins_h], e4.head[e4.ins_h] = e4.strstart), e4.prev_length = e4.match_length, e4.prev_match = e4.match_start, e4.match_length = x - 1, 0 !== r3 && e4.prev_length < e4.max_lazy_match && e4.strstart - r3 <= e4.w_size - z && (e4.match_length = L(e4, r3), e4.match_length <= 5 && (1 === e4.strategy || e4.match_length === x && 4096 < e4.strstart - e4.match_start) && (e4.match_length = x - 1)), e4.prev_length >= x && e4.match_length <= e4.prev_length) {
+                for (i2 = e4.strstart + e4.lookahead - x, n4 = u2._tr_tally(e4, e4.strstart - 1 - e4.prev_match, e4.prev_length - x), e4.lookahead -= e4.prev_length - 1, e4.prev_length -= 2; ++e4.strstart <= i2 && (e4.ins_h = (e4.ins_h << e4.hash_shift ^ e4.window[e4.strstart + x - 1]) & e4.hash_mask, r3 = e4.prev[e4.strstart & e4.w_mask] = e4.head[e4.ins_h], e4.head[e4.ins_h] = e4.strstart), 0 != --e4.prev_length; ) ;
+                if (e4.match_available = 0, e4.match_length = x - 1, e4.strstart++, n4 && (N(e4, false), 0 === e4.strm.avail_out)) return A;
+              } else if (e4.match_available) {
+                if ((n4 = u2._tr_tally(e4, 0, e4.window[e4.strstart - 1])) && N(e4, false), e4.strstart++, e4.lookahead--, 0 === e4.strm.avail_out) return A;
+              } else e4.match_available = 1, e4.strstart++, e4.lookahead--;
             }
-            return e2.match_available && (n2 = u2._tr_tally(e2, 0, e2.window[e2.strstart - 1]), e2.match_available = 0), e2.insert = e2.strstart < x - 1 ? e2.strstart : x - 1, t2 === f2 ? (N(e2, true), 0 === e2.strm.avail_out ? O : B) : e2.last_lit && (N(e2, false), 0 === e2.strm.avail_out) ? A : I;
+            return e4.match_available && (n4 = u2._tr_tally(e4, 0, e4.window[e4.strstart - 1]), e4.match_available = 0), e4.insert = e4.strstart < x - 1 ? e4.strstart : x - 1, t4 === f3 ? (N(e4, true), 0 === e4.strm.avail_out ? O : B) : e4.last_lit && (N(e4, false), 0 === e4.strm.avail_out) ? A : I;
           }
-          function M(e2, t2, r2, n2, i2) {
-            this.good_length = e2, this.max_lazy = t2, this.nice_length = r2, this.max_chain = n2, this.func = i2;
+          function M(e4, t4, r3, n4, i2) {
+            this.good_length = e4, this.max_lazy = t4, this.nice_length = r3, this.max_chain = n4, this.func = i2;
           }
           function H() {
-            this.strm = null, this.status = 0, this.pending_buf = null, this.pending_buf_size = 0, this.pending_out = 0, this.pending = 0, this.wrap = 0, this.gzhead = null, this.gzindex = 0, this.method = v, this.last_flush = -1, this.w_size = 0, this.w_bits = 0, this.w_mask = 0, this.window = null, this.window_size = 0, this.prev = null, this.head = null, this.ins_h = 0, this.hash_size = 0, this.hash_bits = 0, this.hash_mask = 0, this.hash_shift = 0, this.block_start = 0, this.match_length = 0, this.prev_match = 0, this.match_available = 0, this.strstart = 0, this.match_start = 0, this.lookahead = 0, this.prev_length = 0, this.max_chain_length = 0, this.max_lazy_match = 0, this.level = 0, this.strategy = 0, this.good_match = 0, this.nice_match = 0, this.dyn_ltree = new c.Buf16(2 * w), this.dyn_dtree = new c.Buf16(2 * (2 * a + 1)), this.bl_tree = new c.Buf16(2 * (2 * o + 1)), D(this.dyn_ltree), D(this.dyn_dtree), D(this.bl_tree), this.l_desc = null, this.d_desc = null, this.bl_desc = null, this.bl_count = new c.Buf16(k + 1), this.heap = new c.Buf16(2 * s2 + 1), D(this.heap), this.heap_len = 0, this.heap_max = 0, this.depth = new c.Buf16(2 * s2 + 1), D(this.depth), this.l_buf = 0, this.lit_bufsize = 0, this.last_lit = 0, this.d_buf = 0, this.opt_len = 0, this.static_len = 0, this.matches = 0, this.insert = 0, this.bi_buf = 0, this.bi_valid = 0;
+            this.strm = null, this.status = 0, this.pending_buf = null, this.pending_buf_size = 0, this.pending_out = 0, this.pending = 0, this.wrap = 0, this.gzhead = null, this.gzindex = 0, this.method = v, this.last_flush = -1, this.w_size = 0, this.w_bits = 0, this.w_mask = 0, this.window = null, this.window_size = 0, this.prev = null, this.head = null, this.ins_h = 0, this.hash_size = 0, this.hash_bits = 0, this.hash_mask = 0, this.hash_shift = 0, this.block_start = 0, this.match_length = 0, this.prev_match = 0, this.match_available = 0, this.strstart = 0, this.match_start = 0, this.lookahead = 0, this.prev_length = 0, this.max_chain_length = 0, this.max_lazy_match = 0, this.level = 0, this.strategy = 0, this.good_match = 0, this.nice_match = 0, this.dyn_ltree = new c.Buf16(2 * w), this.dyn_dtree = new c.Buf16(2 * (2 * a + 1)), this.bl_tree = new c.Buf16(2 * (2 * o2 + 1)), D(this.dyn_ltree), D(this.dyn_dtree), D(this.bl_tree), this.l_desc = null, this.d_desc = null, this.bl_desc = null, this.bl_count = new c.Buf16(k + 1), this.heap = new c.Buf16(2 * s3 + 1), D(this.heap), this.heap_len = 0, this.heap_max = 0, this.depth = new c.Buf16(2 * s3 + 1), D(this.depth), this.l_buf = 0, this.lit_bufsize = 0, this.last_lit = 0, this.d_buf = 0, this.opt_len = 0, this.static_len = 0, this.matches = 0, this.insert = 0, this.bi_buf = 0, this.bi_valid = 0;
           }
-          function G(e2) {
-            var t2;
-            return e2 && e2.state ? (e2.total_in = e2.total_out = 0, e2.data_type = i, (t2 = e2.state).pending = 0, t2.pending_out = 0, t2.wrap < 0 && (t2.wrap = -t2.wrap), t2.status = t2.wrap ? C : E, e2.adler = 2 === t2.wrap ? 0 : 1, t2.last_flush = l, u2._tr_init(t2), m) : R(e2, _);
+          function G(e4) {
+            var t4;
+            return e4 && e4.state ? (e4.total_in = e4.total_out = 0, e4.data_type = i, (t4 = e4.state).pending = 0, t4.pending_out = 0, t4.wrap < 0 && (t4.wrap = -t4.wrap), t4.status = t4.wrap ? C : E, e4.adler = 2 === t4.wrap ? 0 : 1, t4.last_flush = l2, u2._tr_init(t4), m) : R(e4, _);
           }
-          function K(e2) {
-            var t2 = G(e2);
-            return t2 === m && (function(e3) {
-              e3.window_size = 2 * e3.w_size, D(e3.head), e3.max_lazy_match = h[e3.level].max_lazy, e3.good_match = h[e3.level].good_length, e3.nice_match = h[e3.level].nice_length, e3.max_chain_length = h[e3.level].max_chain, e3.strstart = 0, e3.block_start = 0, e3.lookahead = 0, e3.insert = 0, e3.match_length = e3.prev_length = x - 1, e3.match_available = 0, e3.ins_h = 0;
-            })(e2.state), t2;
+          function K(e4) {
+            var t4 = G(e4);
+            return t4 === m && (function(e5) {
+              e5.window_size = 2 * e5.w_size, D(e5.head), e5.max_lazy_match = h[e5.level].max_lazy, e5.good_match = h[e5.level].good_length, e5.nice_match = h[e5.level].nice_length, e5.max_chain_length = h[e5.level].max_chain, e5.strstart = 0, e5.block_start = 0, e5.lookahead = 0, e5.insert = 0, e5.match_length = e5.prev_length = x - 1, e5.match_available = 0, e5.ins_h = 0;
+            })(e4.state), t4;
           }
-          function Y(e2, t2, r2, n2, i2, s3) {
-            if (!e2) return _;
+          function Y(e4, t4, r3, n4, i2, s4) {
+            if (!e4) return _;
             var a2 = 1;
-            if (t2 === g && (t2 = 6), n2 < 0 ? (a2 = 0, n2 = -n2) : 15 < n2 && (a2 = 2, n2 -= 16), i2 < 1 || y < i2 || r2 !== v || n2 < 8 || 15 < n2 || t2 < 0 || 9 < t2 || s3 < 0 || b < s3) return R(e2, _);
-            8 === n2 && (n2 = 9);
-            var o2 = new H();
-            return (e2.state = o2).strm = e2, o2.wrap = a2, o2.gzhead = null, o2.w_bits = n2, o2.w_size = 1 << o2.w_bits, o2.w_mask = o2.w_size - 1, o2.hash_bits = i2 + 7, o2.hash_size = 1 << o2.hash_bits, o2.hash_mask = o2.hash_size - 1, o2.hash_shift = ~~((o2.hash_bits + x - 1) / x), o2.window = new c.Buf8(2 * o2.w_size), o2.head = new c.Buf16(o2.hash_size), o2.prev = new c.Buf16(o2.w_size), o2.lit_bufsize = 1 << i2 + 6, o2.pending_buf_size = 4 * o2.lit_bufsize, o2.pending_buf = new c.Buf8(o2.pending_buf_size), o2.d_buf = 1 * o2.lit_bufsize, o2.l_buf = 3 * o2.lit_bufsize, o2.level = t2, o2.strategy = s3, o2.method = r2, K(e2);
+            if (t4 === g && (t4 = 6), n4 < 0 ? (a2 = 0, n4 = -n4) : 15 < n4 && (a2 = 2, n4 -= 16), i2 < 1 || y < i2 || r3 !== v || n4 < 8 || 15 < n4 || t4 < 0 || 9 < t4 || s4 < 0 || b2 < s4) return R(e4, _);
+            8 === n4 && (n4 = 9);
+            var o3 = new H();
+            return (e4.state = o3).strm = e4, o3.wrap = a2, o3.gzhead = null, o3.w_bits = n4, o3.w_size = 1 << o3.w_bits, o3.w_mask = o3.w_size - 1, o3.hash_bits = i2 + 7, o3.hash_size = 1 << o3.hash_bits, o3.hash_mask = o3.hash_size - 1, o3.hash_shift = ~~((o3.hash_bits + x - 1) / x), o3.window = new c.Buf8(2 * o3.w_size), o3.head = new c.Buf16(o3.hash_size), o3.prev = new c.Buf16(o3.w_size), o3.lit_bufsize = 1 << i2 + 6, o3.pending_buf_size = 4 * o3.lit_bufsize, o3.pending_buf = new c.Buf8(o3.pending_buf_size), o3.d_buf = 1 * o3.lit_bufsize, o3.l_buf = 3 * o3.lit_bufsize, o3.level = t4, o3.strategy = s4, o3.method = r3, K(e4);
           }
-          h = [new M(0, 0, 0, 0, function(e2, t2) {
-            var r2 = 65535;
-            for (r2 > e2.pending_buf_size - 5 && (r2 = e2.pending_buf_size - 5); ; ) {
-              if (e2.lookahead <= 1) {
-                if (j(e2), 0 === e2.lookahead && t2 === l) return A;
-                if (0 === e2.lookahead) break;
+          h = [new M(0, 0, 0, 0, function(e4, t4) {
+            var r3 = 65535;
+            for (r3 > e4.pending_buf_size - 5 && (r3 = e4.pending_buf_size - 5); ; ) {
+              if (e4.lookahead <= 1) {
+                if (j(e4), 0 === e4.lookahead && t4 === l2) return A;
+                if (0 === e4.lookahead) break;
               }
-              e2.strstart += e2.lookahead, e2.lookahead = 0;
-              var n2 = e2.block_start + r2;
-              if ((0 === e2.strstart || e2.strstart >= n2) && (e2.lookahead = e2.strstart - n2, e2.strstart = n2, N(e2, false), 0 === e2.strm.avail_out)) return A;
-              if (e2.strstart - e2.block_start >= e2.w_size - z && (N(e2, false), 0 === e2.strm.avail_out)) return A;
+              e4.strstart += e4.lookahead, e4.lookahead = 0;
+              var n4 = e4.block_start + r3;
+              if ((0 === e4.strstart || e4.strstart >= n4) && (e4.lookahead = e4.strstart - n4, e4.strstart = n4, N(e4, false), 0 === e4.strm.avail_out)) return A;
+              if (e4.strstart - e4.block_start >= e4.w_size - z && (N(e4, false), 0 === e4.strm.avail_out)) return A;
             }
-            return e2.insert = 0, t2 === f2 ? (N(e2, true), 0 === e2.strm.avail_out ? O : B) : (e2.strstart > e2.block_start && (N(e2, false), e2.strm.avail_out), A);
-          }), new M(4, 4, 8, 4, Z), new M(4, 5, 16, 8, Z), new M(4, 6, 32, 32, Z), new M(4, 4, 16, 16, W), new M(8, 16, 32, 32, W), new M(8, 16, 128, 128, W), new M(8, 32, 128, 256, W), new M(32, 128, 258, 1024, W), new M(32, 258, 258, 4096, W)], r.deflateInit = function(e2, t2) {
-            return Y(e2, t2, v, 15, 8, 0);
-          }, r.deflateInit2 = Y, r.deflateReset = K, r.deflateResetKeep = G, r.deflateSetHeader = function(e2, t2) {
-            return e2 && e2.state ? 2 !== e2.state.wrap ? _ : (e2.state.gzhead = t2, m) : _;
-          }, r.deflate = function(e2, t2) {
-            var r2, n2, i2, s3;
-            if (!e2 || !e2.state || 5 < t2 || t2 < 0) return e2 ? R(e2, _) : _;
-            if (n2 = e2.state, !e2.output || !e2.input && 0 !== e2.avail_in || 666 === n2.status && t2 !== f2) return R(e2, 0 === e2.avail_out ? -5 : _);
-            if (n2.strm = e2, r2 = n2.last_flush, n2.last_flush = t2, n2.status === C) if (2 === n2.wrap) e2.adler = 0, U(n2, 31), U(n2, 139), U(n2, 8), n2.gzhead ? (U(n2, (n2.gzhead.text ? 1 : 0) + (n2.gzhead.hcrc ? 2 : 0) + (n2.gzhead.extra ? 4 : 0) + (n2.gzhead.name ? 8 : 0) + (n2.gzhead.comment ? 16 : 0)), U(n2, 255 & n2.gzhead.time), U(n2, n2.gzhead.time >> 8 & 255), U(n2, n2.gzhead.time >> 16 & 255), U(n2, n2.gzhead.time >> 24 & 255), U(n2, 9 === n2.level ? 2 : 2 <= n2.strategy || n2.level < 2 ? 4 : 0), U(n2, 255 & n2.gzhead.os), n2.gzhead.extra && n2.gzhead.extra.length && (U(n2, 255 & n2.gzhead.extra.length), U(n2, n2.gzhead.extra.length >> 8 & 255)), n2.gzhead.hcrc && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending, 0)), n2.gzindex = 0, n2.status = 69) : (U(n2, 0), U(n2, 0), U(n2, 0), U(n2, 0), U(n2, 0), U(n2, 9 === n2.level ? 2 : 2 <= n2.strategy || n2.level < 2 ? 4 : 0), U(n2, 3), n2.status = E);
+            return e4.insert = 0, t4 === f3 ? (N(e4, true), 0 === e4.strm.avail_out ? O : B) : (e4.strstart > e4.block_start && (N(e4, false), e4.strm.avail_out), A);
+          }), new M(4, 4, 8, 4, Z), new M(4, 5, 16, 8, Z), new M(4, 6, 32, 32, Z), new M(4, 4, 16, 16, W), new M(8, 16, 32, 32, W), new M(8, 16, 128, 128, W), new M(8, 32, 128, 256, W), new M(32, 128, 258, 1024, W), new M(32, 258, 258, 4096, W)], r2.deflateInit = function(e4, t4) {
+            return Y(e4, t4, v, 15, 8, 0);
+          }, r2.deflateInit2 = Y, r2.deflateReset = K, r2.deflateResetKeep = G, r2.deflateSetHeader = function(e4, t4) {
+            return e4 && e4.state ? 2 !== e4.state.wrap ? _ : (e4.state.gzhead = t4, m) : _;
+          }, r2.deflate = function(e4, t4) {
+            var r3, n4, i2, s4;
+            if (!e4 || !e4.state || 5 < t4 || t4 < 0) return e4 ? R(e4, _) : _;
+            if (n4 = e4.state, !e4.output || !e4.input && 0 !== e4.avail_in || 666 === n4.status && t4 !== f3) return R(e4, 0 === e4.avail_out ? -5 : _);
+            if (n4.strm = e4, r3 = n4.last_flush, n4.last_flush = t4, n4.status === C) if (2 === n4.wrap) e4.adler = 0, U(n4, 31), U(n4, 139), U(n4, 8), n4.gzhead ? (U(n4, (n4.gzhead.text ? 1 : 0) + (n4.gzhead.hcrc ? 2 : 0) + (n4.gzhead.extra ? 4 : 0) + (n4.gzhead.name ? 8 : 0) + (n4.gzhead.comment ? 16 : 0)), U(n4, 255 & n4.gzhead.time), U(n4, n4.gzhead.time >> 8 & 255), U(n4, n4.gzhead.time >> 16 & 255), U(n4, n4.gzhead.time >> 24 & 255), U(n4, 9 === n4.level ? 2 : 2 <= n4.strategy || n4.level < 2 ? 4 : 0), U(n4, 255 & n4.gzhead.os), n4.gzhead.extra && n4.gzhead.extra.length && (U(n4, 255 & n4.gzhead.extra.length), U(n4, n4.gzhead.extra.length >> 8 & 255)), n4.gzhead.hcrc && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending, 0)), n4.gzindex = 0, n4.status = 69) : (U(n4, 0), U(n4, 0), U(n4, 0), U(n4, 0), U(n4, 0), U(n4, 9 === n4.level ? 2 : 2 <= n4.strategy || n4.level < 2 ? 4 : 0), U(n4, 3), n4.status = E);
             else {
-              var a2 = v + (n2.w_bits - 8 << 4) << 8;
-              a2 |= (2 <= n2.strategy || n2.level < 2 ? 0 : n2.level < 6 ? 1 : 6 === n2.level ? 2 : 3) << 6, 0 !== n2.strstart && (a2 |= 32), a2 += 31 - a2 % 31, n2.status = E, P(n2, a2), 0 !== n2.strstart && (P(n2, e2.adler >>> 16), P(n2, 65535 & e2.adler)), e2.adler = 1;
+              var a2 = v + (n4.w_bits - 8 << 4) << 8;
+              a2 |= (2 <= n4.strategy || n4.level < 2 ? 0 : n4.level < 6 ? 1 : 6 === n4.level ? 2 : 3) << 6, 0 !== n4.strstart && (a2 |= 32), a2 += 31 - a2 % 31, n4.status = E, P(n4, a2), 0 !== n4.strstart && (P(n4, e4.adler >>> 16), P(n4, 65535 & e4.adler)), e4.adler = 1;
             }
-            if (69 === n2.status) if (n2.gzhead.extra) {
-              for (i2 = n2.pending; n2.gzindex < (65535 & n2.gzhead.extra.length) && (n2.pending !== n2.pending_buf_size || (n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), F(e2), i2 = n2.pending, n2.pending !== n2.pending_buf_size)); ) U(n2, 255 & n2.gzhead.extra[n2.gzindex]), n2.gzindex++;
-              n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), n2.gzindex === n2.gzhead.extra.length && (n2.gzindex = 0, n2.status = 73);
-            } else n2.status = 73;
-            if (73 === n2.status) if (n2.gzhead.name) {
-              i2 = n2.pending;
+            if (69 === n4.status) if (n4.gzhead.extra) {
+              for (i2 = n4.pending; n4.gzindex < (65535 & n4.gzhead.extra.length) && (n4.pending !== n4.pending_buf_size || (n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), F(e4), i2 = n4.pending, n4.pending !== n4.pending_buf_size)); ) U(n4, 255 & n4.gzhead.extra[n4.gzindex]), n4.gzindex++;
+              n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), n4.gzindex === n4.gzhead.extra.length && (n4.gzindex = 0, n4.status = 73);
+            } else n4.status = 73;
+            if (73 === n4.status) if (n4.gzhead.name) {
+              i2 = n4.pending;
               do {
-                if (n2.pending === n2.pending_buf_size && (n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), F(e2), i2 = n2.pending, n2.pending === n2.pending_buf_size)) {
-                  s3 = 1;
+                if (n4.pending === n4.pending_buf_size && (n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), F(e4), i2 = n4.pending, n4.pending === n4.pending_buf_size)) {
+                  s4 = 1;
                   break;
                 }
-                s3 = n2.gzindex < n2.gzhead.name.length ? 255 & n2.gzhead.name.charCodeAt(n2.gzindex++) : 0, U(n2, s3);
-              } while (0 !== s3);
-              n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), 0 === s3 && (n2.gzindex = 0, n2.status = 91);
-            } else n2.status = 91;
-            if (91 === n2.status) if (n2.gzhead.comment) {
-              i2 = n2.pending;
+                s4 = n4.gzindex < n4.gzhead.name.length ? 255 & n4.gzhead.name.charCodeAt(n4.gzindex++) : 0, U(n4, s4);
+              } while (0 !== s4);
+              n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), 0 === s4 && (n4.gzindex = 0, n4.status = 91);
+            } else n4.status = 91;
+            if (91 === n4.status) if (n4.gzhead.comment) {
+              i2 = n4.pending;
               do {
-                if (n2.pending === n2.pending_buf_size && (n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), F(e2), i2 = n2.pending, n2.pending === n2.pending_buf_size)) {
-                  s3 = 1;
+                if (n4.pending === n4.pending_buf_size && (n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), F(e4), i2 = n4.pending, n4.pending === n4.pending_buf_size)) {
+                  s4 = 1;
                   break;
                 }
-                s3 = n2.gzindex < n2.gzhead.comment.length ? 255 & n2.gzhead.comment.charCodeAt(n2.gzindex++) : 0, U(n2, s3);
-              } while (0 !== s3);
-              n2.gzhead.hcrc && n2.pending > i2 && (e2.adler = p(e2.adler, n2.pending_buf, n2.pending - i2, i2)), 0 === s3 && (n2.status = 103);
-            } else n2.status = 103;
-            if (103 === n2.status && (n2.gzhead.hcrc ? (n2.pending + 2 > n2.pending_buf_size && F(e2), n2.pending + 2 <= n2.pending_buf_size && (U(n2, 255 & e2.adler), U(n2, e2.adler >> 8 & 255), e2.adler = 0, n2.status = E)) : n2.status = E), 0 !== n2.pending) {
-              if (F(e2), 0 === e2.avail_out) return n2.last_flush = -1, m;
-            } else if (0 === e2.avail_in && T(t2) <= T(r2) && t2 !== f2) return R(e2, -5);
-            if (666 === n2.status && 0 !== e2.avail_in) return R(e2, -5);
-            if (0 !== e2.avail_in || 0 !== n2.lookahead || t2 !== l && 666 !== n2.status) {
-              var o2 = 2 === n2.strategy ? (function(e3, t3) {
-                for (var r3; ; ) {
-                  if (0 === e3.lookahead && (j(e3), 0 === e3.lookahead)) {
-                    if (t3 === l) return A;
+                s4 = n4.gzindex < n4.gzhead.comment.length ? 255 & n4.gzhead.comment.charCodeAt(n4.gzindex++) : 0, U(n4, s4);
+              } while (0 !== s4);
+              n4.gzhead.hcrc && n4.pending > i2 && (e4.adler = p2(e4.adler, n4.pending_buf, n4.pending - i2, i2)), 0 === s4 && (n4.status = 103);
+            } else n4.status = 103;
+            if (103 === n4.status && (n4.gzhead.hcrc ? (n4.pending + 2 > n4.pending_buf_size && F(e4), n4.pending + 2 <= n4.pending_buf_size && (U(n4, 255 & e4.adler), U(n4, e4.adler >> 8 & 255), e4.adler = 0, n4.status = E)) : n4.status = E), 0 !== n4.pending) {
+              if (F(e4), 0 === e4.avail_out) return n4.last_flush = -1, m;
+            } else if (0 === e4.avail_in && T8(t4) <= T8(r3) && t4 !== f3) return R(e4, -5);
+            if (666 === n4.status && 0 !== e4.avail_in) return R(e4, -5);
+            if (0 !== e4.avail_in || 0 !== n4.lookahead || t4 !== l2 && 666 !== n4.status) {
+              var o3 = 2 === n4.strategy ? (function(e5, t5) {
+                for (var r4; ; ) {
+                  if (0 === e5.lookahead && (j(e5), 0 === e5.lookahead)) {
+                    if (t5 === l2) return A;
                     break;
                   }
-                  if (e3.match_length = 0, r3 = u2._tr_tally(e3, 0, e3.window[e3.strstart]), e3.lookahead--, e3.strstart++, r3 && (N(e3, false), 0 === e3.strm.avail_out)) return A;
+                  if (e5.match_length = 0, r4 = u2._tr_tally(e5, 0, e5.window[e5.strstart]), e5.lookahead--, e5.strstart++, r4 && (N(e5, false), 0 === e5.strm.avail_out)) return A;
                 }
-                return e3.insert = 0, t3 === f2 ? (N(e3, true), 0 === e3.strm.avail_out ? O : B) : e3.last_lit && (N(e3, false), 0 === e3.strm.avail_out) ? A : I;
-              })(n2, t2) : 3 === n2.strategy ? (function(e3, t3) {
-                for (var r3, n3, i3, s4, a3 = e3.window; ; ) {
-                  if (e3.lookahead <= S) {
-                    if (j(e3), e3.lookahead <= S && t3 === l) return A;
-                    if (0 === e3.lookahead) break;
+                return e5.insert = 0, t5 === f3 ? (N(e5, true), 0 === e5.strm.avail_out ? O : B) : e5.last_lit && (N(e5, false), 0 === e5.strm.avail_out) ? A : I;
+              })(n4, t4) : 3 === n4.strategy ? (function(e5, t5) {
+                for (var r4, n5, i3, s5, a3 = e5.window; ; ) {
+                  if (e5.lookahead <= S) {
+                    if (j(e5), e5.lookahead <= S && t5 === l2) return A;
+                    if (0 === e5.lookahead) break;
                   }
-                  if (e3.match_length = 0, e3.lookahead >= x && 0 < e3.strstart && (n3 = a3[i3 = e3.strstart - 1]) === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3]) {
-                    s4 = e3.strstart + S;
+                  if (e5.match_length = 0, e5.lookahead >= x && 0 < e5.strstart && (n5 = a3[i3 = e5.strstart - 1]) === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3]) {
+                    s5 = e5.strstart + S;
                     do {
-                    } while (n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && n3 === a3[++i3] && i3 < s4);
-                    e3.match_length = S - (s4 - i3), e3.match_length > e3.lookahead && (e3.match_length = e3.lookahead);
+                    } while (n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && n5 === a3[++i3] && i3 < s5);
+                    e5.match_length = S - (s5 - i3), e5.match_length > e5.lookahead && (e5.match_length = e5.lookahead);
                   }
-                  if (e3.match_length >= x ? (r3 = u2._tr_tally(e3, 1, e3.match_length - x), e3.lookahead -= e3.match_length, e3.strstart += e3.match_length, e3.match_length = 0) : (r3 = u2._tr_tally(e3, 0, e3.window[e3.strstart]), e3.lookahead--, e3.strstart++), r3 && (N(e3, false), 0 === e3.strm.avail_out)) return A;
+                  if (e5.match_length >= x ? (r4 = u2._tr_tally(e5, 1, e5.match_length - x), e5.lookahead -= e5.match_length, e5.strstart += e5.match_length, e5.match_length = 0) : (r4 = u2._tr_tally(e5, 0, e5.window[e5.strstart]), e5.lookahead--, e5.strstart++), r4 && (N(e5, false), 0 === e5.strm.avail_out)) return A;
                 }
-                return e3.insert = 0, t3 === f2 ? (N(e3, true), 0 === e3.strm.avail_out ? O : B) : e3.last_lit && (N(e3, false), 0 === e3.strm.avail_out) ? A : I;
-              })(n2, t2) : h[n2.level].func(n2, t2);
-              if (o2 !== O && o2 !== B || (n2.status = 666), o2 === A || o2 === O) return 0 === e2.avail_out && (n2.last_flush = -1), m;
-              if (o2 === I && (1 === t2 ? u2._tr_align(n2) : 5 !== t2 && (u2._tr_stored_block(n2, 0, 0, false), 3 === t2 && (D(n2.head), 0 === n2.lookahead && (n2.strstart = 0, n2.block_start = 0, n2.insert = 0))), F(e2), 0 === e2.avail_out)) return n2.last_flush = -1, m;
+                return e5.insert = 0, t5 === f3 ? (N(e5, true), 0 === e5.strm.avail_out ? O : B) : e5.last_lit && (N(e5, false), 0 === e5.strm.avail_out) ? A : I;
+              })(n4, t4) : h[n4.level].func(n4, t4);
+              if (o3 !== O && o3 !== B || (n4.status = 666), o3 === A || o3 === O) return 0 === e4.avail_out && (n4.last_flush = -1), m;
+              if (o3 === I && (1 === t4 ? u2._tr_align(n4) : 5 !== t4 && (u2._tr_stored_block(n4, 0, 0, false), 3 === t4 && (D(n4.head), 0 === n4.lookahead && (n4.strstart = 0, n4.block_start = 0, n4.insert = 0))), F(e4), 0 === e4.avail_out)) return n4.last_flush = -1, m;
             }
-            return t2 !== f2 ? m : n2.wrap <= 0 ? 1 : (2 === n2.wrap ? (U(n2, 255 & e2.adler), U(n2, e2.adler >> 8 & 255), U(n2, e2.adler >> 16 & 255), U(n2, e2.adler >> 24 & 255), U(n2, 255 & e2.total_in), U(n2, e2.total_in >> 8 & 255), U(n2, e2.total_in >> 16 & 255), U(n2, e2.total_in >> 24 & 255)) : (P(n2, e2.adler >>> 16), P(n2, 65535 & e2.adler)), F(e2), 0 < n2.wrap && (n2.wrap = -n2.wrap), 0 !== n2.pending ? m : 1);
-          }, r.deflateEnd = function(e2) {
-            var t2;
-            return e2 && e2.state ? (t2 = e2.state.status) !== C && 69 !== t2 && 73 !== t2 && 91 !== t2 && 103 !== t2 && t2 !== E && 666 !== t2 ? R(e2, _) : (e2.state = null, t2 === E ? R(e2, -3) : m) : _;
-          }, r.deflateSetDictionary = function(e2, t2) {
-            var r2, n2, i2, s3, a2, o2, h2, u3, l2 = t2.length;
-            if (!e2 || !e2.state) return _;
-            if (2 === (s3 = (r2 = e2.state).wrap) || 1 === s3 && r2.status !== C || r2.lookahead) return _;
-            for (1 === s3 && (e2.adler = d(e2.adler, t2, l2, 0)), r2.wrap = 0, l2 >= r2.w_size && (0 === s3 && (D(r2.head), r2.strstart = 0, r2.block_start = 0, r2.insert = 0), u3 = new c.Buf8(r2.w_size), c.arraySet(u3, t2, l2 - r2.w_size, r2.w_size, 0), t2 = u3, l2 = r2.w_size), a2 = e2.avail_in, o2 = e2.next_in, h2 = e2.input, e2.avail_in = l2, e2.next_in = 0, e2.input = t2, j(r2); r2.lookahead >= x; ) {
-              for (n2 = r2.strstart, i2 = r2.lookahead - (x - 1); r2.ins_h = (r2.ins_h << r2.hash_shift ^ r2.window[n2 + x - 1]) & r2.hash_mask, r2.prev[n2 & r2.w_mask] = r2.head[r2.ins_h], r2.head[r2.ins_h] = n2, n2++, --i2; ) ;
-              r2.strstart = n2, r2.lookahead = x - 1, j(r2);
+            return t4 !== f3 ? m : n4.wrap <= 0 ? 1 : (2 === n4.wrap ? (U(n4, 255 & e4.adler), U(n4, e4.adler >> 8 & 255), U(n4, e4.adler >> 16 & 255), U(n4, e4.adler >> 24 & 255), U(n4, 255 & e4.total_in), U(n4, e4.total_in >> 8 & 255), U(n4, e4.total_in >> 16 & 255), U(n4, e4.total_in >> 24 & 255)) : (P(n4, e4.adler >>> 16), P(n4, 65535 & e4.adler)), F(e4), 0 < n4.wrap && (n4.wrap = -n4.wrap), 0 !== n4.pending ? m : 1);
+          }, r2.deflateEnd = function(e4) {
+            var t4;
+            return e4 && e4.state ? (t4 = e4.state.status) !== C && 69 !== t4 && 73 !== t4 && 91 !== t4 && 103 !== t4 && t4 !== E && 666 !== t4 ? R(e4, _) : (e4.state = null, t4 === E ? R(e4, -3) : m) : _;
+          }, r2.deflateSetDictionary = function(e4, t4) {
+            var r3, n4, i2, s4, a2, o3, h2, u3, l3 = t4.length;
+            if (!e4 || !e4.state) return _;
+            if (2 === (s4 = (r3 = e4.state).wrap) || 1 === s4 && r3.status !== C || r3.lookahead) return _;
+            for (1 === s4 && (e4.adler = d(e4.adler, t4, l3, 0)), r3.wrap = 0, l3 >= r3.w_size && (0 === s4 && (D(r3.head), r3.strstart = 0, r3.block_start = 0, r3.insert = 0), u3 = new c.Buf8(r3.w_size), c.arraySet(u3, t4, l3 - r3.w_size, r3.w_size, 0), t4 = u3, l3 = r3.w_size), a2 = e4.avail_in, o3 = e4.next_in, h2 = e4.input, e4.avail_in = l3, e4.next_in = 0, e4.input = t4, j(r3); r3.lookahead >= x; ) {
+              for (n4 = r3.strstart, i2 = r3.lookahead - (x - 1); r3.ins_h = (r3.ins_h << r3.hash_shift ^ r3.window[n4 + x - 1]) & r3.hash_mask, r3.prev[n4 & r3.w_mask] = r3.head[r3.ins_h], r3.head[r3.ins_h] = n4, n4++, --i2; ) ;
+              r3.strstart = n4, r3.lookahead = x - 1, j(r3);
             }
-            return r2.strstart += r2.lookahead, r2.block_start = r2.strstart, r2.insert = r2.lookahead, r2.lookahead = 0, r2.match_length = r2.prev_length = x - 1, r2.match_available = 0, e2.next_in = o2, e2.input = h2, e2.avail_in = a2, r2.wrap = s3, m;
-          }, r.deflateInfo = "pako deflate (from Nodeca project)";
-        }, { "../utils/common": 41, "./adler32": 43, "./crc32": 45, "./messages": 51, "./trees": 52 }], 47: [function(e, t, r) {
+            return r3.strstart += r3.lookahead, r3.block_start = r3.strstart, r3.insert = r3.lookahead, r3.lookahead = 0, r3.match_length = r3.prev_length = x - 1, r3.match_available = 0, e4.next_in = o3, e4.input = h2, e4.avail_in = a2, r3.wrap = s4, m;
+          }, r2.deflateInfo = "pako deflate (from Nodeca project)";
+        }, { "../utils/common": 41, "./adler32": 43, "./crc32": 45, "./messages": 51, "./trees": 52 }], 47: [function(e3, t3, r2) {
           "use strict";
-          t.exports = function() {
+          t3.exports = function() {
             this.text = 0, this.time = 0, this.xflags = 0, this.os = 0, this.extra = null, this.extra_len = 0, this.name = "", this.comment = "", this.hcrc = 0, this.done = false;
           };
-        }, {}], 48: [function(e, t, r) {
+        }, {}], 48: [function(e3, t3, r2) {
           "use strict";
-          t.exports = function(e2, t2) {
-            var r2, n, i, s2, a, o, h, u2, l, f2, c, d, p, m, _, g, b, v, y, w, k, x, S, z, C;
-            r2 = e2.state, n = e2.next_in, z = e2.input, i = n + (e2.avail_in - 5), s2 = e2.next_out, C = e2.output, a = s2 - (t2 - e2.avail_out), o = s2 + (e2.avail_out - 257), h = r2.dmax, u2 = r2.wsize, l = r2.whave, f2 = r2.wnext, c = r2.window, d = r2.hold, p = r2.bits, m = r2.lencode, _ = r2.distcode, g = (1 << r2.lenbits) - 1, b = (1 << r2.distbits) - 1;
+          t3.exports = function(e4, t4) {
+            var r3, n3, i, s3, a, o2, h, u2, l2, f3, c, d, p2, m, _, g, b2, v, y, w, k, x, S, z, C;
+            r3 = e4.state, n3 = e4.next_in, z = e4.input, i = n3 + (e4.avail_in - 5), s3 = e4.next_out, C = e4.output, a = s3 - (t4 - e4.avail_out), o2 = s3 + (e4.avail_out - 257), h = r3.dmax, u2 = r3.wsize, l2 = r3.whave, f3 = r3.wnext, c = r3.window, d = r3.hold, p2 = r3.bits, m = r3.lencode, _ = r3.distcode, g = (1 << r3.lenbits) - 1, b2 = (1 << r3.distbits) - 1;
             e: do {
-              p < 15 && (d += z[n++] << p, p += 8, d += z[n++] << p, p += 8), v = m[d & g];
+              p2 < 15 && (d += z[n3++] << p2, p2 += 8, d += z[n3++] << p2, p2 += 8), v = m[d & g];
               t: for (; ; ) {
-                if (d >>>= y = v >>> 24, p -= y, 0 === (y = v >>> 16 & 255)) C[s2++] = 65535 & v;
+                if (d >>>= y = v >>> 24, p2 -= y, 0 === (y = v >>> 16 & 255)) C[s3++] = 65535 & v;
                 else {
                   if (!(16 & y)) {
                     if (0 == (64 & y)) {
@@ -1680,449 +1680,449 @@
                       continue t;
                     }
                     if (32 & y) {
-                      r2.mode = 12;
+                      r3.mode = 12;
                       break e;
                     }
-                    e2.msg = "invalid literal/length code", r2.mode = 30;
+                    e4.msg = "invalid literal/length code", r3.mode = 30;
                     break e;
                   }
-                  w = 65535 & v, (y &= 15) && (p < y && (d += z[n++] << p, p += 8), w += d & (1 << y) - 1, d >>>= y, p -= y), p < 15 && (d += z[n++] << p, p += 8, d += z[n++] << p, p += 8), v = _[d & b];
+                  w = 65535 & v, (y &= 15) && (p2 < y && (d += z[n3++] << p2, p2 += 8), w += d & (1 << y) - 1, d >>>= y, p2 -= y), p2 < 15 && (d += z[n3++] << p2, p2 += 8, d += z[n3++] << p2, p2 += 8), v = _[d & b2];
                   r: for (; ; ) {
-                    if (d >>>= y = v >>> 24, p -= y, !(16 & (y = v >>> 16 & 255))) {
+                    if (d >>>= y = v >>> 24, p2 -= y, !(16 & (y = v >>> 16 & 255))) {
                       if (0 == (64 & y)) {
                         v = _[(65535 & v) + (d & (1 << y) - 1)];
                         continue r;
                       }
-                      e2.msg = "invalid distance code", r2.mode = 30;
+                      e4.msg = "invalid distance code", r3.mode = 30;
                       break e;
                     }
-                    if (k = 65535 & v, p < (y &= 15) && (d += z[n++] << p, (p += 8) < y && (d += z[n++] << p, p += 8)), h < (k += d & (1 << y) - 1)) {
-                      e2.msg = "invalid distance too far back", r2.mode = 30;
+                    if (k = 65535 & v, p2 < (y &= 15) && (d += z[n3++] << p2, (p2 += 8) < y && (d += z[n3++] << p2, p2 += 8)), h < (k += d & (1 << y) - 1)) {
+                      e4.msg = "invalid distance too far back", r3.mode = 30;
                       break e;
                     }
-                    if (d >>>= y, p -= y, (y = s2 - a) < k) {
-                      if (l < (y = k - y) && r2.sane) {
-                        e2.msg = "invalid distance too far back", r2.mode = 30;
+                    if (d >>>= y, p2 -= y, (y = s3 - a) < k) {
+                      if (l2 < (y = k - y) && r3.sane) {
+                        e4.msg = "invalid distance too far back", r3.mode = 30;
                         break e;
                       }
-                      if (S = c, (x = 0) === f2) {
+                      if (S = c, (x = 0) === f3) {
                         if (x += u2 - y, y < w) {
-                          for (w -= y; C[s2++] = c[x++], --y; ) ;
-                          x = s2 - k, S = C;
+                          for (w -= y; C[s3++] = c[x++], --y; ) ;
+                          x = s3 - k, S = C;
                         }
-                      } else if (f2 < y) {
-                        if (x += u2 + f2 - y, (y -= f2) < w) {
-                          for (w -= y; C[s2++] = c[x++], --y; ) ;
-                          if (x = 0, f2 < w) {
-                            for (w -= y = f2; C[s2++] = c[x++], --y; ) ;
-                            x = s2 - k, S = C;
+                      } else if (f3 < y) {
+                        if (x += u2 + f3 - y, (y -= f3) < w) {
+                          for (w -= y; C[s3++] = c[x++], --y; ) ;
+                          if (x = 0, f3 < w) {
+                            for (w -= y = f3; C[s3++] = c[x++], --y; ) ;
+                            x = s3 - k, S = C;
                           }
                         }
-                      } else if (x += f2 - y, y < w) {
-                        for (w -= y; C[s2++] = c[x++], --y; ) ;
-                        x = s2 - k, S = C;
+                      } else if (x += f3 - y, y < w) {
+                        for (w -= y; C[s3++] = c[x++], --y; ) ;
+                        x = s3 - k, S = C;
                       }
-                      for (; 2 < w; ) C[s2++] = S[x++], C[s2++] = S[x++], C[s2++] = S[x++], w -= 3;
-                      w && (C[s2++] = S[x++], 1 < w && (C[s2++] = S[x++]));
+                      for (; 2 < w; ) C[s3++] = S[x++], C[s3++] = S[x++], C[s3++] = S[x++], w -= 3;
+                      w && (C[s3++] = S[x++], 1 < w && (C[s3++] = S[x++]));
                     } else {
-                      for (x = s2 - k; C[s2++] = C[x++], C[s2++] = C[x++], C[s2++] = C[x++], 2 < (w -= 3); ) ;
-                      w && (C[s2++] = C[x++], 1 < w && (C[s2++] = C[x++]));
+                      for (x = s3 - k; C[s3++] = C[x++], C[s3++] = C[x++], C[s3++] = C[x++], 2 < (w -= 3); ) ;
+                      w && (C[s3++] = C[x++], 1 < w && (C[s3++] = C[x++]));
                     }
                     break;
                   }
                 }
                 break;
               }
-            } while (n < i && s2 < o);
-            n -= w = p >> 3, d &= (1 << (p -= w << 3)) - 1, e2.next_in = n, e2.next_out = s2, e2.avail_in = n < i ? i - n + 5 : 5 - (n - i), e2.avail_out = s2 < o ? o - s2 + 257 : 257 - (s2 - o), r2.hold = d, r2.bits = p;
+            } while (n3 < i && s3 < o2);
+            n3 -= w = p2 >> 3, d &= (1 << (p2 -= w << 3)) - 1, e4.next_in = n3, e4.next_out = s3, e4.avail_in = n3 < i ? i - n3 + 5 : 5 - (n3 - i), e4.avail_out = s3 < o2 ? o2 - s3 + 257 : 257 - (s3 - o2), r3.hold = d, r3.bits = p2;
           };
-        }, {}], 49: [function(e, t, r) {
+        }, {}], 49: [function(e3, t3, r2) {
           "use strict";
-          var I = e("../utils/common"), O = e("./adler32"), B = e("./crc32"), R = e("./inffast"), T = e("./inftrees"), D = 1, F = 2, N = 0, U = -2, P = 1, n = 852, i = 592;
-          function L(e2) {
-            return (e2 >>> 24 & 255) + (e2 >>> 8 & 65280) + ((65280 & e2) << 8) + ((255 & e2) << 24);
+          var I = e3("../utils/common"), O = e3("./adler32"), B = e3("./crc32"), R = e3("./inffast"), T8 = e3("./inftrees"), D = 1, F = 2, N = 0, U = -2, P = 1, n3 = 852, i = 592;
+          function L(e4) {
+            return (e4 >>> 24 & 255) + (e4 >>> 8 & 65280) + ((65280 & e4) << 8) + ((255 & e4) << 24);
           }
-          function s2() {
+          function s3() {
             this.mode = 0, this.last = false, this.wrap = 0, this.havedict = false, this.flags = 0, this.dmax = 0, this.check = 0, this.total = 0, this.head = null, this.wbits = 0, this.wsize = 0, this.whave = 0, this.wnext = 0, this.window = null, this.hold = 0, this.bits = 0, this.length = 0, this.offset = 0, this.extra = 0, this.lencode = null, this.distcode = null, this.lenbits = 0, this.distbits = 0, this.ncode = 0, this.nlen = 0, this.ndist = 0, this.have = 0, this.next = null, this.lens = new I.Buf16(320), this.work = new I.Buf16(288), this.lendyn = null, this.distdyn = null, this.sane = 0, this.back = 0, this.was = 0;
           }
-          function a(e2) {
-            var t2;
-            return e2 && e2.state ? (t2 = e2.state, e2.total_in = e2.total_out = t2.total = 0, e2.msg = "", t2.wrap && (e2.adler = 1 & t2.wrap), t2.mode = P, t2.last = 0, t2.havedict = 0, t2.dmax = 32768, t2.head = null, t2.hold = 0, t2.bits = 0, t2.lencode = t2.lendyn = new I.Buf32(n), t2.distcode = t2.distdyn = new I.Buf32(i), t2.sane = 1, t2.back = -1, N) : U;
+          function a(e4) {
+            var t4;
+            return e4 && e4.state ? (t4 = e4.state, e4.total_in = e4.total_out = t4.total = 0, e4.msg = "", t4.wrap && (e4.adler = 1 & t4.wrap), t4.mode = P, t4.last = 0, t4.havedict = 0, t4.dmax = 32768, t4.head = null, t4.hold = 0, t4.bits = 0, t4.lencode = t4.lendyn = new I.Buf32(n3), t4.distcode = t4.distdyn = new I.Buf32(i), t4.sane = 1, t4.back = -1, N) : U;
           }
-          function o(e2) {
-            var t2;
-            return e2 && e2.state ? ((t2 = e2.state).wsize = 0, t2.whave = 0, t2.wnext = 0, a(e2)) : U;
+          function o2(e4) {
+            var t4;
+            return e4 && e4.state ? ((t4 = e4.state).wsize = 0, t4.whave = 0, t4.wnext = 0, a(e4)) : U;
           }
-          function h(e2, t2) {
-            var r2, n2;
-            return e2 && e2.state ? (n2 = e2.state, t2 < 0 ? (r2 = 0, t2 = -t2) : (r2 = 1 + (t2 >> 4), t2 < 48 && (t2 &= 15)), t2 && (t2 < 8 || 15 < t2) ? U : (null !== n2.window && n2.wbits !== t2 && (n2.window = null), n2.wrap = r2, n2.wbits = t2, o(e2))) : U;
+          function h(e4, t4) {
+            var r3, n4;
+            return e4 && e4.state ? (n4 = e4.state, t4 < 0 ? (r3 = 0, t4 = -t4) : (r3 = 1 + (t4 >> 4), t4 < 48 && (t4 &= 15)), t4 && (t4 < 8 || 15 < t4) ? U : (null !== n4.window && n4.wbits !== t4 && (n4.window = null), n4.wrap = r3, n4.wbits = t4, o2(e4))) : U;
           }
-          function u2(e2, t2) {
-            var r2, n2;
-            return e2 ? (n2 = new s2(), (e2.state = n2).window = null, (r2 = h(e2, t2)) !== N && (e2.state = null), r2) : U;
+          function u2(e4, t4) {
+            var r3, n4;
+            return e4 ? (n4 = new s3(), (e4.state = n4).window = null, (r3 = h(e4, t4)) !== N && (e4.state = null), r3) : U;
           }
-          var l, f2, c = true;
-          function j(e2) {
+          var l2, f3, c = true;
+          function j(e4) {
             if (c) {
-              var t2;
-              for (l = new I.Buf32(512), f2 = new I.Buf32(32), t2 = 0; t2 < 144; ) e2.lens[t2++] = 8;
-              for (; t2 < 256; ) e2.lens[t2++] = 9;
-              for (; t2 < 280; ) e2.lens[t2++] = 7;
-              for (; t2 < 288; ) e2.lens[t2++] = 8;
-              for (T(D, e2.lens, 0, 288, l, 0, e2.work, { bits: 9 }), t2 = 0; t2 < 32; ) e2.lens[t2++] = 5;
-              T(F, e2.lens, 0, 32, f2, 0, e2.work, { bits: 5 }), c = false;
+              var t4;
+              for (l2 = new I.Buf32(512), f3 = new I.Buf32(32), t4 = 0; t4 < 144; ) e4.lens[t4++] = 8;
+              for (; t4 < 256; ) e4.lens[t4++] = 9;
+              for (; t4 < 280; ) e4.lens[t4++] = 7;
+              for (; t4 < 288; ) e4.lens[t4++] = 8;
+              for (T8(D, e4.lens, 0, 288, l2, 0, e4.work, { bits: 9 }), t4 = 0; t4 < 32; ) e4.lens[t4++] = 5;
+              T8(F, e4.lens, 0, 32, f3, 0, e4.work, { bits: 5 }), c = false;
             }
-            e2.lencode = l, e2.lenbits = 9, e2.distcode = f2, e2.distbits = 5;
+            e4.lencode = l2, e4.lenbits = 9, e4.distcode = f3, e4.distbits = 5;
           }
-          function Z(e2, t2, r2, n2) {
-            var i2, s3 = e2.state;
-            return null === s3.window && (s3.wsize = 1 << s3.wbits, s3.wnext = 0, s3.whave = 0, s3.window = new I.Buf8(s3.wsize)), n2 >= s3.wsize ? (I.arraySet(s3.window, t2, r2 - s3.wsize, s3.wsize, 0), s3.wnext = 0, s3.whave = s3.wsize) : (n2 < (i2 = s3.wsize - s3.wnext) && (i2 = n2), I.arraySet(s3.window, t2, r2 - n2, i2, s3.wnext), (n2 -= i2) ? (I.arraySet(s3.window, t2, r2 - n2, n2, 0), s3.wnext = n2, s3.whave = s3.wsize) : (s3.wnext += i2, s3.wnext === s3.wsize && (s3.wnext = 0), s3.whave < s3.wsize && (s3.whave += i2))), 0;
+          function Z(e4, t4, r3, n4) {
+            var i2, s4 = e4.state;
+            return null === s4.window && (s4.wsize = 1 << s4.wbits, s4.wnext = 0, s4.whave = 0, s4.window = new I.Buf8(s4.wsize)), n4 >= s4.wsize ? (I.arraySet(s4.window, t4, r3 - s4.wsize, s4.wsize, 0), s4.wnext = 0, s4.whave = s4.wsize) : (n4 < (i2 = s4.wsize - s4.wnext) && (i2 = n4), I.arraySet(s4.window, t4, r3 - n4, i2, s4.wnext), (n4 -= i2) ? (I.arraySet(s4.window, t4, r3 - n4, n4, 0), s4.wnext = n4, s4.whave = s4.wsize) : (s4.wnext += i2, s4.wnext === s4.wsize && (s4.wnext = 0), s4.whave < s4.wsize && (s4.whave += i2))), 0;
           }
-          r.inflateReset = o, r.inflateReset2 = h, r.inflateResetKeep = a, r.inflateInit = function(e2) {
-            return u2(e2, 15);
-          }, r.inflateInit2 = u2, r.inflate = function(e2, t2) {
-            var r2, n2, i2, s3, a2, o2, h2, u3, l2, f3, c2, d, p, m, _, g, b, v, y, w, k, x, S, z, C = 0, E = new I.Buf8(4), A = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
-            if (!e2 || !e2.state || !e2.output || !e2.input && 0 !== e2.avail_in) return U;
-            12 === (r2 = e2.state).mode && (r2.mode = 13), a2 = e2.next_out, i2 = e2.output, h2 = e2.avail_out, s3 = e2.next_in, n2 = e2.input, o2 = e2.avail_in, u3 = r2.hold, l2 = r2.bits, f3 = o2, c2 = h2, x = N;
-            e: for (; ; ) switch (r2.mode) {
+          r2.inflateReset = o2, r2.inflateReset2 = h, r2.inflateResetKeep = a, r2.inflateInit = function(e4) {
+            return u2(e4, 15);
+          }, r2.inflateInit2 = u2, r2.inflate = function(e4, t4) {
+            var r3, n4, i2, s4, a2, o3, h2, u3, l3, f4, c2, d, p2, m, _, g, b2, v, y, w, k, x, S, z, C = 0, E = new I.Buf8(4), A = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
+            if (!e4 || !e4.state || !e4.output || !e4.input && 0 !== e4.avail_in) return U;
+            12 === (r3 = e4.state).mode && (r3.mode = 13), a2 = e4.next_out, i2 = e4.output, h2 = e4.avail_out, s4 = e4.next_in, n4 = e4.input, o3 = e4.avail_in, u3 = r3.hold, l3 = r3.bits, f4 = o3, c2 = h2, x = N;
+            e: for (; ; ) switch (r3.mode) {
               case P:
-                if (0 === r2.wrap) {
-                  r2.mode = 13;
+                if (0 === r3.wrap) {
+                  r3.mode = 13;
                   break;
                 }
-                for (; l2 < 16; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 16; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                if (2 & r2.wrap && 35615 === u3) {
-                  E[r2.check = 0] = 255 & u3, E[1] = u3 >>> 8 & 255, r2.check = B(r2.check, E, 2, 0), l2 = u3 = 0, r2.mode = 2;
+                if (2 & r3.wrap && 35615 === u3) {
+                  E[r3.check = 0] = 255 & u3, E[1] = u3 >>> 8 & 255, r3.check = B(r3.check, E, 2, 0), l3 = u3 = 0, r3.mode = 2;
                   break;
                 }
-                if (r2.flags = 0, r2.head && (r2.head.done = false), !(1 & r2.wrap) || (((255 & u3) << 8) + (u3 >> 8)) % 31) {
-                  e2.msg = "incorrect header check", r2.mode = 30;
+                if (r3.flags = 0, r3.head && (r3.head.done = false), !(1 & r3.wrap) || (((255 & u3) << 8) + (u3 >> 8)) % 31) {
+                  e4.msg = "incorrect header check", r3.mode = 30;
                   break;
                 }
                 if (8 != (15 & u3)) {
-                  e2.msg = "unknown compression method", r2.mode = 30;
+                  e4.msg = "unknown compression method", r3.mode = 30;
                   break;
                 }
-                if (l2 -= 4, k = 8 + (15 & (u3 >>>= 4)), 0 === r2.wbits) r2.wbits = k;
-                else if (k > r2.wbits) {
-                  e2.msg = "invalid window size", r2.mode = 30;
+                if (l3 -= 4, k = 8 + (15 & (u3 >>>= 4)), 0 === r3.wbits) r3.wbits = k;
+                else if (k > r3.wbits) {
+                  e4.msg = "invalid window size", r3.mode = 30;
                   break;
                 }
-                r2.dmax = 1 << k, e2.adler = r2.check = 1, r2.mode = 512 & u3 ? 10 : 12, l2 = u3 = 0;
+                r3.dmax = 1 << k, e4.adler = r3.check = 1, r3.mode = 512 & u3 ? 10 : 12, l3 = u3 = 0;
                 break;
               case 2:
-                for (; l2 < 16; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 16; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                if (r2.flags = u3, 8 != (255 & r2.flags)) {
-                  e2.msg = "unknown compression method", r2.mode = 30;
+                if (r3.flags = u3, 8 != (255 & r3.flags)) {
+                  e4.msg = "unknown compression method", r3.mode = 30;
                   break;
                 }
-                if (57344 & r2.flags) {
-                  e2.msg = "unknown header flags set", r2.mode = 30;
+                if (57344 & r3.flags) {
+                  e4.msg = "unknown header flags set", r3.mode = 30;
                   break;
                 }
-                r2.head && (r2.head.text = u3 >> 8 & 1), 512 & r2.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r2.check = B(r2.check, E, 2, 0)), l2 = u3 = 0, r2.mode = 3;
+                r3.head && (r3.head.text = u3 >> 8 & 1), 512 & r3.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r3.check = B(r3.check, E, 2, 0)), l3 = u3 = 0, r3.mode = 3;
               case 3:
-                for (; l2 < 32; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 32; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                r2.head && (r2.head.time = u3), 512 & r2.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, E[2] = u3 >>> 16 & 255, E[3] = u3 >>> 24 & 255, r2.check = B(r2.check, E, 4, 0)), l2 = u3 = 0, r2.mode = 4;
+                r3.head && (r3.head.time = u3), 512 & r3.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, E[2] = u3 >>> 16 & 255, E[3] = u3 >>> 24 & 255, r3.check = B(r3.check, E, 4, 0)), l3 = u3 = 0, r3.mode = 4;
               case 4:
-                for (; l2 < 16; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 16; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                r2.head && (r2.head.xflags = 255 & u3, r2.head.os = u3 >> 8), 512 & r2.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r2.check = B(r2.check, E, 2, 0)), l2 = u3 = 0, r2.mode = 5;
+                r3.head && (r3.head.xflags = 255 & u3, r3.head.os = u3 >> 8), 512 & r3.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r3.check = B(r3.check, E, 2, 0)), l3 = u3 = 0, r3.mode = 5;
               case 5:
-                if (1024 & r2.flags) {
-                  for (; l2 < 16; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                if (1024 & r3.flags) {
+                  for (; l3 < 16; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  r2.length = u3, r2.head && (r2.head.extra_len = u3), 512 & r2.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r2.check = B(r2.check, E, 2, 0)), l2 = u3 = 0;
-                } else r2.head && (r2.head.extra = null);
-                r2.mode = 6;
+                  r3.length = u3, r3.head && (r3.head.extra_len = u3), 512 & r3.flags && (E[0] = 255 & u3, E[1] = u3 >>> 8 & 255, r3.check = B(r3.check, E, 2, 0)), l3 = u3 = 0;
+                } else r3.head && (r3.head.extra = null);
+                r3.mode = 6;
               case 6:
-                if (1024 & r2.flags && (o2 < (d = r2.length) && (d = o2), d && (r2.head && (k = r2.head.extra_len - r2.length, r2.head.extra || (r2.head.extra = new Array(r2.head.extra_len)), I.arraySet(r2.head.extra, n2, s3, d, k)), 512 & r2.flags && (r2.check = B(r2.check, n2, d, s3)), o2 -= d, s3 += d, r2.length -= d), r2.length)) break e;
-                r2.length = 0, r2.mode = 7;
+                if (1024 & r3.flags && (o3 < (d = r3.length) && (d = o3), d && (r3.head && (k = r3.head.extra_len - r3.length, r3.head.extra || (r3.head.extra = new Array(r3.head.extra_len)), I.arraySet(r3.head.extra, n4, s4, d, k)), 512 & r3.flags && (r3.check = B(r3.check, n4, d, s4)), o3 -= d, s4 += d, r3.length -= d), r3.length)) break e;
+                r3.length = 0, r3.mode = 7;
               case 7:
-                if (2048 & r2.flags) {
-                  if (0 === o2) break e;
-                  for (d = 0; k = n2[s3 + d++], r2.head && k && r2.length < 65536 && (r2.head.name += String.fromCharCode(k)), k && d < o2; ) ;
-                  if (512 & r2.flags && (r2.check = B(r2.check, n2, d, s3)), o2 -= d, s3 += d, k) break e;
-                } else r2.head && (r2.head.name = null);
-                r2.length = 0, r2.mode = 8;
+                if (2048 & r3.flags) {
+                  if (0 === o3) break e;
+                  for (d = 0; k = n4[s4 + d++], r3.head && k && r3.length < 65536 && (r3.head.name += String.fromCharCode(k)), k && d < o3; ) ;
+                  if (512 & r3.flags && (r3.check = B(r3.check, n4, d, s4)), o3 -= d, s4 += d, k) break e;
+                } else r3.head && (r3.head.name = null);
+                r3.length = 0, r3.mode = 8;
               case 8:
-                if (4096 & r2.flags) {
-                  if (0 === o2) break e;
-                  for (d = 0; k = n2[s3 + d++], r2.head && k && r2.length < 65536 && (r2.head.comment += String.fromCharCode(k)), k && d < o2; ) ;
-                  if (512 & r2.flags && (r2.check = B(r2.check, n2, d, s3)), o2 -= d, s3 += d, k) break e;
-                } else r2.head && (r2.head.comment = null);
-                r2.mode = 9;
+                if (4096 & r3.flags) {
+                  if (0 === o3) break e;
+                  for (d = 0; k = n4[s4 + d++], r3.head && k && r3.length < 65536 && (r3.head.comment += String.fromCharCode(k)), k && d < o3; ) ;
+                  if (512 & r3.flags && (r3.check = B(r3.check, n4, d, s4)), o3 -= d, s4 += d, k) break e;
+                } else r3.head && (r3.head.comment = null);
+                r3.mode = 9;
               case 9:
-                if (512 & r2.flags) {
-                  for (; l2 < 16; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                if (512 & r3.flags) {
+                  for (; l3 < 16; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  if (u3 !== (65535 & r2.check)) {
-                    e2.msg = "header crc mismatch", r2.mode = 30;
+                  if (u3 !== (65535 & r3.check)) {
+                    e4.msg = "header crc mismatch", r3.mode = 30;
                     break;
                   }
-                  l2 = u3 = 0;
+                  l3 = u3 = 0;
                 }
-                r2.head && (r2.head.hcrc = r2.flags >> 9 & 1, r2.head.done = true), e2.adler = r2.check = 0, r2.mode = 12;
+                r3.head && (r3.head.hcrc = r3.flags >> 9 & 1, r3.head.done = true), e4.adler = r3.check = 0, r3.mode = 12;
                 break;
               case 10:
-                for (; l2 < 32; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 32; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                e2.adler = r2.check = L(u3), l2 = u3 = 0, r2.mode = 11;
+                e4.adler = r3.check = L(u3), l3 = u3 = 0, r3.mode = 11;
               case 11:
-                if (0 === r2.havedict) return e2.next_out = a2, e2.avail_out = h2, e2.next_in = s3, e2.avail_in = o2, r2.hold = u3, r2.bits = l2, 2;
-                e2.adler = r2.check = 1, r2.mode = 12;
+                if (0 === r3.havedict) return e4.next_out = a2, e4.avail_out = h2, e4.next_in = s4, e4.avail_in = o3, r3.hold = u3, r3.bits = l3, 2;
+                e4.adler = r3.check = 1, r3.mode = 12;
               case 12:
-                if (5 === t2 || 6 === t2) break e;
+                if (5 === t4 || 6 === t4) break e;
               case 13:
-                if (r2.last) {
-                  u3 >>>= 7 & l2, l2 -= 7 & l2, r2.mode = 27;
+                if (r3.last) {
+                  u3 >>>= 7 & l3, l3 -= 7 & l3, r3.mode = 27;
                   break;
                 }
-                for (; l2 < 3; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 3; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                switch (r2.last = 1 & u3, l2 -= 1, 3 & (u3 >>>= 1)) {
+                switch (r3.last = 1 & u3, l3 -= 1, 3 & (u3 >>>= 1)) {
                   case 0:
-                    r2.mode = 14;
+                    r3.mode = 14;
                     break;
                   case 1:
-                    if (j(r2), r2.mode = 20, 6 !== t2) break;
-                    u3 >>>= 2, l2 -= 2;
+                    if (j(r3), r3.mode = 20, 6 !== t4) break;
+                    u3 >>>= 2, l3 -= 2;
                     break e;
                   case 2:
-                    r2.mode = 17;
+                    r3.mode = 17;
                     break;
                   case 3:
-                    e2.msg = "invalid block type", r2.mode = 30;
+                    e4.msg = "invalid block type", r3.mode = 30;
                 }
-                u3 >>>= 2, l2 -= 2;
+                u3 >>>= 2, l3 -= 2;
                 break;
               case 14:
-                for (u3 >>>= 7 & l2, l2 -= 7 & l2; l2 < 32; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (u3 >>>= 7 & l3, l3 -= 7 & l3; l3 < 32; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
                 if ((65535 & u3) != (u3 >>> 16 ^ 65535)) {
-                  e2.msg = "invalid stored block lengths", r2.mode = 30;
+                  e4.msg = "invalid stored block lengths", r3.mode = 30;
                   break;
                 }
-                if (r2.length = 65535 & u3, l2 = u3 = 0, r2.mode = 15, 6 === t2) break e;
+                if (r3.length = 65535 & u3, l3 = u3 = 0, r3.mode = 15, 6 === t4) break e;
               case 15:
-                r2.mode = 16;
+                r3.mode = 16;
               case 16:
-                if (d = r2.length) {
-                  if (o2 < d && (d = o2), h2 < d && (d = h2), 0 === d) break e;
-                  I.arraySet(i2, n2, s3, d, a2), o2 -= d, s3 += d, h2 -= d, a2 += d, r2.length -= d;
+                if (d = r3.length) {
+                  if (o3 < d && (d = o3), h2 < d && (d = h2), 0 === d) break e;
+                  I.arraySet(i2, n4, s4, d, a2), o3 -= d, s4 += d, h2 -= d, a2 += d, r3.length -= d;
                   break;
                 }
-                r2.mode = 12;
+                r3.mode = 12;
                 break;
               case 17:
-                for (; l2 < 14; ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; l3 < 14; ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
-                if (r2.nlen = 257 + (31 & u3), u3 >>>= 5, l2 -= 5, r2.ndist = 1 + (31 & u3), u3 >>>= 5, l2 -= 5, r2.ncode = 4 + (15 & u3), u3 >>>= 4, l2 -= 4, 286 < r2.nlen || 30 < r2.ndist) {
-                  e2.msg = "too many length or distance symbols", r2.mode = 30;
+                if (r3.nlen = 257 + (31 & u3), u3 >>>= 5, l3 -= 5, r3.ndist = 1 + (31 & u3), u3 >>>= 5, l3 -= 5, r3.ncode = 4 + (15 & u3), u3 >>>= 4, l3 -= 4, 286 < r3.nlen || 30 < r3.ndist) {
+                  e4.msg = "too many length or distance symbols", r3.mode = 30;
                   break;
                 }
-                r2.have = 0, r2.mode = 18;
+                r3.have = 0, r3.mode = 18;
               case 18:
-                for (; r2.have < r2.ncode; ) {
-                  for (; l2 < 3; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; r3.have < r3.ncode; ) {
+                  for (; l3 < 3; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  r2.lens[A[r2.have++]] = 7 & u3, u3 >>>= 3, l2 -= 3;
+                  r3.lens[A[r3.have++]] = 7 & u3, u3 >>>= 3, l3 -= 3;
                 }
-                for (; r2.have < 19; ) r2.lens[A[r2.have++]] = 0;
-                if (r2.lencode = r2.lendyn, r2.lenbits = 7, S = { bits: r2.lenbits }, x = T(0, r2.lens, 0, 19, r2.lencode, 0, r2.work, S), r2.lenbits = S.bits, x) {
-                  e2.msg = "invalid code lengths set", r2.mode = 30;
+                for (; r3.have < 19; ) r3.lens[A[r3.have++]] = 0;
+                if (r3.lencode = r3.lendyn, r3.lenbits = 7, S = { bits: r3.lenbits }, x = T8(0, r3.lens, 0, 19, r3.lencode, 0, r3.work, S), r3.lenbits = S.bits, x) {
+                  e4.msg = "invalid code lengths set", r3.mode = 30;
                   break;
                 }
-                r2.have = 0, r2.mode = 19;
+                r3.have = 0, r3.mode = 19;
               case 19:
-                for (; r2.have < r2.nlen + r2.ndist; ) {
-                  for (; g = (C = r2.lencode[u3 & (1 << r2.lenbits) - 1]) >>> 16 & 255, b = 65535 & C, !((_ = C >>> 24) <= l2); ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; r3.have < r3.nlen + r3.ndist; ) {
+                  for (; g = (C = r3.lencode[u3 & (1 << r3.lenbits) - 1]) >>> 16 & 255, b2 = 65535 & C, !((_ = C >>> 24) <= l3); ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  if (b < 16) u3 >>>= _, l2 -= _, r2.lens[r2.have++] = b;
+                  if (b2 < 16) u3 >>>= _, l3 -= _, r3.lens[r3.have++] = b2;
                   else {
-                    if (16 === b) {
-                      for (z = _ + 2; l2 < z; ) {
-                        if (0 === o2) break e;
-                        o2--, u3 += n2[s3++] << l2, l2 += 8;
+                    if (16 === b2) {
+                      for (z = _ + 2; l3 < z; ) {
+                        if (0 === o3) break e;
+                        o3--, u3 += n4[s4++] << l3, l3 += 8;
                       }
-                      if (u3 >>>= _, l2 -= _, 0 === r2.have) {
-                        e2.msg = "invalid bit length repeat", r2.mode = 30;
+                      if (u3 >>>= _, l3 -= _, 0 === r3.have) {
+                        e4.msg = "invalid bit length repeat", r3.mode = 30;
                         break;
                       }
-                      k = r2.lens[r2.have - 1], d = 3 + (3 & u3), u3 >>>= 2, l2 -= 2;
-                    } else if (17 === b) {
-                      for (z = _ + 3; l2 < z; ) {
-                        if (0 === o2) break e;
-                        o2--, u3 += n2[s3++] << l2, l2 += 8;
+                      k = r3.lens[r3.have - 1], d = 3 + (3 & u3), u3 >>>= 2, l3 -= 2;
+                    } else if (17 === b2) {
+                      for (z = _ + 3; l3 < z; ) {
+                        if (0 === o3) break e;
+                        o3--, u3 += n4[s4++] << l3, l3 += 8;
                       }
-                      l2 -= _, k = 0, d = 3 + (7 & (u3 >>>= _)), u3 >>>= 3, l2 -= 3;
+                      l3 -= _, k = 0, d = 3 + (7 & (u3 >>>= _)), u3 >>>= 3, l3 -= 3;
                     } else {
-                      for (z = _ + 7; l2 < z; ) {
-                        if (0 === o2) break e;
-                        o2--, u3 += n2[s3++] << l2, l2 += 8;
+                      for (z = _ + 7; l3 < z; ) {
+                        if (0 === o3) break e;
+                        o3--, u3 += n4[s4++] << l3, l3 += 8;
                       }
-                      l2 -= _, k = 0, d = 11 + (127 & (u3 >>>= _)), u3 >>>= 7, l2 -= 7;
+                      l3 -= _, k = 0, d = 11 + (127 & (u3 >>>= _)), u3 >>>= 7, l3 -= 7;
                     }
-                    if (r2.have + d > r2.nlen + r2.ndist) {
-                      e2.msg = "invalid bit length repeat", r2.mode = 30;
+                    if (r3.have + d > r3.nlen + r3.ndist) {
+                      e4.msg = "invalid bit length repeat", r3.mode = 30;
                       break;
                     }
-                    for (; d--; ) r2.lens[r2.have++] = k;
+                    for (; d--; ) r3.lens[r3.have++] = k;
                   }
                 }
-                if (30 === r2.mode) break;
-                if (0 === r2.lens[256]) {
-                  e2.msg = "invalid code -- missing end-of-block", r2.mode = 30;
+                if (30 === r3.mode) break;
+                if (0 === r3.lens[256]) {
+                  e4.msg = "invalid code -- missing end-of-block", r3.mode = 30;
                   break;
                 }
-                if (r2.lenbits = 9, S = { bits: r2.lenbits }, x = T(D, r2.lens, 0, r2.nlen, r2.lencode, 0, r2.work, S), r2.lenbits = S.bits, x) {
-                  e2.msg = "invalid literal/lengths set", r2.mode = 30;
+                if (r3.lenbits = 9, S = { bits: r3.lenbits }, x = T8(D, r3.lens, 0, r3.nlen, r3.lencode, 0, r3.work, S), r3.lenbits = S.bits, x) {
+                  e4.msg = "invalid literal/lengths set", r3.mode = 30;
                   break;
                 }
-                if (r2.distbits = 6, r2.distcode = r2.distdyn, S = { bits: r2.distbits }, x = T(F, r2.lens, r2.nlen, r2.ndist, r2.distcode, 0, r2.work, S), r2.distbits = S.bits, x) {
-                  e2.msg = "invalid distances set", r2.mode = 30;
+                if (r3.distbits = 6, r3.distcode = r3.distdyn, S = { bits: r3.distbits }, x = T8(F, r3.lens, r3.nlen, r3.ndist, r3.distcode, 0, r3.work, S), r3.distbits = S.bits, x) {
+                  e4.msg = "invalid distances set", r3.mode = 30;
                   break;
                 }
-                if (r2.mode = 20, 6 === t2) break e;
+                if (r3.mode = 20, 6 === t4) break e;
               case 20:
-                r2.mode = 21;
+                r3.mode = 21;
               case 21:
-                if (6 <= o2 && 258 <= h2) {
-                  e2.next_out = a2, e2.avail_out = h2, e2.next_in = s3, e2.avail_in = o2, r2.hold = u3, r2.bits = l2, R(e2, c2), a2 = e2.next_out, i2 = e2.output, h2 = e2.avail_out, s3 = e2.next_in, n2 = e2.input, o2 = e2.avail_in, u3 = r2.hold, l2 = r2.bits, 12 === r2.mode && (r2.back = -1);
+                if (6 <= o3 && 258 <= h2) {
+                  e4.next_out = a2, e4.avail_out = h2, e4.next_in = s4, e4.avail_in = o3, r3.hold = u3, r3.bits = l3, R(e4, c2), a2 = e4.next_out, i2 = e4.output, h2 = e4.avail_out, s4 = e4.next_in, n4 = e4.input, o3 = e4.avail_in, u3 = r3.hold, l3 = r3.bits, 12 === r3.mode && (r3.back = -1);
                   break;
                 }
-                for (r2.back = 0; g = (C = r2.lencode[u3 & (1 << r2.lenbits) - 1]) >>> 16 & 255, b = 65535 & C, !((_ = C >>> 24) <= l2); ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (r3.back = 0; g = (C = r3.lencode[u3 & (1 << r3.lenbits) - 1]) >>> 16 & 255, b2 = 65535 & C, !((_ = C >>> 24) <= l3); ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
                 if (g && 0 == (240 & g)) {
-                  for (v = _, y = g, w = b; g = (C = r2.lencode[w + ((u3 & (1 << v + y) - 1) >> v)]) >>> 16 & 255, b = 65535 & C, !(v + (_ = C >>> 24) <= l2); ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                  for (v = _, y = g, w = b2; g = (C = r3.lencode[w + ((u3 & (1 << v + y) - 1) >> v)]) >>> 16 & 255, b2 = 65535 & C, !(v + (_ = C >>> 24) <= l3); ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  u3 >>>= v, l2 -= v, r2.back += v;
+                  u3 >>>= v, l3 -= v, r3.back += v;
                 }
-                if (u3 >>>= _, l2 -= _, r2.back += _, r2.length = b, 0 === g) {
-                  r2.mode = 26;
+                if (u3 >>>= _, l3 -= _, r3.back += _, r3.length = b2, 0 === g) {
+                  r3.mode = 26;
                   break;
                 }
                 if (32 & g) {
-                  r2.back = -1, r2.mode = 12;
+                  r3.back = -1, r3.mode = 12;
                   break;
                 }
                 if (64 & g) {
-                  e2.msg = "invalid literal/length code", r2.mode = 30;
+                  e4.msg = "invalid literal/length code", r3.mode = 30;
                   break;
                 }
-                r2.extra = 15 & g, r2.mode = 22;
+                r3.extra = 15 & g, r3.mode = 22;
               case 22:
-                if (r2.extra) {
-                  for (z = r2.extra; l2 < z; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                if (r3.extra) {
+                  for (z = r3.extra; l3 < z; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  r2.length += u3 & (1 << r2.extra) - 1, u3 >>>= r2.extra, l2 -= r2.extra, r2.back += r2.extra;
+                  r3.length += u3 & (1 << r3.extra) - 1, u3 >>>= r3.extra, l3 -= r3.extra, r3.back += r3.extra;
                 }
-                r2.was = r2.length, r2.mode = 23;
+                r3.was = r3.length, r3.mode = 23;
               case 23:
-                for (; g = (C = r2.distcode[u3 & (1 << r2.distbits) - 1]) >>> 16 & 255, b = 65535 & C, !((_ = C >>> 24) <= l2); ) {
-                  if (0 === o2) break e;
-                  o2--, u3 += n2[s3++] << l2, l2 += 8;
+                for (; g = (C = r3.distcode[u3 & (1 << r3.distbits) - 1]) >>> 16 & 255, b2 = 65535 & C, !((_ = C >>> 24) <= l3); ) {
+                  if (0 === o3) break e;
+                  o3--, u3 += n4[s4++] << l3, l3 += 8;
                 }
                 if (0 == (240 & g)) {
-                  for (v = _, y = g, w = b; g = (C = r2.distcode[w + ((u3 & (1 << v + y) - 1) >> v)]) >>> 16 & 255, b = 65535 & C, !(v + (_ = C >>> 24) <= l2); ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                  for (v = _, y = g, w = b2; g = (C = r3.distcode[w + ((u3 & (1 << v + y) - 1) >> v)]) >>> 16 & 255, b2 = 65535 & C, !(v + (_ = C >>> 24) <= l3); ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  u3 >>>= v, l2 -= v, r2.back += v;
+                  u3 >>>= v, l3 -= v, r3.back += v;
                 }
-                if (u3 >>>= _, l2 -= _, r2.back += _, 64 & g) {
-                  e2.msg = "invalid distance code", r2.mode = 30;
+                if (u3 >>>= _, l3 -= _, r3.back += _, 64 & g) {
+                  e4.msg = "invalid distance code", r3.mode = 30;
                   break;
                 }
-                r2.offset = b, r2.extra = 15 & g, r2.mode = 24;
+                r3.offset = b2, r3.extra = 15 & g, r3.mode = 24;
               case 24:
-                if (r2.extra) {
-                  for (z = r2.extra; l2 < z; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                if (r3.extra) {
+                  for (z = r3.extra; l3 < z; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  r2.offset += u3 & (1 << r2.extra) - 1, u3 >>>= r2.extra, l2 -= r2.extra, r2.back += r2.extra;
+                  r3.offset += u3 & (1 << r3.extra) - 1, u3 >>>= r3.extra, l3 -= r3.extra, r3.back += r3.extra;
                 }
-                if (r2.offset > r2.dmax) {
-                  e2.msg = "invalid distance too far back", r2.mode = 30;
+                if (r3.offset > r3.dmax) {
+                  e4.msg = "invalid distance too far back", r3.mode = 30;
                   break;
                 }
-                r2.mode = 25;
+                r3.mode = 25;
               case 25:
                 if (0 === h2) break e;
-                if (d = c2 - h2, r2.offset > d) {
-                  if ((d = r2.offset - d) > r2.whave && r2.sane) {
-                    e2.msg = "invalid distance too far back", r2.mode = 30;
+                if (d = c2 - h2, r3.offset > d) {
+                  if ((d = r3.offset - d) > r3.whave && r3.sane) {
+                    e4.msg = "invalid distance too far back", r3.mode = 30;
                     break;
                   }
-                  p = d > r2.wnext ? (d -= r2.wnext, r2.wsize - d) : r2.wnext - d, d > r2.length && (d = r2.length), m = r2.window;
-                } else m = i2, p = a2 - r2.offset, d = r2.length;
-                for (h2 < d && (d = h2), h2 -= d, r2.length -= d; i2[a2++] = m[p++], --d; ) ;
-                0 === r2.length && (r2.mode = 21);
+                  p2 = d > r3.wnext ? (d -= r3.wnext, r3.wsize - d) : r3.wnext - d, d > r3.length && (d = r3.length), m = r3.window;
+                } else m = i2, p2 = a2 - r3.offset, d = r3.length;
+                for (h2 < d && (d = h2), h2 -= d, r3.length -= d; i2[a2++] = m[p2++], --d; ) ;
+                0 === r3.length && (r3.mode = 21);
                 break;
               case 26:
                 if (0 === h2) break e;
-                i2[a2++] = r2.length, h2--, r2.mode = 21;
+                i2[a2++] = r3.length, h2--, r3.mode = 21;
                 break;
               case 27:
-                if (r2.wrap) {
-                  for (; l2 < 32; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 |= n2[s3++] << l2, l2 += 8;
+                if (r3.wrap) {
+                  for (; l3 < 32; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 |= n4[s4++] << l3, l3 += 8;
                   }
-                  if (c2 -= h2, e2.total_out += c2, r2.total += c2, c2 && (e2.adler = r2.check = r2.flags ? B(r2.check, i2, c2, a2 - c2) : O(r2.check, i2, c2, a2 - c2)), c2 = h2, (r2.flags ? u3 : L(u3)) !== r2.check) {
-                    e2.msg = "incorrect data check", r2.mode = 30;
+                  if (c2 -= h2, e4.total_out += c2, r3.total += c2, c2 && (e4.adler = r3.check = r3.flags ? B(r3.check, i2, c2, a2 - c2) : O(r3.check, i2, c2, a2 - c2)), c2 = h2, (r3.flags ? u3 : L(u3)) !== r3.check) {
+                    e4.msg = "incorrect data check", r3.mode = 30;
                     break;
                   }
-                  l2 = u3 = 0;
+                  l3 = u3 = 0;
                 }
-                r2.mode = 28;
+                r3.mode = 28;
               case 28:
-                if (r2.wrap && r2.flags) {
-                  for (; l2 < 32; ) {
-                    if (0 === o2) break e;
-                    o2--, u3 += n2[s3++] << l2, l2 += 8;
+                if (r3.wrap && r3.flags) {
+                  for (; l3 < 32; ) {
+                    if (0 === o3) break e;
+                    o3--, u3 += n4[s4++] << l3, l3 += 8;
                   }
-                  if (u3 !== (4294967295 & r2.total)) {
-                    e2.msg = "incorrect length check", r2.mode = 30;
+                  if (u3 !== (4294967295 & r3.total)) {
+                    e4.msg = "incorrect length check", r3.mode = 30;
                     break;
                   }
-                  l2 = u3 = 0;
+                  l3 = u3 = 0;
                 }
-                r2.mode = 29;
+                r3.mode = 29;
               case 29:
                 x = 1;
                 break e;
@@ -2135,278 +2135,278 @@
               default:
                 return U;
             }
-            return e2.next_out = a2, e2.avail_out = h2, e2.next_in = s3, e2.avail_in = o2, r2.hold = u3, r2.bits = l2, (r2.wsize || c2 !== e2.avail_out && r2.mode < 30 && (r2.mode < 27 || 4 !== t2)) && Z(e2, e2.output, e2.next_out, c2 - e2.avail_out) ? (r2.mode = 31, -4) : (f3 -= e2.avail_in, c2 -= e2.avail_out, e2.total_in += f3, e2.total_out += c2, r2.total += c2, r2.wrap && c2 && (e2.adler = r2.check = r2.flags ? B(r2.check, i2, c2, e2.next_out - c2) : O(r2.check, i2, c2, e2.next_out - c2)), e2.data_type = r2.bits + (r2.last ? 64 : 0) + (12 === r2.mode ? 128 : 0) + (20 === r2.mode || 15 === r2.mode ? 256 : 0), (0 == f3 && 0 === c2 || 4 === t2) && x === N && (x = -5), x);
-          }, r.inflateEnd = function(e2) {
-            if (!e2 || !e2.state) return U;
-            var t2 = e2.state;
-            return t2.window && (t2.window = null), e2.state = null, N;
-          }, r.inflateGetHeader = function(e2, t2) {
-            var r2;
-            return e2 && e2.state ? 0 == (2 & (r2 = e2.state).wrap) ? U : ((r2.head = t2).done = false, N) : U;
-          }, r.inflateSetDictionary = function(e2, t2) {
-            var r2, n2 = t2.length;
-            return e2 && e2.state ? 0 !== (r2 = e2.state).wrap && 11 !== r2.mode ? U : 11 === r2.mode && O(1, t2, n2, 0) !== r2.check ? -3 : Z(e2, t2, n2, n2) ? (r2.mode = 31, -4) : (r2.havedict = 1, N) : U;
-          }, r.inflateInfo = "pako inflate (from Nodeca project)";
-        }, { "../utils/common": 41, "./adler32": 43, "./crc32": 45, "./inffast": 48, "./inftrees": 50 }], 50: [function(e, t, r) {
+            return e4.next_out = a2, e4.avail_out = h2, e4.next_in = s4, e4.avail_in = o3, r3.hold = u3, r3.bits = l3, (r3.wsize || c2 !== e4.avail_out && r3.mode < 30 && (r3.mode < 27 || 4 !== t4)) && Z(e4, e4.output, e4.next_out, c2 - e4.avail_out) ? (r3.mode = 31, -4) : (f4 -= e4.avail_in, c2 -= e4.avail_out, e4.total_in += f4, e4.total_out += c2, r3.total += c2, r3.wrap && c2 && (e4.adler = r3.check = r3.flags ? B(r3.check, i2, c2, e4.next_out - c2) : O(r3.check, i2, c2, e4.next_out - c2)), e4.data_type = r3.bits + (r3.last ? 64 : 0) + (12 === r3.mode ? 128 : 0) + (20 === r3.mode || 15 === r3.mode ? 256 : 0), (0 == f4 && 0 === c2 || 4 === t4) && x === N && (x = -5), x);
+          }, r2.inflateEnd = function(e4) {
+            if (!e4 || !e4.state) return U;
+            var t4 = e4.state;
+            return t4.window && (t4.window = null), e4.state = null, N;
+          }, r2.inflateGetHeader = function(e4, t4) {
+            var r3;
+            return e4 && e4.state ? 0 == (2 & (r3 = e4.state).wrap) ? U : ((r3.head = t4).done = false, N) : U;
+          }, r2.inflateSetDictionary = function(e4, t4) {
+            var r3, n4 = t4.length;
+            return e4 && e4.state ? 0 !== (r3 = e4.state).wrap && 11 !== r3.mode ? U : 11 === r3.mode && O(1, t4, n4, 0) !== r3.check ? -3 : Z(e4, t4, n4, n4) ? (r3.mode = 31, -4) : (r3.havedict = 1, N) : U;
+          }, r2.inflateInfo = "pako inflate (from Nodeca project)";
+        }, { "../utils/common": 41, "./adler32": 43, "./crc32": 45, "./inffast": 48, "./inftrees": 50 }], 50: [function(e3, t3, r2) {
           "use strict";
-          var D = e("../utils/common"), F = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258, 0, 0], N = [16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 18, 18, 18, 18, 19, 19, 19, 19, 20, 20, 20, 20, 21, 21, 21, 21, 16, 72, 78], U = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577, 0, 0], P = [16, 16, 16, 16, 17, 17, 18, 18, 19, 19, 20, 20, 21, 21, 22, 22, 23, 23, 24, 24, 25, 25, 26, 26, 27, 27, 28, 28, 29, 29, 64, 64];
-          t.exports = function(e2, t2, r2, n, i, s2, a, o) {
-            var h, u2, l, f2, c, d, p, m, _, g = o.bits, b = 0, v = 0, y = 0, w = 0, k = 0, x = 0, S = 0, z = 0, C = 0, E = 0, A = null, I = 0, O = new D.Buf16(16), B = new D.Buf16(16), R = null, T = 0;
-            for (b = 0; b <= 15; b++) O[b] = 0;
-            for (v = 0; v < n; v++) O[t2[r2 + v]]++;
+          var D = e3("../utils/common"), F = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258, 0, 0], N = [16, 16, 16, 16, 16, 16, 16, 16, 17, 17, 17, 17, 18, 18, 18, 18, 19, 19, 19, 19, 20, 20, 20, 20, 21, 21, 21, 21, 16, 72, 78], U = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577, 0, 0], P = [16, 16, 16, 16, 17, 17, 18, 18, 19, 19, 20, 20, 21, 21, 22, 22, 23, 23, 24, 24, 25, 25, 26, 26, 27, 27, 28, 28, 29, 29, 64, 64];
+          t3.exports = function(e4, t4, r3, n3, i, s3, a, o2) {
+            var h, u2, l2, f3, c, d, p2, m, _, g = o2.bits, b2 = 0, v = 0, y = 0, w = 0, k = 0, x = 0, S = 0, z = 0, C = 0, E = 0, A = null, I = 0, O = new D.Buf16(16), B = new D.Buf16(16), R = null, T8 = 0;
+            for (b2 = 0; b2 <= 15; b2++) O[b2] = 0;
+            for (v = 0; v < n3; v++) O[t4[r3 + v]]++;
             for (k = g, w = 15; 1 <= w && 0 === O[w]; w--) ;
-            if (w < k && (k = w), 0 === w) return i[s2++] = 20971520, i[s2++] = 20971520, o.bits = 1, 0;
+            if (w < k && (k = w), 0 === w) return i[s3++] = 20971520, i[s3++] = 20971520, o2.bits = 1, 0;
             for (y = 1; y < w && 0 === O[y]; y++) ;
-            for (k < y && (k = y), b = z = 1; b <= 15; b++) if (z <<= 1, (z -= O[b]) < 0) return -1;
-            if (0 < z && (0 === e2 || 1 !== w)) return -1;
-            for (B[1] = 0, b = 1; b < 15; b++) B[b + 1] = B[b] + O[b];
-            for (v = 0; v < n; v++) 0 !== t2[r2 + v] && (a[B[t2[r2 + v]]++] = v);
-            if (d = 0 === e2 ? (A = R = a, 19) : 1 === e2 ? (A = F, I -= 257, R = N, T -= 257, 256) : (A = U, R = P, -1), b = y, c = s2, S = v = E = 0, l = -1, f2 = (C = 1 << (x = k)) - 1, 1 === e2 && 852 < C || 2 === e2 && 592 < C) return 1;
+            for (k < y && (k = y), b2 = z = 1; b2 <= 15; b2++) if (z <<= 1, (z -= O[b2]) < 0) return -1;
+            if (0 < z && (0 === e4 || 1 !== w)) return -1;
+            for (B[1] = 0, b2 = 1; b2 < 15; b2++) B[b2 + 1] = B[b2] + O[b2];
+            for (v = 0; v < n3; v++) 0 !== t4[r3 + v] && (a[B[t4[r3 + v]]++] = v);
+            if (d = 0 === e4 ? (A = R = a, 19) : 1 === e4 ? (A = F, I -= 257, R = N, T8 -= 257, 256) : (A = U, R = P, -1), b2 = y, c = s3, S = v = E = 0, l2 = -1, f3 = (C = 1 << (x = k)) - 1, 1 === e4 && 852 < C || 2 === e4 && 592 < C) return 1;
             for (; ; ) {
-              for (p = b - S, _ = a[v] < d ? (m = 0, a[v]) : a[v] > d ? (m = R[T + a[v]], A[I + a[v]]) : (m = 96, 0), h = 1 << b - S, y = u2 = 1 << x; i[c + (E >> S) + (u2 -= h)] = p << 24 | m << 16 | _ | 0, 0 !== u2; ) ;
-              for (h = 1 << b - 1; E & h; ) h >>= 1;
-              if (0 !== h ? (E &= h - 1, E += h) : E = 0, v++, 0 == --O[b]) {
-                if (b === w) break;
-                b = t2[r2 + a[v]];
+              for (p2 = b2 - S, _ = a[v] < d ? (m = 0, a[v]) : a[v] > d ? (m = R[T8 + a[v]], A[I + a[v]]) : (m = 96, 0), h = 1 << b2 - S, y = u2 = 1 << x; i[c + (E >> S) + (u2 -= h)] = p2 << 24 | m << 16 | _ | 0, 0 !== u2; ) ;
+              for (h = 1 << b2 - 1; E & h; ) h >>= 1;
+              if (0 !== h ? (E &= h - 1, E += h) : E = 0, v++, 0 == --O[b2]) {
+                if (b2 === w) break;
+                b2 = t4[r3 + a[v]];
               }
-              if (k < b && (E & f2) !== l) {
-                for (0 === S && (S = k), c += y, z = 1 << (x = b - S); x + S < w && !((z -= O[x + S]) <= 0); ) x++, z <<= 1;
-                if (C += 1 << x, 1 === e2 && 852 < C || 2 === e2 && 592 < C) return 1;
-                i[l = E & f2] = k << 24 | x << 16 | c - s2 | 0;
+              if (k < b2 && (E & f3) !== l2) {
+                for (0 === S && (S = k), c += y, z = 1 << (x = b2 - S); x + S < w && !((z -= O[x + S]) <= 0); ) x++, z <<= 1;
+                if (C += 1 << x, 1 === e4 && 852 < C || 2 === e4 && 592 < C) return 1;
+                i[l2 = E & f3] = k << 24 | x << 16 | c - s3 | 0;
               }
             }
-            return 0 !== E && (i[c + E] = b - S << 24 | 64 << 16 | 0), o.bits = k, 0;
+            return 0 !== E && (i[c + E] = b2 - S << 24 | 64 << 16 | 0), o2.bits = k, 0;
           };
-        }, { "../utils/common": 41 }], 51: [function(e, t, r) {
+        }, { "../utils/common": 41 }], 51: [function(e3, t3, r2) {
           "use strict";
-          t.exports = { 2: "need dictionary", 1: "stream end", 0: "", "-1": "file error", "-2": "stream error", "-3": "data error", "-4": "insufficient memory", "-5": "buffer error", "-6": "incompatible version" };
-        }, {}], 52: [function(e, t, r) {
+          t3.exports = { 2: "need dictionary", 1: "stream end", 0: "", "-1": "file error", "-2": "stream error", "-3": "data error", "-4": "insufficient memory", "-5": "buffer error", "-6": "incompatible version" };
+        }, {}], 52: [function(e3, t3, r2) {
           "use strict";
-          var i = e("../utils/common"), o = 0, h = 1;
-          function n(e2) {
-            for (var t2 = e2.length; 0 <= --t2; ) e2[t2] = 0;
+          var i = e3("../utils/common"), o2 = 0, h = 1;
+          function n3(e4) {
+            for (var t4 = e4.length; 0 <= --t4; ) e4[t4] = 0;
           }
-          var s2 = 0, a = 29, u2 = 256, l = u2 + 1 + a, f2 = 30, c = 19, _ = 2 * l + 1, g = 15, d = 16, p = 7, m = 256, b = 16, v = 17, y = 18, w = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0], k = [0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13], x = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 7], S = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15], z = new Array(2 * (l + 2));
-          n(z);
-          var C = new Array(2 * f2);
-          n(C);
+          var s3 = 0, a = 29, u2 = 256, l2 = u2 + 1 + a, f3 = 30, c = 19, _ = 2 * l2 + 1, g = 15, d = 16, p2 = 7, m = 256, b2 = 16, v = 17, y = 18, w = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0], k = [0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13], x = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 7], S = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15], z = new Array(2 * (l2 + 2));
+          n3(z);
+          var C = new Array(2 * f3);
+          n3(C);
           var E = new Array(512);
-          n(E);
+          n3(E);
           var A = new Array(256);
-          n(A);
+          n3(A);
           var I = new Array(a);
-          n(I);
-          var O, B, R, T = new Array(f2);
-          function D(e2, t2, r2, n2, i2) {
-            this.static_tree = e2, this.extra_bits = t2, this.extra_base = r2, this.elems = n2, this.max_length = i2, this.has_stree = e2 && e2.length;
+          n3(I);
+          var O, B, R, T8 = new Array(f3);
+          function D(e4, t4, r3, n4, i2) {
+            this.static_tree = e4, this.extra_bits = t4, this.extra_base = r3, this.elems = n4, this.max_length = i2, this.has_stree = e4 && e4.length;
           }
-          function F(e2, t2) {
-            this.dyn_tree = e2, this.max_code = 0, this.stat_desc = t2;
+          function F(e4, t4) {
+            this.dyn_tree = e4, this.max_code = 0, this.stat_desc = t4;
           }
-          function N(e2) {
-            return e2 < 256 ? E[e2] : E[256 + (e2 >>> 7)];
+          function N(e4) {
+            return e4 < 256 ? E[e4] : E[256 + (e4 >>> 7)];
           }
-          function U(e2, t2) {
-            e2.pending_buf[e2.pending++] = 255 & t2, e2.pending_buf[e2.pending++] = t2 >>> 8 & 255;
+          function U(e4, t4) {
+            e4.pending_buf[e4.pending++] = 255 & t4, e4.pending_buf[e4.pending++] = t4 >>> 8 & 255;
           }
-          function P(e2, t2, r2) {
-            e2.bi_valid > d - r2 ? (e2.bi_buf |= t2 << e2.bi_valid & 65535, U(e2, e2.bi_buf), e2.bi_buf = t2 >> d - e2.bi_valid, e2.bi_valid += r2 - d) : (e2.bi_buf |= t2 << e2.bi_valid & 65535, e2.bi_valid += r2);
+          function P(e4, t4, r3) {
+            e4.bi_valid > d - r3 ? (e4.bi_buf |= t4 << e4.bi_valid & 65535, U(e4, e4.bi_buf), e4.bi_buf = t4 >> d - e4.bi_valid, e4.bi_valid += r3 - d) : (e4.bi_buf |= t4 << e4.bi_valid & 65535, e4.bi_valid += r3);
           }
-          function L(e2, t2, r2) {
-            P(e2, r2[2 * t2], r2[2 * t2 + 1]);
+          function L(e4, t4, r3) {
+            P(e4, r3[2 * t4], r3[2 * t4 + 1]);
           }
-          function j(e2, t2) {
-            for (var r2 = 0; r2 |= 1 & e2, e2 >>>= 1, r2 <<= 1, 0 < --t2; ) ;
-            return r2 >>> 1;
+          function j(e4, t4) {
+            for (var r3 = 0; r3 |= 1 & e4, e4 >>>= 1, r3 <<= 1, 0 < --t4; ) ;
+            return r3 >>> 1;
           }
-          function Z(e2, t2, r2) {
-            var n2, i2, s3 = new Array(g + 1), a2 = 0;
-            for (n2 = 1; n2 <= g; n2++) s3[n2] = a2 = a2 + r2[n2 - 1] << 1;
-            for (i2 = 0; i2 <= t2; i2++) {
-              var o2 = e2[2 * i2 + 1];
-              0 !== o2 && (e2[2 * i2] = j(s3[o2]++, o2));
+          function Z(e4, t4, r3) {
+            var n4, i2, s4 = new Array(g + 1), a2 = 0;
+            for (n4 = 1; n4 <= g; n4++) s4[n4] = a2 = a2 + r3[n4 - 1] << 1;
+            for (i2 = 0; i2 <= t4; i2++) {
+              var o3 = e4[2 * i2 + 1];
+              0 !== o3 && (e4[2 * i2] = j(s4[o3]++, o3));
             }
           }
-          function W(e2) {
-            var t2;
-            for (t2 = 0; t2 < l; t2++) e2.dyn_ltree[2 * t2] = 0;
-            for (t2 = 0; t2 < f2; t2++) e2.dyn_dtree[2 * t2] = 0;
-            for (t2 = 0; t2 < c; t2++) e2.bl_tree[2 * t2] = 0;
-            e2.dyn_ltree[2 * m] = 1, e2.opt_len = e2.static_len = 0, e2.last_lit = e2.matches = 0;
+          function W(e4) {
+            var t4;
+            for (t4 = 0; t4 < l2; t4++) e4.dyn_ltree[2 * t4] = 0;
+            for (t4 = 0; t4 < f3; t4++) e4.dyn_dtree[2 * t4] = 0;
+            for (t4 = 0; t4 < c; t4++) e4.bl_tree[2 * t4] = 0;
+            e4.dyn_ltree[2 * m] = 1, e4.opt_len = e4.static_len = 0, e4.last_lit = e4.matches = 0;
           }
-          function M(e2) {
-            8 < e2.bi_valid ? U(e2, e2.bi_buf) : 0 < e2.bi_valid && (e2.pending_buf[e2.pending++] = e2.bi_buf), e2.bi_buf = 0, e2.bi_valid = 0;
+          function M(e4) {
+            8 < e4.bi_valid ? U(e4, e4.bi_buf) : 0 < e4.bi_valid && (e4.pending_buf[e4.pending++] = e4.bi_buf), e4.bi_buf = 0, e4.bi_valid = 0;
           }
-          function H(e2, t2, r2, n2) {
-            var i2 = 2 * t2, s3 = 2 * r2;
-            return e2[i2] < e2[s3] || e2[i2] === e2[s3] && n2[t2] <= n2[r2];
+          function H(e4, t4, r3, n4) {
+            var i2 = 2 * t4, s4 = 2 * r3;
+            return e4[i2] < e4[s4] || e4[i2] === e4[s4] && n4[t4] <= n4[r3];
           }
-          function G(e2, t2, r2) {
-            for (var n2 = e2.heap[r2], i2 = r2 << 1; i2 <= e2.heap_len && (i2 < e2.heap_len && H(t2, e2.heap[i2 + 1], e2.heap[i2], e2.depth) && i2++, !H(t2, n2, e2.heap[i2], e2.depth)); ) e2.heap[r2] = e2.heap[i2], r2 = i2, i2 <<= 1;
-            e2.heap[r2] = n2;
+          function G(e4, t4, r3) {
+            for (var n4 = e4.heap[r3], i2 = r3 << 1; i2 <= e4.heap_len && (i2 < e4.heap_len && H(t4, e4.heap[i2 + 1], e4.heap[i2], e4.depth) && i2++, !H(t4, n4, e4.heap[i2], e4.depth)); ) e4.heap[r3] = e4.heap[i2], r3 = i2, i2 <<= 1;
+            e4.heap[r3] = n4;
           }
-          function K(e2, t2, r2) {
-            var n2, i2, s3, a2, o2 = 0;
-            if (0 !== e2.last_lit) for (; n2 = e2.pending_buf[e2.d_buf + 2 * o2] << 8 | e2.pending_buf[e2.d_buf + 2 * o2 + 1], i2 = e2.pending_buf[e2.l_buf + o2], o2++, 0 === n2 ? L(e2, i2, t2) : (L(e2, (s3 = A[i2]) + u2 + 1, t2), 0 !== (a2 = w[s3]) && P(e2, i2 -= I[s3], a2), L(e2, s3 = N(--n2), r2), 0 !== (a2 = k[s3]) && P(e2, n2 -= T[s3], a2)), o2 < e2.last_lit; ) ;
-            L(e2, m, t2);
+          function K(e4, t4, r3) {
+            var n4, i2, s4, a2, o3 = 0;
+            if (0 !== e4.last_lit) for (; n4 = e4.pending_buf[e4.d_buf + 2 * o3] << 8 | e4.pending_buf[e4.d_buf + 2 * o3 + 1], i2 = e4.pending_buf[e4.l_buf + o3], o3++, 0 === n4 ? L(e4, i2, t4) : (L(e4, (s4 = A[i2]) + u2 + 1, t4), 0 !== (a2 = w[s4]) && P(e4, i2 -= I[s4], a2), L(e4, s4 = N(--n4), r3), 0 !== (a2 = k[s4]) && P(e4, n4 -= T8[s4], a2)), o3 < e4.last_lit; ) ;
+            L(e4, m, t4);
           }
-          function Y(e2, t2) {
-            var r2, n2, i2, s3 = t2.dyn_tree, a2 = t2.stat_desc.static_tree, o2 = t2.stat_desc.has_stree, h2 = t2.stat_desc.elems, u3 = -1;
-            for (e2.heap_len = 0, e2.heap_max = _, r2 = 0; r2 < h2; r2++) 0 !== s3[2 * r2] ? (e2.heap[++e2.heap_len] = u3 = r2, e2.depth[r2] = 0) : s3[2 * r2 + 1] = 0;
-            for (; e2.heap_len < 2; ) s3[2 * (i2 = e2.heap[++e2.heap_len] = u3 < 2 ? ++u3 : 0)] = 1, e2.depth[i2] = 0, e2.opt_len--, o2 && (e2.static_len -= a2[2 * i2 + 1]);
-            for (t2.max_code = u3, r2 = e2.heap_len >> 1; 1 <= r2; r2--) G(e2, s3, r2);
-            for (i2 = h2; r2 = e2.heap[1], e2.heap[1] = e2.heap[e2.heap_len--], G(e2, s3, 1), n2 = e2.heap[1], e2.heap[--e2.heap_max] = r2, e2.heap[--e2.heap_max] = n2, s3[2 * i2] = s3[2 * r2] + s3[2 * n2], e2.depth[i2] = (e2.depth[r2] >= e2.depth[n2] ? e2.depth[r2] : e2.depth[n2]) + 1, s3[2 * r2 + 1] = s3[2 * n2 + 1] = i2, e2.heap[1] = i2++, G(e2, s3, 1), 2 <= e2.heap_len; ) ;
-            e2.heap[--e2.heap_max] = e2.heap[1], (function(e3, t3) {
-              var r3, n3, i3, s4, a3, o3, h3 = t3.dyn_tree, u4 = t3.max_code, l2 = t3.stat_desc.static_tree, f3 = t3.stat_desc.has_stree, c2 = t3.stat_desc.extra_bits, d2 = t3.stat_desc.extra_base, p2 = t3.stat_desc.max_length, m2 = 0;
-              for (s4 = 0; s4 <= g; s4++) e3.bl_count[s4] = 0;
-              for (h3[2 * e3.heap[e3.heap_max] + 1] = 0, r3 = e3.heap_max + 1; r3 < _; r3++) p2 < (s4 = h3[2 * h3[2 * (n3 = e3.heap[r3]) + 1] + 1] + 1) && (s4 = p2, m2++), h3[2 * n3 + 1] = s4, u4 < n3 || (e3.bl_count[s4]++, a3 = 0, d2 <= n3 && (a3 = c2[n3 - d2]), o3 = h3[2 * n3], e3.opt_len += o3 * (s4 + a3), f3 && (e3.static_len += o3 * (l2[2 * n3 + 1] + a3)));
+          function Y(e4, t4) {
+            var r3, n4, i2, s4 = t4.dyn_tree, a2 = t4.stat_desc.static_tree, o3 = t4.stat_desc.has_stree, h2 = t4.stat_desc.elems, u3 = -1;
+            for (e4.heap_len = 0, e4.heap_max = _, r3 = 0; r3 < h2; r3++) 0 !== s4[2 * r3] ? (e4.heap[++e4.heap_len] = u3 = r3, e4.depth[r3] = 0) : s4[2 * r3 + 1] = 0;
+            for (; e4.heap_len < 2; ) s4[2 * (i2 = e4.heap[++e4.heap_len] = u3 < 2 ? ++u3 : 0)] = 1, e4.depth[i2] = 0, e4.opt_len--, o3 && (e4.static_len -= a2[2 * i2 + 1]);
+            for (t4.max_code = u3, r3 = e4.heap_len >> 1; 1 <= r3; r3--) G(e4, s4, r3);
+            for (i2 = h2; r3 = e4.heap[1], e4.heap[1] = e4.heap[e4.heap_len--], G(e4, s4, 1), n4 = e4.heap[1], e4.heap[--e4.heap_max] = r3, e4.heap[--e4.heap_max] = n4, s4[2 * i2] = s4[2 * r3] + s4[2 * n4], e4.depth[i2] = (e4.depth[r3] >= e4.depth[n4] ? e4.depth[r3] : e4.depth[n4]) + 1, s4[2 * r3 + 1] = s4[2 * n4 + 1] = i2, e4.heap[1] = i2++, G(e4, s4, 1), 2 <= e4.heap_len; ) ;
+            e4.heap[--e4.heap_max] = e4.heap[1], (function(e5, t5) {
+              var r4, n5, i3, s5, a3, o4, h3 = t5.dyn_tree, u4 = t5.max_code, l3 = t5.stat_desc.static_tree, f4 = t5.stat_desc.has_stree, c2 = t5.stat_desc.extra_bits, d2 = t5.stat_desc.extra_base, p3 = t5.stat_desc.max_length, m2 = 0;
+              for (s5 = 0; s5 <= g; s5++) e5.bl_count[s5] = 0;
+              for (h3[2 * e5.heap[e5.heap_max] + 1] = 0, r4 = e5.heap_max + 1; r4 < _; r4++) p3 < (s5 = h3[2 * h3[2 * (n5 = e5.heap[r4]) + 1] + 1] + 1) && (s5 = p3, m2++), h3[2 * n5 + 1] = s5, u4 < n5 || (e5.bl_count[s5]++, a3 = 0, d2 <= n5 && (a3 = c2[n5 - d2]), o4 = h3[2 * n5], e5.opt_len += o4 * (s5 + a3), f4 && (e5.static_len += o4 * (l3[2 * n5 + 1] + a3)));
               if (0 !== m2) {
                 do {
-                  for (s4 = p2 - 1; 0 === e3.bl_count[s4]; ) s4--;
-                  e3.bl_count[s4]--, e3.bl_count[s4 + 1] += 2, e3.bl_count[p2]--, m2 -= 2;
+                  for (s5 = p3 - 1; 0 === e5.bl_count[s5]; ) s5--;
+                  e5.bl_count[s5]--, e5.bl_count[s5 + 1] += 2, e5.bl_count[p3]--, m2 -= 2;
                 } while (0 < m2);
-                for (s4 = p2; 0 !== s4; s4--) for (n3 = e3.bl_count[s4]; 0 !== n3; ) u4 < (i3 = e3.heap[--r3]) || (h3[2 * i3 + 1] !== s4 && (e3.opt_len += (s4 - h3[2 * i3 + 1]) * h3[2 * i3], h3[2 * i3 + 1] = s4), n3--);
+                for (s5 = p3; 0 !== s5; s5--) for (n5 = e5.bl_count[s5]; 0 !== n5; ) u4 < (i3 = e5.heap[--r4]) || (h3[2 * i3 + 1] !== s5 && (e5.opt_len += (s5 - h3[2 * i3 + 1]) * h3[2 * i3], h3[2 * i3 + 1] = s5), n5--);
               }
-            })(e2, t2), Z(s3, u3, e2.bl_count);
+            })(e4, t4), Z(s4, u3, e4.bl_count);
           }
-          function X(e2, t2, r2) {
-            var n2, i2, s3 = -1, a2 = t2[1], o2 = 0, h2 = 7, u3 = 4;
-            for (0 === a2 && (h2 = 138, u3 = 3), t2[2 * (r2 + 1) + 1] = 65535, n2 = 0; n2 <= r2; n2++) i2 = a2, a2 = t2[2 * (n2 + 1) + 1], ++o2 < h2 && i2 === a2 || (o2 < u3 ? e2.bl_tree[2 * i2] += o2 : 0 !== i2 ? (i2 !== s3 && e2.bl_tree[2 * i2]++, e2.bl_tree[2 * b]++) : o2 <= 10 ? e2.bl_tree[2 * v]++ : e2.bl_tree[2 * y]++, s3 = i2, u3 = (o2 = 0) === a2 ? (h2 = 138, 3) : i2 === a2 ? (h2 = 6, 3) : (h2 = 7, 4));
+          function X(e4, t4, r3) {
+            var n4, i2, s4 = -1, a2 = t4[1], o3 = 0, h2 = 7, u3 = 4;
+            for (0 === a2 && (h2 = 138, u3 = 3), t4[2 * (r3 + 1) + 1] = 65535, n4 = 0; n4 <= r3; n4++) i2 = a2, a2 = t4[2 * (n4 + 1) + 1], ++o3 < h2 && i2 === a2 || (o3 < u3 ? e4.bl_tree[2 * i2] += o3 : 0 !== i2 ? (i2 !== s4 && e4.bl_tree[2 * i2]++, e4.bl_tree[2 * b2]++) : o3 <= 10 ? e4.bl_tree[2 * v]++ : e4.bl_tree[2 * y]++, s4 = i2, u3 = (o3 = 0) === a2 ? (h2 = 138, 3) : i2 === a2 ? (h2 = 6, 3) : (h2 = 7, 4));
           }
-          function V(e2, t2, r2) {
-            var n2, i2, s3 = -1, a2 = t2[1], o2 = 0, h2 = 7, u3 = 4;
-            for (0 === a2 && (h2 = 138, u3 = 3), n2 = 0; n2 <= r2; n2++) if (i2 = a2, a2 = t2[2 * (n2 + 1) + 1], !(++o2 < h2 && i2 === a2)) {
-              if (o2 < u3) for (; L(e2, i2, e2.bl_tree), 0 != --o2; ) ;
-              else 0 !== i2 ? (i2 !== s3 && (L(e2, i2, e2.bl_tree), o2--), L(e2, b, e2.bl_tree), P(e2, o2 - 3, 2)) : o2 <= 10 ? (L(e2, v, e2.bl_tree), P(e2, o2 - 3, 3)) : (L(e2, y, e2.bl_tree), P(e2, o2 - 11, 7));
-              s3 = i2, u3 = (o2 = 0) === a2 ? (h2 = 138, 3) : i2 === a2 ? (h2 = 6, 3) : (h2 = 7, 4);
+          function V(e4, t4, r3) {
+            var n4, i2, s4 = -1, a2 = t4[1], o3 = 0, h2 = 7, u3 = 4;
+            for (0 === a2 && (h2 = 138, u3 = 3), n4 = 0; n4 <= r3; n4++) if (i2 = a2, a2 = t4[2 * (n4 + 1) + 1], !(++o3 < h2 && i2 === a2)) {
+              if (o3 < u3) for (; L(e4, i2, e4.bl_tree), 0 != --o3; ) ;
+              else 0 !== i2 ? (i2 !== s4 && (L(e4, i2, e4.bl_tree), o3--), L(e4, b2, e4.bl_tree), P(e4, o3 - 3, 2)) : o3 <= 10 ? (L(e4, v, e4.bl_tree), P(e4, o3 - 3, 3)) : (L(e4, y, e4.bl_tree), P(e4, o3 - 11, 7));
+              s4 = i2, u3 = (o3 = 0) === a2 ? (h2 = 138, 3) : i2 === a2 ? (h2 = 6, 3) : (h2 = 7, 4);
             }
           }
-          n(T);
+          n3(T8);
           var q = false;
-          function J(e2, t2, r2, n2) {
-            P(e2, (s2 << 1) + (n2 ? 1 : 0), 3), (function(e3, t3, r3, n3) {
-              M(e3), n3 && (U(e3, r3), U(e3, ~r3)), i.arraySet(e3.pending_buf, e3.window, t3, r3, e3.pending), e3.pending += r3;
-            })(e2, t2, r2, true);
+          function J(e4, t4, r3, n4) {
+            P(e4, (s3 << 1) + (n4 ? 1 : 0), 3), (function(e5, t5, r4, n5) {
+              M(e5), n5 && (U(e5, r4), U(e5, ~r4)), i.arraySet(e5.pending_buf, e5.window, t5, r4, e5.pending), e5.pending += r4;
+            })(e4, t4, r3, true);
           }
-          r._tr_init = function(e2) {
+          r2._tr_init = function(e4) {
             q || ((function() {
-              var e3, t2, r2, n2, i2, s3 = new Array(g + 1);
-              for (n2 = r2 = 0; n2 < a - 1; n2++) for (I[n2] = r2, e3 = 0; e3 < 1 << w[n2]; e3++) A[r2++] = n2;
-              for (A[r2 - 1] = n2, n2 = i2 = 0; n2 < 16; n2++) for (T[n2] = i2, e3 = 0; e3 < 1 << k[n2]; e3++) E[i2++] = n2;
-              for (i2 >>= 7; n2 < f2; n2++) for (T[n2] = i2 << 7, e3 = 0; e3 < 1 << k[n2] - 7; e3++) E[256 + i2++] = n2;
-              for (t2 = 0; t2 <= g; t2++) s3[t2] = 0;
-              for (e3 = 0; e3 <= 143; ) z[2 * e3 + 1] = 8, e3++, s3[8]++;
-              for (; e3 <= 255; ) z[2 * e3 + 1] = 9, e3++, s3[9]++;
-              for (; e3 <= 279; ) z[2 * e3 + 1] = 7, e3++, s3[7]++;
-              for (; e3 <= 287; ) z[2 * e3 + 1] = 8, e3++, s3[8]++;
-              for (Z(z, l + 1, s3), e3 = 0; e3 < f2; e3++) C[2 * e3 + 1] = 5, C[2 * e3] = j(e3, 5);
-              O = new D(z, w, u2 + 1, l, g), B = new D(C, k, 0, f2, g), R = new D(new Array(0), x, 0, c, p);
-            })(), q = true), e2.l_desc = new F(e2.dyn_ltree, O), e2.d_desc = new F(e2.dyn_dtree, B), e2.bl_desc = new F(e2.bl_tree, R), e2.bi_buf = 0, e2.bi_valid = 0, W(e2);
-          }, r._tr_stored_block = J, r._tr_flush_block = function(e2, t2, r2, n2) {
-            var i2, s3, a2 = 0;
-            0 < e2.level ? (2 === e2.strm.data_type && (e2.strm.data_type = (function(e3) {
-              var t3, r3 = 4093624447;
-              for (t3 = 0; t3 <= 31; t3++, r3 >>>= 1) if (1 & r3 && 0 !== e3.dyn_ltree[2 * t3]) return o;
-              if (0 !== e3.dyn_ltree[18] || 0 !== e3.dyn_ltree[20] || 0 !== e3.dyn_ltree[26]) return h;
-              for (t3 = 32; t3 < u2; t3++) if (0 !== e3.dyn_ltree[2 * t3]) return h;
-              return o;
-            })(e2)), Y(e2, e2.l_desc), Y(e2, e2.d_desc), a2 = (function(e3) {
-              var t3;
-              for (X(e3, e3.dyn_ltree, e3.l_desc.max_code), X(e3, e3.dyn_dtree, e3.d_desc.max_code), Y(e3, e3.bl_desc), t3 = c - 1; 3 <= t3 && 0 === e3.bl_tree[2 * S[t3] + 1]; t3--) ;
-              return e3.opt_len += 3 * (t3 + 1) + 5 + 5 + 4, t3;
-            })(e2), i2 = e2.opt_len + 3 + 7 >>> 3, (s3 = e2.static_len + 3 + 7 >>> 3) <= i2 && (i2 = s3)) : i2 = s3 = r2 + 5, r2 + 4 <= i2 && -1 !== t2 ? J(e2, t2, r2, n2) : 4 === e2.strategy || s3 === i2 ? (P(e2, 2 + (n2 ? 1 : 0), 3), K(e2, z, C)) : (P(e2, 4 + (n2 ? 1 : 0), 3), (function(e3, t3, r3, n3) {
+              var e5, t4, r3, n4, i2, s4 = new Array(g + 1);
+              for (n4 = r3 = 0; n4 < a - 1; n4++) for (I[n4] = r3, e5 = 0; e5 < 1 << w[n4]; e5++) A[r3++] = n4;
+              for (A[r3 - 1] = n4, n4 = i2 = 0; n4 < 16; n4++) for (T8[n4] = i2, e5 = 0; e5 < 1 << k[n4]; e5++) E[i2++] = n4;
+              for (i2 >>= 7; n4 < f3; n4++) for (T8[n4] = i2 << 7, e5 = 0; e5 < 1 << k[n4] - 7; e5++) E[256 + i2++] = n4;
+              for (t4 = 0; t4 <= g; t4++) s4[t4] = 0;
+              for (e5 = 0; e5 <= 143; ) z[2 * e5 + 1] = 8, e5++, s4[8]++;
+              for (; e5 <= 255; ) z[2 * e5 + 1] = 9, e5++, s4[9]++;
+              for (; e5 <= 279; ) z[2 * e5 + 1] = 7, e5++, s4[7]++;
+              for (; e5 <= 287; ) z[2 * e5 + 1] = 8, e5++, s4[8]++;
+              for (Z(z, l2 + 1, s4), e5 = 0; e5 < f3; e5++) C[2 * e5 + 1] = 5, C[2 * e5] = j(e5, 5);
+              O = new D(z, w, u2 + 1, l2, g), B = new D(C, k, 0, f3, g), R = new D(new Array(0), x, 0, c, p2);
+            })(), q = true), e4.l_desc = new F(e4.dyn_ltree, O), e4.d_desc = new F(e4.dyn_dtree, B), e4.bl_desc = new F(e4.bl_tree, R), e4.bi_buf = 0, e4.bi_valid = 0, W(e4);
+          }, r2._tr_stored_block = J, r2._tr_flush_block = function(e4, t4, r3, n4) {
+            var i2, s4, a2 = 0;
+            0 < e4.level ? (2 === e4.strm.data_type && (e4.strm.data_type = (function(e5) {
+              var t5, r4 = 4093624447;
+              for (t5 = 0; t5 <= 31; t5++, r4 >>>= 1) if (1 & r4 && 0 !== e5.dyn_ltree[2 * t5]) return o2;
+              if (0 !== e5.dyn_ltree[18] || 0 !== e5.dyn_ltree[20] || 0 !== e5.dyn_ltree[26]) return h;
+              for (t5 = 32; t5 < u2; t5++) if (0 !== e5.dyn_ltree[2 * t5]) return h;
+              return o2;
+            })(e4)), Y(e4, e4.l_desc), Y(e4, e4.d_desc), a2 = (function(e5) {
+              var t5;
+              for (X(e5, e5.dyn_ltree, e5.l_desc.max_code), X(e5, e5.dyn_dtree, e5.d_desc.max_code), Y(e5, e5.bl_desc), t5 = c - 1; 3 <= t5 && 0 === e5.bl_tree[2 * S[t5] + 1]; t5--) ;
+              return e5.opt_len += 3 * (t5 + 1) + 5 + 5 + 4, t5;
+            })(e4), i2 = e4.opt_len + 3 + 7 >>> 3, (s4 = e4.static_len + 3 + 7 >>> 3) <= i2 && (i2 = s4)) : i2 = s4 = r3 + 5, r3 + 4 <= i2 && -1 !== t4 ? J(e4, t4, r3, n4) : 4 === e4.strategy || s4 === i2 ? (P(e4, 2 + (n4 ? 1 : 0), 3), K(e4, z, C)) : (P(e4, 4 + (n4 ? 1 : 0), 3), (function(e5, t5, r4, n5) {
               var i3;
-              for (P(e3, t3 - 257, 5), P(e3, r3 - 1, 5), P(e3, n3 - 4, 4), i3 = 0; i3 < n3; i3++) P(e3, e3.bl_tree[2 * S[i3] + 1], 3);
-              V(e3, e3.dyn_ltree, t3 - 1), V(e3, e3.dyn_dtree, r3 - 1);
-            })(e2, e2.l_desc.max_code + 1, e2.d_desc.max_code + 1, a2 + 1), K(e2, e2.dyn_ltree, e2.dyn_dtree)), W(e2), n2 && M(e2);
-          }, r._tr_tally = function(e2, t2, r2) {
-            return e2.pending_buf[e2.d_buf + 2 * e2.last_lit] = t2 >>> 8 & 255, e2.pending_buf[e2.d_buf + 2 * e2.last_lit + 1] = 255 & t2, e2.pending_buf[e2.l_buf + e2.last_lit] = 255 & r2, e2.last_lit++, 0 === t2 ? e2.dyn_ltree[2 * r2]++ : (e2.matches++, t2--, e2.dyn_ltree[2 * (A[r2] + u2 + 1)]++, e2.dyn_dtree[2 * N(t2)]++), e2.last_lit === e2.lit_bufsize - 1;
-          }, r._tr_align = function(e2) {
-            P(e2, 2, 3), L(e2, m, z), (function(e3) {
-              16 === e3.bi_valid ? (U(e3, e3.bi_buf), e3.bi_buf = 0, e3.bi_valid = 0) : 8 <= e3.bi_valid && (e3.pending_buf[e3.pending++] = 255 & e3.bi_buf, e3.bi_buf >>= 8, e3.bi_valid -= 8);
-            })(e2);
+              for (P(e5, t5 - 257, 5), P(e5, r4 - 1, 5), P(e5, n5 - 4, 4), i3 = 0; i3 < n5; i3++) P(e5, e5.bl_tree[2 * S[i3] + 1], 3);
+              V(e5, e5.dyn_ltree, t5 - 1), V(e5, e5.dyn_dtree, r4 - 1);
+            })(e4, e4.l_desc.max_code + 1, e4.d_desc.max_code + 1, a2 + 1), K(e4, e4.dyn_ltree, e4.dyn_dtree)), W(e4), n4 && M(e4);
+          }, r2._tr_tally = function(e4, t4, r3) {
+            return e4.pending_buf[e4.d_buf + 2 * e4.last_lit] = t4 >>> 8 & 255, e4.pending_buf[e4.d_buf + 2 * e4.last_lit + 1] = 255 & t4, e4.pending_buf[e4.l_buf + e4.last_lit] = 255 & r3, e4.last_lit++, 0 === t4 ? e4.dyn_ltree[2 * r3]++ : (e4.matches++, t4--, e4.dyn_ltree[2 * (A[r3] + u2 + 1)]++, e4.dyn_dtree[2 * N(t4)]++), e4.last_lit === e4.lit_bufsize - 1;
+          }, r2._tr_align = function(e4) {
+            P(e4, 2, 3), L(e4, m, z), (function(e5) {
+              16 === e5.bi_valid ? (U(e5, e5.bi_buf), e5.bi_buf = 0, e5.bi_valid = 0) : 8 <= e5.bi_valid && (e5.pending_buf[e5.pending++] = 255 & e5.bi_buf, e5.bi_buf >>= 8, e5.bi_valid -= 8);
+            })(e4);
           };
-        }, { "../utils/common": 41 }], 53: [function(e, t, r) {
+        }, { "../utils/common": 41 }], 53: [function(e3, t3, r2) {
           "use strict";
-          t.exports = function() {
+          t3.exports = function() {
             this.input = null, this.next_in = 0, this.avail_in = 0, this.total_in = 0, this.output = null, this.next_out = 0, this.avail_out = 0, this.total_out = 0, this.msg = "", this.state = null, this.data_type = 2, this.adler = 0;
           };
-        }, {}], 54: [function(e, t, r) {
-          (function(e2) {
-            !(function(r2, n) {
+        }, {}], 54: [function(e3, t3, r2) {
+          (function(e4) {
+            !(function(r3, n3) {
               "use strict";
-              if (!r2.setImmediate) {
-                var i, s2, t2, a, o = 1, h = {}, u2 = false, l = r2.document, e3 = Object.getPrototypeOf && Object.getPrototypeOf(r2);
-                e3 = e3 && e3.setTimeout ? e3 : r2, i = "[object process]" === {}.toString.call(r2.process) ? function(e4) {
+              if (!r3.setImmediate) {
+                var i, s3, t4, a, o2 = 1, h = {}, u2 = false, l2 = r3.document, e5 = Object.getPrototypeOf && Object.getPrototypeOf(r3);
+                e5 = e5 && e5.setTimeout ? e5 : r3, i = "[object process]" === {}.toString.call(r3.process) ? function(e6) {
                   process.nextTick(function() {
-                    c(e4);
+                    c(e6);
                   });
                 } : (function() {
-                  if (r2.postMessage && !r2.importScripts) {
-                    var e4 = true, t3 = r2.onmessage;
-                    return r2.onmessage = function() {
-                      e4 = false;
-                    }, r2.postMessage("", "*"), r2.onmessage = t3, e4;
+                  if (r3.postMessage && !r3.importScripts) {
+                    var e6 = true, t5 = r3.onmessage;
+                    return r3.onmessage = function() {
+                      e6 = false;
+                    }, r3.postMessage("", "*"), r3.onmessage = t5, e6;
                   }
-                })() ? (a = "setImmediate$" + Math.random() + "$", r2.addEventListener ? r2.addEventListener("message", d, false) : r2.attachEvent("onmessage", d), function(e4) {
-                  r2.postMessage(a + e4, "*");
-                }) : r2.MessageChannel ? ((t2 = new MessageChannel()).port1.onmessage = function(e4) {
-                  c(e4.data);
-                }, function(e4) {
-                  t2.port2.postMessage(e4);
-                }) : l && "onreadystatechange" in l.createElement("script") ? (s2 = l.documentElement, function(e4) {
-                  var t3 = l.createElement("script");
-                  t3.onreadystatechange = function() {
-                    c(e4), t3.onreadystatechange = null, s2.removeChild(t3), t3 = null;
-                  }, s2.appendChild(t3);
-                }) : function(e4) {
-                  setTimeout(c, 0, e4);
-                }, e3.setImmediate = function(e4) {
-                  "function" != typeof e4 && (e4 = new Function("" + e4));
-                  for (var t3 = new Array(arguments.length - 1), r3 = 0; r3 < t3.length; r3++) t3[r3] = arguments[r3 + 1];
-                  var n2 = { callback: e4, args: t3 };
-                  return h[o] = n2, i(o), o++;
-                }, e3.clearImmediate = f2;
+                })() ? (a = "setImmediate$" + Math.random() + "$", r3.addEventListener ? r3.addEventListener("message", d, false) : r3.attachEvent("onmessage", d), function(e6) {
+                  r3.postMessage(a + e6, "*");
+                }) : r3.MessageChannel ? ((t4 = new MessageChannel()).port1.onmessage = function(e6) {
+                  c(e6.data);
+                }, function(e6) {
+                  t4.port2.postMessage(e6);
+                }) : l2 && "onreadystatechange" in l2.createElement("script") ? (s3 = l2.documentElement, function(e6) {
+                  var t5 = l2.createElement("script");
+                  t5.onreadystatechange = function() {
+                    c(e6), t5.onreadystatechange = null, s3.removeChild(t5), t5 = null;
+                  }, s3.appendChild(t5);
+                }) : function(e6) {
+                  setTimeout(c, 0, e6);
+                }, e5.setImmediate = function(e6) {
+                  "function" != typeof e6 && (e6 = new Function("" + e6));
+                  for (var t5 = new Array(arguments.length - 1), r4 = 0; r4 < t5.length; r4++) t5[r4] = arguments[r4 + 1];
+                  var n4 = { callback: e6, args: t5 };
+                  return h[o2] = n4, i(o2), o2++;
+                }, e5.clearImmediate = f3;
               }
-              function f2(e4) {
-                delete h[e4];
+              function f3(e6) {
+                delete h[e6];
               }
-              function c(e4) {
-                if (u2) setTimeout(c, 0, e4);
+              function c(e6) {
+                if (u2) setTimeout(c, 0, e6);
                 else {
-                  var t3 = h[e4];
-                  if (t3) {
+                  var t5 = h[e6];
+                  if (t5) {
                     u2 = true;
                     try {
-                      !(function(e5) {
-                        var t4 = e5.callback, r3 = e5.args;
-                        switch (r3.length) {
+                      !(function(e7) {
+                        var t6 = e7.callback, r4 = e7.args;
+                        switch (r4.length) {
                           case 0:
-                            t4();
+                            t6();
                             break;
                           case 1:
-                            t4(r3[0]);
+                            t6(r4[0]);
                             break;
                           case 2:
-                            t4(r3[0], r3[1]);
+                            t6(r4[0], r4[1]);
                             break;
                           case 3:
-                            t4(r3[0], r3[1], r3[2]);
+                            t6(r4[0], r4[1], r4[2]);
                             break;
                           default:
-                            t4.apply(n, r3);
+                            t6.apply(n3, r4);
                         }
-                      })(t3);
+                      })(t5);
                     } finally {
-                      f2(e4), u2 = false;
+                      f3(e6), u2 = false;
                     }
                   }
                 }
               }
-              function d(e4) {
-                e4.source === r2 && "string" == typeof e4.data && 0 === e4.data.indexOf(a) && c(+e4.data.slice(a.length));
+              function d(e6) {
+                e6.source === r3 && "string" == typeof e6.data && 0 === e6.data.indexOf(a) && c(+e6.data.slice(a.length));
               }
-            })("undefined" == typeof self ? void 0 === e2 ? this : e2 : self);
+            })("undefined" == typeof self ? void 0 === e4 ? this : e4 : self);
           }).call(this, "undefined" != typeof global ? global : "undefined" != typeof self ? self : "undefined" != typeof window ? window : {});
         }, {}] }, {}, [10])(10);
       });
@@ -2502,20 +2502,20 @@
           const createPluginMethodWrapper = (prop) => {
             let remove;
             const wrapper = (...args) => {
-              const p = loadPluginImplementation().then((impl) => {
+              const p2 = loadPluginImplementation().then((impl) => {
                 const fn = createPluginMethod(impl, prop);
                 if (fn) {
-                  const p2 = fn(...args);
-                  remove = p2 === null || p2 === void 0 ? void 0 : p2.remove;
-                  return p2;
+                  const p3 = fn(...args);
+                  remove = p3 === null || p3 === void 0 ? void 0 : p3.remove;
+                  return p3;
                 } else {
                   throw new CapacitorException(`"${pluginName}.${prop}()" is not implemented on ${platform}`, ExceptionCode.Unimplemented);
                 }
               });
               if (prop === "addListener") {
-                p.remove = async () => remove();
+                p2.remove = async () => remove();
               }
-              return p;
+              return p2;
             };
             wrapper.toString = () => `${prop.toString()}() { [capacitor code] }`;
             Object.defineProperty(wrapper, "name", {
@@ -2536,12 +2536,12 @@
                 callbackId
               }, callback);
             };
-            const p = new Promise((resolve2) => call.then(() => resolve2({ remove })));
-            p.remove = async () => {
+            const p2 = new Promise((resolve2) => call.then(() => resolve2({ remove })));
+            p2.remove = async () => {
               console.warn(`Using addListener() without 'await' is deprecated.`);
               await remove();
             };
-            return p;
+            return p2;
           };
           const proxy = new Proxy({}, {
             get(_, prop) {
@@ -2606,8 +2606,8 @@
             this.sendRetainedArgumentsForEvent(eventName);
           }
           const remove = async () => this.removeListener(eventName, listenerFunc);
-          const p = Promise.resolve({ remove });
-          return p;
+          const p2 = Promise.resolve({ remove });
+          return p2;
         }
         async removeAllListeners() {
           this.listeners = {};
@@ -3303,13 +3303,13 @@
           if (options.path !== "" && entry === void 0)
             throw Error("Folder does not exist.");
           const entries = await this.dbIndexRequest("by_folder", "getAllKeys", [IDBKeyRange.only(path)]);
-          const files = await Promise.all(entries.map(async (e) => {
-            let subEntry = await this.dbRequest("get", [e]);
+          const files = await Promise.all(entries.map(async (e3) => {
+            let subEntry = await this.dbRequest("get", [e3]);
             if (subEntry === void 0) {
-              subEntry = await this.dbRequest("get", [e + "/"]);
+              subEntry = await this.dbRequest("get", [e3 + "/"]);
             }
             return {
-              name: e.substring(path.length + 1),
+              name: e3.substring(path.length + 1),
               type: subEntry.type,
               size: subEntry.size,
               ctime: subEntry.ctime,
@@ -3410,7 +3410,7 @@
               path: to,
               directory: toDirectory
             });
-          } catch (e) {
+          } catch (e3) {
             const toPathComponents = to.split("/");
             toPathComponents.pop();
             const toPath2 = toPathComponents.join("/");
@@ -3480,7 +3480,7 @@
                 if (doRename) {
                   await updateTime(to, ctime, fromObj.mtime);
                 }
-              } catch (e) {
+              } catch (e3) {
               }
               const contents = (await this.readdir({
                 path: from,
@@ -3550,6 +3550,4645 @@
     }
   });
 
+  // node_modules/@zip.js/zip.js/lib/core/constants.js
+  var MAX_32_BITS, MAX_16_BITS, MAX_8_BITS, COMPRESSION_METHOD_DEFLATE, COMPRESSION_METHOD_DEFLATE_64, COMPRESSION_METHOD_STORE, COMPRESSION_METHOD_AES, LOCAL_FILE_HEADER_SIGNATURE, SPLIT_ZIP_FILE_SIGNATURE, TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE, DATA_DESCRIPTOR_RECORD_SIGNATURE, ARCHIVE_EXTRA_DATA_SIGNATURE, DIGITAL_SIGNATURE_RECORD_SIGNATURE, CENTRAL_FILE_HEADER_SIGNATURE, END_OF_CENTRAL_DIR_SIGNATURE, ZIP64_END_OF_CENTRAL_DIR_SIGNATURE, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE, CENTRAL_FILE_HEADER_LENGTH, END_OF_CENTRAL_DIR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH, DATA_DESCRIPTOR_RECORD_LENGTH, DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH, DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH, SPLIT_ZIP_FILE_SIGNATURE_LENGTH, EXTRAFIELD_TYPE_ZIP64, EXTRAFIELD_TYPE_AES, EXTRAFIELD_TYPE_NTFS, EXTRAFIELD_TYPE_NTFS_TAG1, EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP, EXTRAFIELD_TYPE_UNICODE_PATH, EXTRAFIELD_TYPE_UNICODE_COMMENT, EXTRAFIELD_TYPE_USDZ, EXTRAFIELD_TYPE_INFOZIP, EXTRAFIELD_TYPE_UNIX, EXTRAFIELD_TYPE_UNIX_TYPE1, EXTRAFIELD_TYPE_PKWARE_UNIX, BITFLAG_ENCRYPTED, BITFLAG_LEVEL, BITFLAG_LEVEL_MAX_MASK, BITFLAG_LEVEL_FAST_MASK, BITFLAG_LEVEL_SUPER_FAST_MASK, BITFLAG_DATA_DESCRIPTOR, BITFLAG_COMPRESSED_PATCHED_DATA, BITFLAG_STRONG_ENCRYPTION, BITFLAG_LANG_ENCODING_FLAG, BITFLAG_MASKED_LOCAL_HEADERS, FILE_ATTR_MSDOS_DIR_MASK, FILE_ATTR_MSDOS_READONLY_MASK, FILE_ATTR_MSDOS_HIDDEN_MASK, FILE_ATTR_MSDOS_SYSTEM_MASK, FILE_ATTR_MSDOS_ARCHIVE_MASK, FILE_ATTR_UNIX_TYPE_MASK, FILE_ATTR_UNIX_TYPE_DIR, FILE_ATTR_UNIX_TYPE_SYMLINK, FILE_ATTR_UNIX_TYPE_FILE, FILE_ATTR_UNIX_EXECUTABLE_MASK, FILE_ATTR_UNIX_DEFAULT_MASK, FILE_ATTR_UNIX_SETUID_MASK, FILE_ATTR_UNIX_SETGID_MASK, FILE_ATTR_UNIX_STICKY_MASK, VERSION_STORE, VERSION_DEFLATE, VERSION_ZIP64, VERSION_AES, VERSION_MADE_BY_MSDOS, VERSION_MADE_BY_UNIX, DIRECTORY_SIGNATURE, HEADER_SIZE, HEADER_OFFSET_VERSION, HEADER_OFFSET_SIGNATURE, HEADER_OFFSET_COMPRESSED_SIZE, HEADER_OFFSET_UNCOMPRESSED_SIZE, HEADER_OFFSET_FILENAME_LENGTH, HEADER_OFFSET_EXTRAFIELD_LENGTH, LOCAL_HEADER_COMMON_OFFSET, MAX_DATE, MIN_DATE, UNDEFINED_VALUE, INFINITY_VALUE, ERR_LOCAL_FILE_HEADER_NOT_FOUND, ERR_OVERLAPPING_ENTRY, ERR_EXTRAFIELD_ZIP64_NOT_FOUND, UNDEFINED_TYPE, FUNCTION_TYPE, OBJECT_TYPE, STRING_TYPE, NUMBER_TYPE, BOOLEAN_TYPE, EMPTY_UINT8_ARRAY, SYMBOL_ASYNC_DISPOSE;
+  var init_constants = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/constants.js"() {
+      MAX_32_BITS = 4294967295;
+      MAX_16_BITS = 65535;
+      MAX_8_BITS = 255;
+      COMPRESSION_METHOD_DEFLATE = 8;
+      COMPRESSION_METHOD_DEFLATE_64 = 9;
+      COMPRESSION_METHOD_STORE = 0;
+      COMPRESSION_METHOD_AES = 99;
+      LOCAL_FILE_HEADER_SIGNATURE = 67324752;
+      SPLIT_ZIP_FILE_SIGNATURE = 134695760;
+      TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE = 808471376;
+      DATA_DESCRIPTOR_RECORD_SIGNATURE = SPLIT_ZIP_FILE_SIGNATURE;
+      ARCHIVE_EXTRA_DATA_SIGNATURE = 134630224;
+      DIGITAL_SIGNATURE_RECORD_SIGNATURE = 84233040;
+      CENTRAL_FILE_HEADER_SIGNATURE = 33639248;
+      END_OF_CENTRAL_DIR_SIGNATURE = 101010256;
+      ZIP64_END_OF_CENTRAL_DIR_SIGNATURE = 101075792;
+      ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE = 117853008;
+      CENTRAL_FILE_HEADER_LENGTH = 46;
+      END_OF_CENTRAL_DIR_LENGTH = 22;
+      ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH = 20;
+      ZIP64_END_OF_CENTRAL_DIR_LENGTH = 56;
+      ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH = END_OF_CENTRAL_DIR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH + ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+      DATA_DESCRIPTOR_RECORD_LENGTH = 12;
+      DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH = 20;
+      DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH = 4;
+      SPLIT_ZIP_FILE_SIGNATURE_LENGTH = 4;
+      EXTRAFIELD_TYPE_ZIP64 = 1;
+      EXTRAFIELD_TYPE_AES = 39169;
+      EXTRAFIELD_TYPE_NTFS = 10;
+      EXTRAFIELD_TYPE_NTFS_TAG1 = 1;
+      EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP = 21589;
+      EXTRAFIELD_TYPE_UNICODE_PATH = 28789;
+      EXTRAFIELD_TYPE_UNICODE_COMMENT = 25461;
+      EXTRAFIELD_TYPE_USDZ = 6534;
+      EXTRAFIELD_TYPE_INFOZIP = 30837;
+      EXTRAFIELD_TYPE_UNIX = 30805;
+      EXTRAFIELD_TYPE_UNIX_TYPE1 = 22613;
+      EXTRAFIELD_TYPE_PKWARE_UNIX = 13;
+      BITFLAG_ENCRYPTED = 1;
+      BITFLAG_LEVEL = 6;
+      BITFLAG_LEVEL_MAX_MASK = 2;
+      BITFLAG_LEVEL_FAST_MASK = 4;
+      BITFLAG_LEVEL_SUPER_FAST_MASK = 6;
+      BITFLAG_DATA_DESCRIPTOR = 8;
+      BITFLAG_COMPRESSED_PATCHED_DATA = 32;
+      BITFLAG_STRONG_ENCRYPTION = 64;
+      BITFLAG_LANG_ENCODING_FLAG = 2048;
+      BITFLAG_MASKED_LOCAL_HEADERS = 8192;
+      FILE_ATTR_MSDOS_DIR_MASK = 16;
+      FILE_ATTR_MSDOS_READONLY_MASK = 1;
+      FILE_ATTR_MSDOS_HIDDEN_MASK = 2;
+      FILE_ATTR_MSDOS_SYSTEM_MASK = 4;
+      FILE_ATTR_MSDOS_ARCHIVE_MASK = 32;
+      FILE_ATTR_UNIX_TYPE_MASK = 61440;
+      FILE_ATTR_UNIX_TYPE_DIR = 16384;
+      FILE_ATTR_UNIX_TYPE_SYMLINK = 40960;
+      FILE_ATTR_UNIX_TYPE_FILE = 32768;
+      FILE_ATTR_UNIX_EXECUTABLE_MASK = 73;
+      FILE_ATTR_UNIX_DEFAULT_MASK = 420;
+      FILE_ATTR_UNIX_SETUID_MASK = 2048;
+      FILE_ATTR_UNIX_SETGID_MASK = 1024;
+      FILE_ATTR_UNIX_STICKY_MASK = 512;
+      VERSION_STORE = 10;
+      VERSION_DEFLATE = 20;
+      VERSION_ZIP64 = 45;
+      VERSION_AES = 51;
+      VERSION_MADE_BY_MSDOS = 20;
+      VERSION_MADE_BY_UNIX = 768;
+      DIRECTORY_SIGNATURE = "/";
+      HEADER_SIZE = 30;
+      HEADER_OFFSET_VERSION = 0;
+      HEADER_OFFSET_SIGNATURE = 10;
+      HEADER_OFFSET_COMPRESSED_SIZE = 14;
+      HEADER_OFFSET_UNCOMPRESSED_SIZE = 18;
+      HEADER_OFFSET_FILENAME_LENGTH = 22;
+      HEADER_OFFSET_EXTRAFIELD_LENGTH = 24;
+      LOCAL_HEADER_COMMON_OFFSET = 4;
+      MAX_DATE = new Date(2107, 11, 31, 23, 59, 58);
+      MIN_DATE = new Date(1980, 0, 1);
+      UNDEFINED_VALUE = void 0;
+      INFINITY_VALUE = Infinity;
+      ERR_LOCAL_FILE_HEADER_NOT_FOUND = "Local file header not found";
+      ERR_OVERLAPPING_ENTRY = "Overlapping entry found";
+      ERR_EXTRAFIELD_ZIP64_NOT_FOUND = "Zip64 extra field not found";
+      UNDEFINED_TYPE = "undefined";
+      FUNCTION_TYPE = "function";
+      OBJECT_TYPE = "object";
+      STRING_TYPE = "string";
+      NUMBER_TYPE = "number";
+      BOOLEAN_TYPE = "boolean";
+      EMPTY_UINT8_ARRAY = new Uint8Array();
+      SYMBOL_ASYNC_DISPOSE = Symbol.asyncDispose || /* @__PURE__ */ Symbol();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/options.js
+  function checkFunctionOption(value) {
+    if (value && typeof value != FUNCTION_TYPE) {
+      throw new Error(ERR_INVALID_FUNCTION_OPTION);
+    }
+    return value;
+  }
+  function checkReaderOptionsObject(readerOptions) {
+    if (readerOptions && (typeof readerOptions != OBJECT_TYPE || Array.isArray(readerOptions))) {
+      throw new Error(ERR_INVALID_READER_OPTIONS);
+    }
+    return readerOptions;
+  }
+  function checkSignalOption(signal) {
+    if (signal && (typeof signal.addEventListener != FUNCTION_TYPE || typeof signal.aborted != BOOLEAN_TYPE)) {
+      throw new Error(ERR_INVALID_SIGNAL);
+    }
+    return signal || UNDEFINED_VALUE;
+  }
+  function throwIfAborted(signal) {
+    if (signal && signal.aborted) {
+      throw signal.reason === UNDEFINED_VALUE ? new DOMException(ERR_ABORTED, ABORT_ERROR_NAME) : signal.reason;
+    }
+  }
+  function checkPasswordOption(password, rawPassword) {
+    if (password && typeof password != STRING_TYPE || rawPassword && !(rawPassword instanceof Uint8Array)) {
+      throw new Error(ERR_INVALID_PASSWORD_TYPE);
+    }
+  }
+  function checkPassThroughOption(passThrough) {
+    if (passThrough !== UNDEFINED_VALUE && typeof passThrough != BOOLEAN_TYPE && passThrough !== PASS_THROUGH_COMPRESSED) {
+      throw new Error(ERR_INVALID_PASS_THROUGH_VALUE);
+    }
+    return passThrough;
+  }
+  function checkInteger(value, maxValue, errorMessage) {
+    if (!Number.isInteger(value) || value < 0 || value > maxValue) {
+      throw new Error(errorMessage);
+    }
+  }
+  function checkIntegerOption(value, maxValue, errorMessage) {
+    if (value !== UNDEFINED_VALUE) {
+      checkInteger(value, maxValue, errorMessage);
+    }
+  }
+  function toNumber(value) {
+    return typeof value == STRING_TYPE && value.trim() ? Number(value) : value;
+  }
+  var OPTION_FILENAME_ENCODING, OPTION_COMMENT_ENCODING, OPTION_DECODE_TEXT, OPTION_EXTRACT_PREPENDED_DATA, OPTION_EXTRACT_APPENDED_DATA, OPTION_PASSWORD, OPTION_RAW_PASSWORD, OPTION_PASS_THROUGH, OPTION_SIGNAL, OPTION_CHECK_PASSWORD_ONLY, OPTION_CHECK_OVERLAPPING_ENTRY_ONLY, OPTION_CHECK_OVERLAPPING_ENTRY, OPTION_CHECK_AMBIGUITY, OPTION_CHECK_LOCAL_DIRECTORY, OPTION_CHECK_LOCAL_FILENAME, OPTION_CHECK_SIGNATURE, OPTION_CHECK_CRC32, OPTION_CHECK_AUTHENTICATION_CODE, OPTION_USE_WEB_WORKERS, OPTION_USE_COMPRESSION_STREAM, OPTION_PREVENT_CLOSE, OPTION_ENCRYPTION_STRENGTH, OPTION_EXTENDED_TIMESTAMP, OPTION_NTFS_TIMESTAMP, OPTION_KEEP_ORDER, OPTION_LEVEL, OPTION_BUFFERED_WRITE, OPTION_CREATE_TEMP_STREAM, OPTION_DATA_DESCRIPTOR_SIGNATURE, OPTION_USE_UNICODE_FILE_NAMES, OPTION_DATA_DESCRIPTOR, OPTION_SUPPORT_ZIP64_SPLIT_FILE, OPTION_ENCODE_TEXT, OPTION_OFFSET, OPTION_USDZ, OPTION_UNIX_EXTRA_FIELD_TYPE, OPTION_LOCAL_EXTRA_FIELD, OPTION_CENTRAL_EXTRA_FIELD, OPTION_STRICTNESS, OPTION_FILENAME_VALIDATION, OPTION_NORMALIZE_FILENAME, OPTION_MAX_APPENDED_DATA_SIZE, OPTION_DECRYPT_CENTRAL_DIRECTORY, OPTION_SIGN_CENTRAL_DIRECTORY, OPTION_ENTRY, TEXT_TYPE_FILENAME, TEXT_TYPE_COMMENT, STRICTNESS_STRICT, STRICTNESS_BALANCED, STRICTNESS_TOLERANT, PASS_THROUGH_COMPRESSED, ERR_INVALID_FUNCTION_OPTION, ERR_INVALID_SIGNAL, ERR_INVALID_PASSWORD_TYPE, ERR_INVALID_PASS_THROUGH_VALUE, ERR_INVALID_READER_OPTIONS, ERR_ABORTED, ABORT_ERROR_NAME;
+  var init_options = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/options.js"() {
+      init_constants();
+      OPTION_FILENAME_ENCODING = "filenameEncoding";
+      OPTION_COMMENT_ENCODING = "commentEncoding";
+      OPTION_DECODE_TEXT = "decodeText";
+      OPTION_EXTRACT_PREPENDED_DATA = "extractPrependedData";
+      OPTION_EXTRACT_APPENDED_DATA = "extractAppendedData";
+      OPTION_PASSWORD = "password";
+      OPTION_RAW_PASSWORD = "rawPassword";
+      OPTION_PASS_THROUGH = "passThrough";
+      OPTION_SIGNAL = "signal";
+      OPTION_CHECK_PASSWORD_ONLY = "checkPasswordOnly";
+      OPTION_CHECK_OVERLAPPING_ENTRY_ONLY = "checkOverlappingEntryOnly";
+      OPTION_CHECK_OVERLAPPING_ENTRY = "checkOverlappingEntry";
+      OPTION_CHECK_AMBIGUITY = "checkAmbiguity";
+      OPTION_CHECK_LOCAL_DIRECTORY = "checkLocalDirectory";
+      OPTION_CHECK_LOCAL_FILENAME = "checkLocalFilename";
+      OPTION_CHECK_SIGNATURE = "checkSignature";
+      OPTION_CHECK_CRC32 = "checkCrc32";
+      OPTION_CHECK_AUTHENTICATION_CODE = "checkAuthenticationCode";
+      OPTION_USE_WEB_WORKERS = "useWebWorkers";
+      OPTION_USE_COMPRESSION_STREAM = "useCompressionStream";
+      OPTION_PREVENT_CLOSE = "preventClose";
+      OPTION_ENCRYPTION_STRENGTH = "encryptionStrength";
+      OPTION_EXTENDED_TIMESTAMP = "extendedTimestamp";
+      OPTION_NTFS_TIMESTAMP = "ntfsTimestamp";
+      OPTION_KEEP_ORDER = "keepOrder";
+      OPTION_LEVEL = "level";
+      OPTION_BUFFERED_WRITE = "bufferedWrite";
+      OPTION_CREATE_TEMP_STREAM = "createTempStream";
+      OPTION_DATA_DESCRIPTOR_SIGNATURE = "dataDescriptorSignature";
+      OPTION_USE_UNICODE_FILE_NAMES = "useUnicodeFileNames";
+      OPTION_DATA_DESCRIPTOR = "dataDescriptor";
+      OPTION_SUPPORT_ZIP64_SPLIT_FILE = "supportZip64SplitFile";
+      OPTION_ENCODE_TEXT = "encodeText";
+      OPTION_OFFSET = "offset";
+      OPTION_USDZ = "usdz";
+      OPTION_UNIX_EXTRA_FIELD_TYPE = "unixExtraFieldType";
+      OPTION_LOCAL_EXTRA_FIELD = "localExtraField";
+      OPTION_CENTRAL_EXTRA_FIELD = "centralExtraField";
+      OPTION_STRICTNESS = "strictness";
+      OPTION_FILENAME_VALIDATION = "filenameValidation";
+      OPTION_NORMALIZE_FILENAME = "normalizeFilename";
+      OPTION_MAX_APPENDED_DATA_SIZE = "maxAppendedDataSize";
+      OPTION_DECRYPT_CENTRAL_DIRECTORY = "decryptCentralDirectory";
+      OPTION_SIGN_CENTRAL_DIRECTORY = "signCentralDirectory";
+      OPTION_ENTRY = "entry";
+      TEXT_TYPE_FILENAME = "filename";
+      TEXT_TYPE_COMMENT = "comment";
+      STRICTNESS_STRICT = "strict";
+      STRICTNESS_BALANCED = "balanced";
+      STRICTNESS_TOLERANT = "tolerant";
+      PASS_THROUGH_COMPRESSED = "compressed";
+      ERR_INVALID_FUNCTION_OPTION = "Invalid option (must be a function)";
+      ERR_INVALID_SIGNAL = "Invalid signal (must be an AbortSignal instance)";
+      ERR_INVALID_PASSWORD_TYPE = "Invalid password (password must be a string, rawPassword must be a Uint8Array)";
+      ERR_INVALID_PASS_THROUGH_VALUE = "Invalid passThrough option (must be a boolean or 'compressed')";
+      ERR_INVALID_READER_OPTIONS = "Invalid readerOptions (must be an object)";
+      ERR_ABORTED = "The operation was aborted";
+      ABORT_ERROR_NAME = "AbortError";
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/configuration.js
+  function getConfiguration() {
+    return config;
+  }
+  function getChunkSize(config2) {
+    return normalizeChunkSize(config2.chunkSize);
+  }
+  function normalizeChunkSize(chunkSize) {
+    chunkSize = toNumber(chunkSize);
+    return Number.isInteger(chunkSize) && chunkSize >= MINIMUM_PROPERTY_VALUE ? Math.max(chunkSize, MINIMUM_CHUNK_SIZE) : DEFAULT_CHUNK_SIZE;
+  }
+  function checkConfiguration(configuration) {
+    const checkedConfiguration = {};
+    for (const propertyName of CONFIGURABLE_PROPERTY_NAMES) {
+      const propertyValue = configuration[propertyName];
+      if (propertyValue !== UNDEFINED_VALUE) {
+        checkedConfiguration[propertyName] = checkPropertyValue(propertyName, propertyValue);
+      }
+    }
+    return checkedConfiguration;
+  }
+  function checkPropertyValue(propertyName, propertyValue) {
+    if (NUMBER_PROPERTY_NAMES.includes(propertyName)) {
+      propertyValue = toNumber(propertyValue);
+      if (propertyName == PROPERTY_NAME_MAX_WORKERS && (!Number.isInteger(propertyValue) || propertyValue < MINIMUM_PROPERTY_VALUE)) {
+        throw new Error(ERR_INVALID_MAX_WORKERS);
+      }
+    } else if (FUNCTION_PROPERTY_NAMES.includes(propertyName)) {
+      checkFunctionOption(propertyValue);
+    } else if (propertyName == PROPERTY_NAME_BASE_URI) {
+      if (propertyValue && typeof propertyValue != STRING_TYPE) {
+        throw new Error(ERR_INVALID_BASE_URI);
+      }
+    } else if (URI_PROPERTY_NAMES.includes(propertyName)) {
+      if (propertyValue && typeof propertyValue != STRING_TYPE && typeof propertyValue != FUNCTION_TYPE) {
+        throw new Error(ERR_INVALID_URI);
+      }
+    }
+    return propertyValue;
+  }
+  function normalizeConfiguration(configuration) {
+    configuration = configuration || {};
+    const { CompressionStreamZlib: CompressionStreamZlib2, DecompressionStreamZlib: DecompressionStreamZlib2 } = configuration;
+    if (CompressionStreamZlib2 === UNDEFINED_VALUE && DecompressionStreamZlib2 === UNDEFINED_VALUE) {
+      return configuration;
+    }
+    const normalizedConfiguration = Object.assign({}, configuration);
+    if (normalizedConfiguration.CompressionStreamFallback === UNDEFINED_VALUE) {
+      normalizedConfiguration.CompressionStreamFallback = CompressionStreamZlib2;
+    }
+    if (normalizedConfiguration.DecompressionStreamFallback === UNDEFINED_VALUE) {
+      normalizedConfiguration.DecompressionStreamFallback = DecompressionStreamZlib2;
+    }
+    return normalizedConfiguration;
+  }
+  function setDefaultConfiguration(configuration) {
+    const checkedConfiguration = checkConfiguration(normalizeConfiguration(configuration));
+    Object.assign(DEFAULT_CONFIGURATION, checkedConfiguration);
+    Object.assign(config, checkedConfiguration);
+  }
+  var DEFAULT_CHUNK_SIZE, MINIMUM_CHUNK_SIZE, MINIMUM_PROPERTY_VALUE, ERR_INVALID_MAX_WORKERS, ERR_INVALID_BASE_URI, ERR_INVALID_URI, maxWorkers, DEFAULT_CONFIGURATION, PROPERTY_NAME_MAX_WORKERS, PROPERTY_NAME_BASE_URI, URI_PROPERTY_NAMES, BOOLEAN_PROPERTY_NAMES, NUMBER_PROPERTY_NAMES, FUNCTION_PROPERTY_NAMES, CONFIGURABLE_PROPERTY_NAMES, config;
+  var init_configuration = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/configuration.js"() {
+      init_constants();
+      init_options();
+      DEFAULT_CHUNK_SIZE = 256 * 1024;
+      MINIMUM_CHUNK_SIZE = 64;
+      MINIMUM_PROPERTY_VALUE = 1;
+      ERR_INVALID_MAX_WORKERS = "Invalid maxWorkers (must be an integer greater than 0)";
+      ERR_INVALID_BASE_URI = "Invalid baseURI (must be a string)";
+      ERR_INVALID_URI = "Invalid URI (must be a string or a function returning a string)";
+      maxWorkers = 2;
+      try {
+        if (typeof navigator != UNDEFINED_TYPE && navigator.hardwareConcurrency) {
+          maxWorkers = navigator.hardwareConcurrency;
+        }
+      } catch {
+      }
+      DEFAULT_CONFIGURATION = {
+        workerURI: "./core/web-worker-wasm.js",
+        wasmURI: "./core/streams/zlib-wasm/zlib-streams.wasm",
+        chunkSize: DEFAULT_CHUNK_SIZE,
+        maxWorkers,
+        terminateWorkerTimeout: 5e3,
+        workerStarvationTimeout: 5e3,
+        workerStartupTimeout: 5e3,
+        useWebWorkers: true,
+        useCompressionStream: true,
+        CompressionStream: typeof CompressionStream != UNDEFINED_TYPE && CompressionStream,
+        DecompressionStream: typeof DecompressionStream != UNDEFINED_TYPE && DecompressionStream
+      };
+      PROPERTY_NAME_MAX_WORKERS = "maxWorkers";
+      PROPERTY_NAME_BASE_URI = "baseURI";
+      URI_PROPERTY_NAMES = [
+        "wasmURI",
+        "workerURI"
+      ];
+      BOOLEAN_PROPERTY_NAMES = [
+        "useCompressionStream",
+        "useWebWorkers"
+      ];
+      NUMBER_PROPERTY_NAMES = [
+        "chunkSize",
+        PROPERTY_NAME_MAX_WORKERS,
+        "terminateWorkerTimeout",
+        "workerStarvationTimeout",
+        "workerStartupTimeout"
+      ];
+      FUNCTION_PROPERTY_NAMES = [
+        "createWorker",
+        "CompressionStream",
+        "DecompressionStream",
+        "CompressionStreamFallback",
+        "DecompressionStreamFallback"
+      ];
+      CONFIGURABLE_PROPERTY_NAMES = [
+        PROPERTY_NAME_BASE_URI,
+        ...URI_PROPERTY_NAMES,
+        ...BOOLEAN_PROPERTY_NAMES,
+        ...NUMBER_PROPERTY_NAMES,
+        ...FUNCTION_PROPERTY_NAMES
+      ];
+      config = { ...DEFAULT_CONFIGURATION };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/array.js
+  function concat(first, second) {
+    const result = new Uint8Array(first.length + second.length);
+    result.set(first);
+    result.set(second, first.length);
+    return result;
+  }
+  function toExactUint8Array(array) {
+    return array.byteOffset || array.byteLength != array.buffer.byteLength ? new Uint8Array(array) : array;
+  }
+  function getDataView(array) {
+    return new DataView(array.buffer, array.byteOffset, array.byteLength);
+  }
+  var init_array = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/array.js"() {
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/error.js
+  function isErrorObject(error) {
+    return Boolean(error) && typeof error == "object";
+  }
+  var init_error = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/error.js"() {
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/crc32.js
+  var T, T0, T1, T2, T3, T4, T5, T6, T7, Crc32;
+  var init_crc32 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codecs/crc32.js"() {
+      T = [[], [], [], [], [], [], [], []];
+      for (let n3 = 0; n3 < 256; n3++) {
+        let t3 = n3;
+        for (let j = 0; j < 8; j++) {
+          t3 = t3 & 1 ? t3 >>> 1 ^ 3988292384 : t3 >>> 1;
+        }
+        T[0][n3] = t3;
+      }
+      for (let n3 = 0; n3 < 256; n3++) {
+        for (let k = 1; k < 8; k++) {
+          const previous = T[k - 1][n3];
+          T[k][n3] = previous >>> 8 ^ T[0][previous & 255];
+        }
+      }
+      [T0, T1, T2, T3, T4, T5, T6, T7] = T;
+      Crc32 = class {
+        constructor(crc) {
+          this.crc = crc || -1;
+        }
+        append(data) {
+          let crc = this.crc | 0;
+          const length = data.length | 0;
+          let offset = 0;
+          if (length >= 8 && data.buffer) {
+            const view = new DataView(data.buffer, data.byteOffset, length);
+            const end = length - 8;
+            for (; offset <= end; offset += 8) {
+              const a = crc ^ view.getInt32(offset, true);
+              const b2 = view.getInt32(offset + 4, true);
+              crc = T7[a & 255] ^ T6[a >>> 8 & 255] ^ T5[a >>> 16 & 255] ^ T4[a >>> 24 & 255] ^ T3[b2 & 255] ^ T2[b2 >>> 8 & 255] ^ T1[b2 >>> 16 & 255] ^ T0[b2 >>> 24 & 255];
+            }
+          }
+          for (; offset < length; offset++) {
+            crc = crc >>> 8 ^ T0[(crc ^ data[offset]) & 255];
+          }
+          this.crc = crc;
+        }
+        get() {
+          return ~this.crc;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/crc32-stream.js
+  var Crc32Stream;
+  var init_crc32_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/crc32-stream.js"() {
+      init_crc32();
+      Crc32Stream = class extends TransformStream {
+        constructor() {
+          let stream;
+          const crc32 = new Crc32();
+          super({
+            transform(chunk, controller) {
+              crc32.append(chunk);
+              controller.enqueue(chunk);
+            },
+            flush() {
+              const value = new Uint8Array(4);
+              const dataView = new DataView(value.buffer);
+              dataView.setUint32(0, crc32.get());
+              stream.value = value;
+            }
+          });
+          stream = this;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/encode-text.js
+  function encodeText(value) {
+    if (typeof TextEncoder == UNDEFINED_TYPE) {
+      value = unescape(encodeURIComponent(value));
+      const result = new Uint8Array(value.length);
+      for (let i = 0; i < result.length; i++) {
+        result[i] = value.charCodeAt(i);
+      }
+      return result;
+    } else {
+      return new TextEncoder().encode(value);
+    }
+  }
+  var init_encode_text = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/encode-text.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codecs/aes-hmac-sha1.js
+  function createEngine(key, authenticationKey) {
+    initTables();
+    const roundKeys = new Int32Array(ROUND_KEYS_LENGTH);
+    const rounds = expandKey(key, roundKeys);
+    const keystream = new Int32Array(BLOCK_LENGTH / 4);
+    const hmac = createHmac(authenticationKey);
+    let counter0 = 0;
+    let counter1 = 0;
+    let counter2 = 0;
+    let counter3 = 0;
+    return {
+      process(data, decrypt2) {
+        if (decrypt2) {
+          hmac.update(data, 0, data.length);
+        }
+        encrypt2(data);
+        if (!decrypt2) {
+          hmac.update(data, 0, data.length);
+        }
+      },
+      digest() {
+        return hmac.digest();
+      }
+    };
+    function encrypt2(data) {
+      const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
+      const length = data.length;
+      let offset = 0;
+      for (; offset + BLOCK_LENGTH <= length; offset += BLOCK_LENGTH) {
+        nextKeystream();
+        view.setInt32(offset, view.getInt32(offset) ^ keystream[0]);
+        view.setInt32(offset + 4, view.getInt32(offset + 4) ^ keystream[1]);
+        view.setInt32(offset + 8, view.getInt32(offset + 8) ^ keystream[2]);
+        view.setInt32(offset + 12, view.getInt32(offset + 12) ^ keystream[3]);
+      }
+      if (offset < length) {
+        nextKeystream();
+        for (let indexByte = 0; offset < length; offset++, indexByte++) {
+          data[offset] ^= keystream[indexByte >> 2] >>> 24 - 8 * (indexByte & 3);
+        }
+      }
+    }
+    function nextKeystream() {
+      counter0 = counter0 + 1 | 0;
+      if (!counter0) {
+        counter1 = counter1 + 1 | 0;
+        if (!counter1) {
+          counter2 = counter2 + 1 | 0;
+          if (!counter2) {
+            counter3 = counter3 + 1 | 0;
+          }
+        }
+      }
+      let s0 = swapBytes(counter0) ^ roundKeys[0];
+      let s1 = swapBytes(counter1) ^ roundKeys[1];
+      let s22 = swapBytes(counter2) ^ roundKeys[2];
+      let s3 = swapBytes(counter3) ^ roundKeys[3];
+      let t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[4];
+      let t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[5];
+      let t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[6];
+      let t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[7];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[8];
+      s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[9];
+      s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[10];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[11];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[12];
+      t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[13];
+      t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[14];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[15];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[16];
+      s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[17];
+      s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[18];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[19];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[20];
+      t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[21];
+      t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[22];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[23];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[24];
+      s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[25];
+      s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[26];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[27];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[28];
+      t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[29];
+      t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[30];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[31];
+      s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[32];
+      s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[33];
+      s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[34];
+      s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[35];
+      t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[36];
+      t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[37];
+      t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[38];
+      t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[39];
+      let indexKey = 40;
+      if (rounds > 10) {
+        s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[40];
+        s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[41];
+        s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[42];
+        s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[43];
+        t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[44];
+        t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[45];
+        t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[46];
+        t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[47];
+        indexKey = 48;
+      }
+      if (rounds > 12) {
+        s0 = T02[t0 >>> 24] ^ T12[t1 >>> 16 & 255] ^ T22[t22 >>> 8 & 255] ^ T32[t3 & 255] ^ roundKeys[48];
+        s1 = T02[t1 >>> 24] ^ T12[t22 >>> 16 & 255] ^ T22[t3 >>> 8 & 255] ^ T32[t0 & 255] ^ roundKeys[49];
+        s22 = T02[t22 >>> 24] ^ T12[t3 >>> 16 & 255] ^ T22[t0 >>> 8 & 255] ^ T32[t1 & 255] ^ roundKeys[50];
+        s3 = T02[t3 >>> 24] ^ T12[t0 >>> 16 & 255] ^ T22[t1 >>> 8 & 255] ^ T32[t22 & 255] ^ roundKeys[51];
+        t0 = T02[s0 >>> 24] ^ T12[s1 >>> 16 & 255] ^ T22[s22 >>> 8 & 255] ^ T32[s3 & 255] ^ roundKeys[52];
+        t1 = T02[s1 >>> 24] ^ T12[s22 >>> 16 & 255] ^ T22[s3 >>> 8 & 255] ^ T32[s0 & 255] ^ roundKeys[53];
+        t22 = T02[s22 >>> 24] ^ T12[s3 >>> 16 & 255] ^ T22[s0 >>> 8 & 255] ^ T32[s1 & 255] ^ roundKeys[54];
+        t3 = T02[s3 >>> 24] ^ T12[s0 >>> 16 & 255] ^ T22[s1 >>> 8 & 255] ^ T32[s22 & 255] ^ roundKeys[55];
+        indexKey = 56;
+      }
+      keystream[0] = (S_BOX[t0 >>> 24] << 24 | S_BOX[t1 >>> 16 & 255] << 16 | S_BOX[t22 >>> 8 & 255] << 8 | S_BOX[t3 & 255]) ^ roundKeys[indexKey];
+      keystream[1] = (S_BOX[t1 >>> 24] << 24 | S_BOX[t22 >>> 16 & 255] << 16 | S_BOX[t3 >>> 8 & 255] << 8 | S_BOX[t0 & 255]) ^ roundKeys[indexKey + 1];
+      keystream[2] = (S_BOX[t22 >>> 24] << 24 | S_BOX[t3 >>> 16 & 255] << 16 | S_BOX[t0 >>> 8 & 255] << 8 | S_BOX[t1 & 255]) ^ roundKeys[indexKey + 2];
+      keystream[3] = (S_BOX[t3 >>> 24] << 24 | S_BOX[t0 >>> 16 & 255] << 16 | S_BOX[t1 >>> 8 & 255] << 8 | S_BOX[t22 & 255]) ^ roundKeys[indexKey + 3];
+    }
+  }
+  function pbkdf2(password, salt, iterations, length) {
+    const hmac = createHmac(password);
+    const result = new Uint8Array(length);
+    const block = new Uint8Array(salt.length + 4);
+    const blockView = new DataView(block.buffer);
+    block.set(salt);
+    for (let indexBlock = 1, offset = 0; offset < length; indexBlock++, offset += SHA1_DIGEST_LENGTH) {
+      blockView.setUint32(salt.length, indexBlock);
+      hmac.update(block, 0, block.length);
+      let previous = hmac.digest();
+      const output = previous.slice();
+      for (let iteration = 1; iteration < iterations; iteration++) {
+        hmac.update(previous, 0, SHA1_DIGEST_LENGTH);
+        previous = hmac.digest();
+        for (let indexByte = 0; indexByte < SHA1_DIGEST_LENGTH; indexByte++) {
+          output[indexByte] ^= previous[indexByte];
+        }
+      }
+      result.set(output.subarray(0, Math.min(SHA1_DIGEST_LENGTH, length - offset)), offset);
+    }
+    return result;
+  }
+  function createHmac(key) {
+    const sha1 = createSha1();
+    const innerKey = new Uint8Array(SHA1_BLOCK_LENGTH);
+    const outerKey = new Uint8Array(SHA1_BLOCK_LENGTH);
+    if (key.length > SHA1_BLOCK_LENGTH) {
+      sha1.update(key, 0, key.length);
+      key = sha1.digest();
+    }
+    for (let indexByte = 0; indexByte < SHA1_BLOCK_LENGTH; indexByte++) {
+      const keyByte = indexByte < key.length ? key[indexByte] : 0;
+      innerKey[indexByte] = keyByte ^ HMAC_INNER_PADDING;
+      outerKey[indexByte] = keyByte ^ HMAC_OUTER_PADDING;
+    }
+    sha1.update(innerKey, 0, SHA1_BLOCK_LENGTH);
+    return {
+      update(data, offset, length) {
+        sha1.update(data, offset, length);
+      },
+      digest() {
+        const innerDigest = sha1.digest();
+        sha1.update(outerKey, 0, SHA1_BLOCK_LENGTH);
+        sha1.update(innerDigest, 0, SHA1_DIGEST_LENGTH);
+        const result = sha1.digest();
+        sha1.update(innerKey, 0, SHA1_BLOCK_LENGTH);
+        return result;
+      }
+    };
+  }
+  function createSha1() {
+    const state = new Int32Array(SHA1_INITIAL_STATE);
+    const schedule = new Int32Array(SHA1_SCHEDULE_LENGTH);
+    const block = new Uint8Array(SHA1_BLOCK_LENGTH);
+    const blockView = new DataView(block.buffer);
+    const lengthBytes = new Uint8Array(8);
+    let blockLength = 0;
+    let totalLength = 0;
+    return {
+      update,
+      digest
+    };
+    function update(data, offset, length) {
+      const end = offset + length;
+      totalLength += length;
+      if (blockLength) {
+        while (offset < end && blockLength < SHA1_BLOCK_LENGTH) {
+          block[blockLength++] = data[offset++];
+        }
+        if (blockLength == SHA1_BLOCK_LENGTH) {
+          compress(blockView, 0);
+          blockLength = 0;
+        }
+      }
+      if (offset + SHA1_BLOCK_LENGTH <= end) {
+        const view = new DataView(data.buffer, data.byteOffset, data.byteLength);
+        for (; offset + SHA1_BLOCK_LENGTH <= end; offset += SHA1_BLOCK_LENGTH) {
+          compress(view, offset);
+        }
+      }
+      while (offset < end) {
+        block[blockLength++] = data[offset++];
+      }
+    }
+    function digest() {
+      const bits = totalLength * 8;
+      const high = Math.floor(bits / 4294967296);
+      const low = bits >>> 0;
+      update(SHA1_PADDING, 0, 1);
+      while (blockLength != SHA1_LENGTH_OFFSET) {
+        update(SHA1_ZERO, 0, 1);
+      }
+      lengthBytes[0] = high >>> 24;
+      lengthBytes[1] = high >>> 16;
+      lengthBytes[2] = high >>> 8;
+      lengthBytes[3] = high;
+      lengthBytes[4] = low >>> 24;
+      lengthBytes[5] = low >>> 16;
+      lengthBytes[6] = low >>> 8;
+      lengthBytes[7] = low;
+      update(lengthBytes, 0, 8);
+      const result = new Uint8Array(SHA1_DIGEST_LENGTH);
+      const resultView = new DataView(result.buffer);
+      for (let indexWord = 0; indexWord < state.length; indexWord++) {
+        resultView.setInt32(4 * indexWord, state[indexWord]);
+      }
+      state.set(SHA1_INITIAL_STATE);
+      blockLength = 0;
+      totalLength = 0;
+      return result;
+    }
+    function compress(view, offset) {
+      for (let index = 0; index < 16; index++) {
+        schedule[index] = view.getInt32(offset + 4 * index);
+      }
+      let a = state[0];
+      let b2 = state[1];
+      let c = state[2];
+      let d = state[3];
+      let e3 = state[4];
+      let t3;
+      for (let index = 0; index < 15; index += 5) {
+        e3 = (a << 5 | a >>> 27) + ((c ^ d) & b2 ^ d) + e3 + 1518500249 + schedule[index] | 0;
+        b2 = b2 << 30 | b2 >>> 2;
+        d = (e3 << 5 | e3 >>> 27) + ((b2 ^ c) & a ^ c) + d + 1518500249 + schedule[index + 1] | 0;
+        a = a << 30 | a >>> 2;
+        c = (d << 5 | d >>> 27) + ((a ^ b2) & e3 ^ b2) + c + 1518500249 + schedule[index + 2] | 0;
+        e3 = e3 << 30 | e3 >>> 2;
+        b2 = (c << 5 | c >>> 27) + ((e3 ^ a) & d ^ a) + b2 + 1518500249 + schedule[index + 3] | 0;
+        d = d << 30 | d >>> 2;
+        a = (b2 << 5 | b2 >>> 27) + ((d ^ e3) & c ^ e3) + a + 1518500249 + schedule[index + 4] | 0;
+        c = c << 30 | c >>> 2;
+      }
+      e3 = (a << 5 | a >>> 27) + ((c ^ d) & b2 ^ d) + e3 + 1518500249 + schedule[15] | 0;
+      b2 = b2 << 30 | b2 >>> 2;
+      t3 = schedule[13] ^ schedule[8] ^ schedule[2] ^ schedule[0];
+      t3 = t3 << 1 | t3 >>> 31;
+      schedule[0] = t3;
+      d = (e3 << 5 | e3 >>> 27) + ((b2 ^ c) & a ^ c) + d + 1518500249 + t3 | 0;
+      a = a << 30 | a >>> 2;
+      t3 = schedule[14] ^ schedule[9] ^ schedule[3] ^ schedule[1];
+      t3 = t3 << 1 | t3 >>> 31;
+      schedule[1] = t3;
+      c = (d << 5 | d >>> 27) + ((a ^ b2) & e3 ^ b2) + c + 1518500249 + t3 | 0;
+      e3 = e3 << 30 | e3 >>> 2;
+      t3 = schedule[15] ^ schedule[10] ^ schedule[4] ^ schedule[2];
+      t3 = t3 << 1 | t3 >>> 31;
+      schedule[2] = t3;
+      b2 = (c << 5 | c >>> 27) + ((e3 ^ a) & d ^ a) + b2 + 1518500249 + t3 | 0;
+      d = d << 30 | d >>> 2;
+      t3 = schedule[0] ^ schedule[11] ^ schedule[5] ^ schedule[3];
+      t3 = t3 << 1 | t3 >>> 31;
+      schedule[3] = t3;
+      a = (b2 << 5 | b2 >>> 27) + ((d ^ e3) & c ^ e3) + a + 1518500249 + t3 | 0;
+      c = c << 30 | c >>> 2;
+      for (let index = 20; index < 40; index += 5) {
+        t3 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index & 15] = t3;
+        e3 = (a << 5 | a >>> 27) + (b2 ^ c ^ d) + e3 + 1859775393 + t3 | 0;
+        b2 = b2 << 30 | b2 >>> 2;
+        t3 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 1 & 15] = t3;
+        d = (e3 << 5 | e3 >>> 27) + (a ^ b2 ^ c) + d + 1859775393 + t3 | 0;
+        a = a << 30 | a >>> 2;
+        t3 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 2 & 15] = t3;
+        c = (d << 5 | d >>> 27) + (e3 ^ a ^ b2) + c + 1859775393 + t3 | 0;
+        e3 = e3 << 30 | e3 >>> 2;
+        t3 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 3 & 15] = t3;
+        b2 = (c << 5 | c >>> 27) + (d ^ e3 ^ a) + b2 + 1859775393 + t3 | 0;
+        d = d << 30 | d >>> 2;
+        t3 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 4 & 15] = t3;
+        a = (b2 << 5 | b2 >>> 27) + (c ^ d ^ e3) + a + 1859775393 + t3 | 0;
+        c = c << 30 | c >>> 2;
+      }
+      for (let index = 40; index < 60; index += 5) {
+        t3 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index & 15] = t3;
+        e3 = (a << 5 | a >>> 27) + (b2 & c | (b2 | c) & d) + e3 + 2400959708 + t3 | 0;
+        b2 = b2 << 30 | b2 >>> 2;
+        t3 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 1 & 15] = t3;
+        d = (e3 << 5 | e3 >>> 27) + (a & b2 | (a | b2) & c) + d + 2400959708 + t3 | 0;
+        a = a << 30 | a >>> 2;
+        t3 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 2 & 15] = t3;
+        c = (d << 5 | d >>> 27) + (e3 & a | (e3 | a) & b2) + c + 2400959708 + t3 | 0;
+        e3 = e3 << 30 | e3 >>> 2;
+        t3 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 3 & 15] = t3;
+        b2 = (c << 5 | c >>> 27) + (d & e3 | (d | e3) & a) + b2 + 2400959708 + t3 | 0;
+        d = d << 30 | d >>> 2;
+        t3 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 4 & 15] = t3;
+        a = (b2 << 5 | b2 >>> 27) + (c & d | (c | d) & e3) + a + 2400959708 + t3 | 0;
+        c = c << 30 | c >>> 2;
+      }
+      for (let index = 60; index < 80; index += 5) {
+        t3 = schedule[index - 3 & 15] ^ schedule[index - 8 & 15] ^ schedule[index - 14 & 15] ^ schedule[index & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index & 15] = t3;
+        e3 = (a << 5 | a >>> 27) + (b2 ^ c ^ d) + e3 + 3395469782 + t3 | 0;
+        b2 = b2 << 30 | b2 >>> 2;
+        t3 = schedule[index - 2 & 15] ^ schedule[index - 7 & 15] ^ schedule[index - 13 & 15] ^ schedule[index + 1 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 1 & 15] = t3;
+        d = (e3 << 5 | e3 >>> 27) + (a ^ b2 ^ c) + d + 3395469782 + t3 | 0;
+        a = a << 30 | a >>> 2;
+        t3 = schedule[index - 1 & 15] ^ schedule[index - 6 & 15] ^ schedule[index - 12 & 15] ^ schedule[index + 2 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 2 & 15] = t3;
+        c = (d << 5 | d >>> 27) + (e3 ^ a ^ b2) + c + 3395469782 + t3 | 0;
+        e3 = e3 << 30 | e3 >>> 2;
+        t3 = schedule[index & 15] ^ schedule[index - 5 & 15] ^ schedule[index - 11 & 15] ^ schedule[index + 3 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 3 & 15] = t3;
+        b2 = (c << 5 | c >>> 27) + (d ^ e3 ^ a) + b2 + 3395469782 + t3 | 0;
+        d = d << 30 | d >>> 2;
+        t3 = schedule[index + 1 & 15] ^ schedule[index - 4 & 15] ^ schedule[index - 10 & 15] ^ schedule[index + 4 & 15];
+        t3 = t3 << 1 | t3 >>> 31;
+        schedule[index + 4 & 15] = t3;
+        a = (b2 << 5 | b2 >>> 27) + (c ^ d ^ e3) + a + 3395469782 + t3 | 0;
+        c = c << 30 | c >>> 2;
+      }
+      state[0] = state[0] + a | 0;
+      state[1] = state[1] + b2 | 0;
+      state[2] = state[2] + c | 0;
+      state[3] = state[3] + d | 0;
+      state[4] = state[4] + e3 | 0;
+    }
+  }
+  function initTables() {
+    if (!tablesInitialized) {
+      let p2 = 1;
+      let q = 1;
+      do {
+        p2 = (p2 ^ p2 << 1 ^ (p2 & 128 ? 27 : 0)) & 255;
+        q = (q ^ q << 1) & 255;
+        q = (q ^ q << 2) & 255;
+        q = (q ^ q << 4) & 255;
+        if (q & 128) {
+          q ^= 9;
+        }
+        S_BOX[p2] = (q ^ (q << 1 | q >> 7) ^ (q << 2 | q >> 6) ^ (q << 3 | q >> 5) ^ (q << 4 | q >> 4) ^ 99) & 255;
+      } while (p2 != 1);
+      S_BOX[0] = 99;
+      for (let index = 0; index < 256; index++) {
+        const s3 = S_BOX[index];
+        const s22 = multiplyByTwo(s3);
+        const t3 = s22 << 24 | s3 << 16 | s3 << 8 | s22 ^ s3;
+        T02[index] = t3;
+        T12[index] = t3 >>> 8 | t3 << 24;
+        T22[index] = t3 >>> 16 | t3 << 16;
+        T32[index] = t3 >>> 24 | t3 << 8;
+      }
+      tablesInitialized = true;
+    }
+  }
+  function expandKey(key, roundKeys) {
+    const keyWords = key.length >> 2;
+    const rounds = keyWords + 6;
+    const total = 4 * (rounds + 1);
+    let roundConstant = 1;
+    for (let index = 0; index < keyWords; index++) {
+      roundKeys[index] = key[4 * index] << 24 | key[4 * index + 1] << 16 | key[4 * index + 2] << 8 | key[4 * index + 3];
+    }
+    for (let index = keyWords; index < total; index++) {
+      let word = roundKeys[index - 1];
+      if (index % keyWords == 0) {
+        word = substituteWord(word << 8 | word >>> 24) ^ roundConstant << 24;
+        roundConstant = multiplyByTwo(roundConstant);
+      } else if (keyWords > 6 && index % keyWords == 4) {
+        word = substituteWord(word);
+      }
+      roundKeys[index] = roundKeys[index - keyWords] ^ word;
+    }
+    return rounds;
+  }
+  function substituteWord(word) {
+    return S_BOX[word >>> 24] << 24 | S_BOX[word >>> 16 & 255] << 16 | S_BOX[word >>> 8 & 255] << 8 | S_BOX[word & 255];
+  }
+  function swapBytes(value) {
+    return value << 24 | (value & 65280) << 8 | value >>> 8 & 65280 | value >>> 24;
+  }
+  function multiplyByTwo(value) {
+    return (value << 1 ^ (value >> 7) * 27) & 255;
+  }
+  var BLOCK_LENGTH, ROUND_KEYS_LENGTH, SHA1_BLOCK_LENGTH, SHA1_DIGEST_LENGTH, SHA1_SCHEDULE_LENGTH, SHA1_LENGTH_OFFSET, SHA1_PADDING, SHA1_ZERO, SHA1_INITIAL_STATE, HMAC_INNER_PADDING, HMAC_OUTER_PADDING, S_BOX, T02, T12, T22, T32, tablesInitialized;
+  var init_aes_hmac_sha1 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codecs/aes-hmac-sha1.js"() {
+      BLOCK_LENGTH = 16;
+      ROUND_KEYS_LENGTH = 60;
+      SHA1_BLOCK_LENGTH = 64;
+      SHA1_DIGEST_LENGTH = 20;
+      SHA1_SCHEDULE_LENGTH = 16;
+      SHA1_LENGTH_OFFSET = 56;
+      SHA1_PADDING = new Uint8Array([128]);
+      SHA1_ZERO = new Uint8Array(1);
+      SHA1_INITIAL_STATE = new Int32Array([1732584193, 4023233417, 2562383102, 271733878, 3285377520]);
+      HMAC_INNER_PADDING = 54;
+      HMAC_OUTER_PADDING = 92;
+      S_BOX = new Uint8Array(256);
+      T02 = new Int32Array(256);
+      T12 = new Int32Array(256);
+      T22 = new Int32Array(256);
+      T32 = new Int32Array(256);
+      tablesInitialized = false;
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/common-crypto.js
+  function getRandomValues(array) {
+    if (GET_RANDOM_VALUES_SUPPORTED) {
+      return crypto.getRandomValues(array);
+    } else {
+      throw new Error(ERR_UNSUPPORTED_CRYPTO_API);
+    }
+  }
+  var GET_RANDOM_VALUES_SUPPORTED, ERR_INVALID_PASSWORD, ERR_INVALID_AUTHENTICATION_CODE, ERR_ABORT_CHECK_PASSWORD, ERR_UNSUPPORTED_CRYPTO_API;
+  var init_common_crypto = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/common-crypto.js"() {
+      init_constants();
+      GET_RANDOM_VALUES_SUPPORTED = typeof crypto != UNDEFINED_TYPE && typeof crypto.getRandomValues == FUNCTION_TYPE;
+      ERR_INVALID_PASSWORD = "Invalid password";
+      ERR_INVALID_AUTHENTICATION_CODE = "Invalid authentication code";
+      ERR_ABORT_CHECK_PASSWORD = "zipjs-abort-check-password";
+      ERR_UNSUPPORTED_CRYPTO_API = "Crypto API not supported";
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/aes-crypto-stream.js
+  function setAESEngine(createEngineFunction) {
+    createEngine2 = createEngineFunction || createEngine;
+  }
+  function initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength) {
+    Object.assign(aesCrypto, {
+      ready: new Promise((resolve2) => aesCrypto.resolveReady = resolve2),
+      password: encodePassword(password, rawPassword),
+      strength: encryptionStrength - 1,
+      pendingInput: EMPTY_UINT8_ARRAY,
+      discarded: false
+    });
+  }
+  function setDisposingReadable(stream, aesCrypto) {
+    const reader = stream.readable.getReader();
+    const readable = new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          disposeEngine(aesCrypto);
+          reader.cancel(error).catch(() => {
+          });
+          throw error;
+        }
+      },
+      cancel(reason) {
+        disposeEngine(aesCrypto);
+        return reader.cancel(reason);
+      }
+    });
+    Object.defineProperty(stream, "readable", {
+      get() {
+        return readable;
+      }
+    });
+  }
+  function append(aesCrypto, input, output, paddingStart, paddingEnd, decrypt2) {
+    const {
+      engine,
+      pendingInput
+    } = aesCrypto;
+    if (pendingInput.length) {
+      input = concat(pendingInput, input);
+    }
+    const inputLength = input.length - paddingEnd;
+    const alignedLength = inputLength - inputLength % BLOCK_LENGTH2;
+    output = expand(output, paddingStart + alignedLength);
+    if (alignedLength) {
+      const chunk = subarray(output, paddingStart, paddingStart + alignedLength);
+      chunk.set(subarray(input, 0, alignedLength));
+      engine.process(chunk, decrypt2);
+    }
+    aesCrypto.pendingInput = subarray(input, alignedLength);
+    return output;
+  }
+  async function createDecryptionKeys(decrypt2, strength, password, preamble) {
+    const passwordVerificationKey = await createKeys(decrypt2, strength, password, subarray(preamble, 0, SALT_LENGTH[strength]));
+    const passwordVerification = subarray(preamble, SALT_LENGTH[strength]);
+    if (passwordVerificationKey[0] != passwordVerification[0] || passwordVerificationKey[1] != passwordVerification[1]) {
+      disposeEngine(decrypt2);
+      throw new Error(ERR_INVALID_PASSWORD);
+    }
+  }
+  function disposeEngine(aesCrypto) {
+    const { engine } = aesCrypto;
+    aesCrypto.discarded = true;
+    if (engine && engine.dispose) {
+      engine.dispose();
+    }
+  }
+  async function createEncryptionKeys(encrypt2, strength, password) {
+    const salt = getRandomValues(new Uint8Array(SALT_LENGTH[strength]));
+    const passwordVerification = await createKeys(encrypt2, strength, password, salt);
+    return concat(salt, passwordVerification);
+  }
+  async function createKeys(aesCrypto, strength, password, salt) {
+    aesCrypto.password = null;
+    const keyLength = KEY_LENGTH[strength];
+    const compositeKey = await deriveKey(password, salt, keyLength * 2 + PASSWORD_VERIFICATION_LENGTH);
+    aesCrypto.engine = createEngine2(subarray(compositeKey, 0, keyLength), subarray(compositeKey, keyLength, keyLength * 2));
+    if (aesCrypto.discarded) {
+      disposeEngine(aesCrypto);
+    }
+    return subarray(compositeKey, keyLength * 2);
+  }
+  async function deriveKey(password, salt, length) {
+    if (DERIVE_BITS_SUPPORTED) {
+      try {
+        const baseKey = await subtle.importKey(RAW_FORMAT, password, BASE_KEY_ALGORITHM, false, DERIVED_BITS_USAGE);
+        return new Uint8Array(await subtle.deriveBits(Object.assign({ salt }, DERIVED_BITS_ALGORITHM), baseKey, length * 8));
+      } catch {
+        DERIVE_BITS_SUPPORTED = false;
+      }
+    }
+    return pbkdf2(password, salt, PBKDF2_ITERATIONS, length);
+  }
+  function encodePassword(password, rawPassword) {
+    if (rawPassword === UNDEFINED_VALUE) {
+      return encodeText(password);
+    } else {
+      return rawPassword;
+    }
+  }
+  function expand(inputArray, length) {
+    if (length && length > inputArray.length) {
+      const array = inputArray;
+      inputArray = new Uint8Array(length);
+      inputArray.set(array, 0);
+    }
+    return inputArray;
+  }
+  function subarray(array, begin, end) {
+    return array.subarray(begin, end);
+  }
+  var BLOCK_LENGTH2, RAW_FORMAT, PBKDF2_ALGORITHM, HASH_ALGORITHM, HASH_FUNCTION, PBKDF2_ITERATIONS, BASE_KEY_ALGORITHM, DERIVED_BITS_ALGORITHM, DERIVED_BITS_USAGE, SALT_LENGTH, KEY_LENGTH, AUTHENTICATION_CODE_LENGTH, PASSWORD_VERIFICATION_LENGTH, CRYPTO_API_SUPPORTED, subtle, SUBTLE_API_SUPPORTED, DERIVE_BITS_SUPPORTED, createEngine2, AESDecryptionStream, AESEncryptionStream;
+  var init_aes_crypto_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/aes-crypto-stream.js"() {
+      init_constants();
+      init_encode_text();
+      init_array();
+      init_aes_hmac_sha1();
+      init_common_crypto();
+      BLOCK_LENGTH2 = 16;
+      RAW_FORMAT = "raw";
+      PBKDF2_ALGORITHM = { name: "PBKDF2" };
+      HASH_ALGORITHM = { name: "HMAC" };
+      HASH_FUNCTION = "SHA-1";
+      PBKDF2_ITERATIONS = 1e3;
+      BASE_KEY_ALGORITHM = Object.assign({ hash: HASH_ALGORITHM }, PBKDF2_ALGORITHM);
+      DERIVED_BITS_ALGORITHM = Object.assign({ iterations: PBKDF2_ITERATIONS, hash: { name: HASH_FUNCTION } }, PBKDF2_ALGORITHM);
+      DERIVED_BITS_USAGE = ["deriveBits"];
+      SALT_LENGTH = [8, 12, 16];
+      KEY_LENGTH = [16, 24, 32];
+      AUTHENTICATION_CODE_LENGTH = 10;
+      PASSWORD_VERIFICATION_LENGTH = 2;
+      CRYPTO_API_SUPPORTED = typeof crypto != UNDEFINED_TYPE;
+      subtle = CRYPTO_API_SUPPORTED && crypto.subtle;
+      SUBTLE_API_SUPPORTED = CRYPTO_API_SUPPORTED && typeof subtle != UNDEFINED_TYPE;
+      DERIVE_BITS_SUPPORTED = SUBTLE_API_SUPPORTED && typeof subtle.importKey == FUNCTION_TYPE && typeof subtle.deriveBits == FUNCTION_TYPE;
+      createEngine2 = createEngine;
+      AESDecryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, encryptionStrength, checkPasswordOnly, checkAuthenticationCode = true }) {
+          const aesCrypto = {};
+          super({
+            start() {
+              initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength);
+            },
+            async transform(chunk, controller) {
+              const {
+                password: password2,
+                strength,
+                resolveReady,
+                ready
+              } = aesCrypto;
+              if (password2) {
+                await createDecryptionKeys(aesCrypto, strength, password2, subarray(chunk, 0, SALT_LENGTH[strength] + PASSWORD_VERIFICATION_LENGTH));
+                chunk = subarray(chunk, SALT_LENGTH[strength] + PASSWORD_VERIFICATION_LENGTH);
+                if (checkPasswordOnly) {
+                  disposeEngine(aesCrypto);
+                  controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
+                } else {
+                  resolveReady();
+                }
+              } else {
+                await ready;
+              }
+              if (aesCrypto.discarded) {
+                return;
+              }
+              const output = new Uint8Array(chunk.length - AUTHENTICATION_CODE_LENGTH - (chunk.length - AUTHENTICATION_CODE_LENGTH) % BLOCK_LENGTH2);
+              controller.enqueue(append(aesCrypto, chunk, output, 0, AUTHENTICATION_CODE_LENGTH, true));
+            },
+            async flush(controller) {
+              const {
+                engine,
+                pendingInput,
+                ready
+              } = aesCrypto;
+              if (engine) {
+                await ready;
+                if (aesCrypto.discarded) {
+                  return;
+                }
+                const originalAuthenticationCode = subarray(pendingInput, pendingInput.length - AUTHENTICATION_CODE_LENGTH);
+                const decryptedChunkArray = new Uint8Array(subarray(pendingInput, 0, pendingInput.length - AUTHENTICATION_CODE_LENGTH));
+                engine.process(decryptedChunkArray, true);
+                const authenticationCode = engine.digest();
+                let invalidAuthenticationCode = pendingInput.length < AUTHENTICATION_CODE_LENGTH ? 1 : 0;
+                for (let indexByte = 0; indexByte < AUTHENTICATION_CODE_LENGTH; indexByte++) {
+                  invalidAuthenticationCode |= authenticationCode[indexByte] ^ originalAuthenticationCode[indexByte];
+                }
+                if (invalidAuthenticationCode && checkAuthenticationCode) {
+                  controller.error(new Error(ERR_INVALID_AUTHENTICATION_CODE));
+                  return;
+                }
+                controller.enqueue(decryptedChunkArray);
+              }
+            }
+          });
+          setDisposingReadable(this, aesCrypto);
+        }
+      };
+      AESEncryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, encryptionStrength }) {
+          const aesCrypto = {};
+          super({
+            start() {
+              initAesCrypto(aesCrypto, password, rawPassword, encryptionStrength);
+            },
+            async transform(chunk, controller) {
+              const {
+                password: password2,
+                strength,
+                resolveReady,
+                ready
+              } = aesCrypto;
+              let preamble = EMPTY_UINT8_ARRAY;
+              if (password2) {
+                preamble = await createEncryptionKeys(aesCrypto, strength, password2);
+                resolveReady();
+              } else {
+                await ready;
+              }
+              if (aesCrypto.discarded) {
+                return;
+              }
+              const output = new Uint8Array(preamble.length + chunk.length - chunk.length % BLOCK_LENGTH2);
+              output.set(preamble, 0);
+              controller.enqueue(append(aesCrypto, chunk, output, preamble.length, 0, false));
+            },
+            async flush(controller) {
+              const {
+                engine,
+                pendingInput,
+                ready
+              } = aesCrypto;
+              if (engine) {
+                await ready;
+                if (aesCrypto.discarded) {
+                  return;
+                }
+                const encryptedChunkArray = new Uint8Array(pendingInput);
+                engine.process(encryptedChunkArray, false);
+                const authenticationCode = subarray(engine.digest(), 0, AUTHENTICATION_CODE_LENGTH);
+                controller.enqueue(concat(encryptedChunkArray, authenticationCode));
+              }
+            }
+          });
+          setDisposingReadable(this, aesCrypto);
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zip-crypto-stream.js
+  function initZipCrypto(zipCrypto, password, rawPassword, passwordVerification) {
+    Object.assign(zipCrypto, {
+      password,
+      rawPassword,
+      passwordVerification
+    });
+    createKeys2(zipCrypto, password, rawPassword);
+  }
+  function decrypt(target, input) {
+    const output = new Uint8Array(input.length);
+    for (let index = 0; index < input.length; index++) {
+      output[index] = getByte(target) ^ input[index];
+      updateKeys(target, output[index]);
+    }
+    return output;
+  }
+  function encrypt(target, input) {
+    const output = new Uint8Array(input.length);
+    for (let index = 0; index < input.length; index++) {
+      output[index] = getByte(target) ^ input[index];
+      updateKeys(target, input[index]);
+    }
+    return output;
+  }
+  function createKeys2(target, password, rawPassword) {
+    const cryptoKeys = [305419896, 591751049, 878082192];
+    Object.assign(target, {
+      cryptoKeys,
+      crcKey0: new Crc32(cryptoKeys[0]),
+      crcKey2: new Crc32(cryptoKeys[2])
+    });
+    if (rawPassword) {
+      for (let index = 0; index < rawPassword.length; index++) {
+        updateKeys(target, rawPassword[index]);
+      }
+    } else {
+      for (let index = 0; index < password.length; index++) {
+        updateKeys(target, password.charCodeAt(index));
+      }
+    }
+  }
+  function updateKeys(target, byte) {
+    let [, key1] = target.cryptoKeys;
+    target.crcKey0.append([byte]);
+    const key0 = ~target.crcKey0.get();
+    key1 = getInt32(Math.imul(getInt32(key1 + getInt8(key0)), 134775813) + 1);
+    target.crcKey2.append([key1 >>> 24]);
+    const key2 = ~target.crcKey2.get();
+    target.cryptoKeys = [key0, key1, key2];
+  }
+  function getByte(target) {
+    const temp = target.cryptoKeys[2] | 2;
+    return getInt8(Math.imul(temp, temp ^ 1) >>> 8);
+  }
+  function getInt8(number) {
+    return number & 255;
+  }
+  function getInt32(number) {
+    return number & 4294967295;
+  }
+  var HEADER_LENGTH, ZipCryptoDecryptionStream, ZipCryptoEncryptionStream;
+  var init_zip_crypto_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/zip-crypto-stream.js"() {
+      init_crc32();
+      init_common_crypto();
+      HEADER_LENGTH = 12;
+      ZipCryptoDecryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, passwordVerification, checkPasswordOnly }) {
+          super({
+            start() {
+              initZipCrypto(this, password, rawPassword, passwordVerification);
+            },
+            transform(chunk, controller) {
+              const zipCrypto = this;
+              if (zipCrypto.password || zipCrypto.rawPassword) {
+                const decryptedHeader = decrypt(zipCrypto, chunk.subarray(0, HEADER_LENGTH));
+                zipCrypto.password = zipCrypto.rawPassword = null;
+                if ((decryptedHeader[HEADER_LENGTH - 1] ^ zipCrypto.passwordVerification) != 0) {
+                  throw new Error(ERR_INVALID_PASSWORD);
+                }
+                chunk = chunk.subarray(HEADER_LENGTH);
+              }
+              if (checkPasswordOnly) {
+                controller.error(new Error(ERR_ABORT_CHECK_PASSWORD));
+              } else {
+                controller.enqueue(decrypt(zipCrypto, chunk));
+              }
+            }
+          });
+        }
+      };
+      ZipCryptoEncryptionStream = class extends TransformStream {
+        constructor({ password, rawPassword, passwordVerification }) {
+          super({
+            start() {
+              initZipCrypto(this, password, rawPassword, passwordVerification);
+            },
+            transform(chunk, controller) {
+              const zipCrypto = this;
+              let output;
+              let offset;
+              if (zipCrypto.password || zipCrypto.rawPassword) {
+                zipCrypto.password = zipCrypto.rawPassword = null;
+                const header = getRandomValues(new Uint8Array(HEADER_LENGTH));
+                header[HEADER_LENGTH - 1] = zipCrypto.passwordVerification;
+                output = new Uint8Array(chunk.length + header.length);
+                output.set(encrypt(zipCrypto, header), 0);
+                offset = HEADER_LENGTH;
+              } else {
+                output = new Uint8Array(chunk.length);
+                offset = 0;
+              }
+              output.set(encrypt(zipCrypto, chunk), offset);
+              controller.enqueue(output);
+            }
+          });
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/compatible-streams.js
+  function toCompatibleReadable(readable) {
+    if (readable instanceof ReadableStream) {
+      return readable;
+    }
+    const reader = readable.getReader();
+    return new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          reader.cancel(error).catch(() => {
+          });
+          throw error;
+        }
+      },
+      cancel(reason) {
+        return reader.cancel(reason);
+      }
+    });
+  }
+  function streamToBlob(readable, contentType) {
+    readable = toCompatibleReadable(readable);
+    const blobOptions = contentType ? { type: contentType } : {};
+    if (responseSupportsGlobalReadable()) {
+      return new Response(readable).blob().then((blob) => contentType ? new Blob([blob], blobOptions) : blob);
+    }
+    const chunks = [];
+    return readable.pipeTo(new WritableStream({
+      write(chunk) {
+        chunks.push(chunk);
+      }
+    })).then(() => new Blob(chunks, blobOptions));
+  }
+  function responseSupportsGlobalReadable() {
+    return typeof Blob.prototype.stream != FUNCTION_TYPE || new Blob([]).stream() instanceof ReadableStream;
+  }
+  function toCompatibleWritable(writable) {
+    if (writable instanceof WritableStream) {
+      return writable;
+    }
+    const writer = writable.getWriter();
+    return new WritableStream({
+      write(chunk) {
+        return writer.write(chunk);
+      },
+      close() {
+        return writer.close();
+      },
+      abort(reason) {
+        return writer.abort(reason);
+      }
+    });
+  }
+  var init_compatible_streams = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/compatible-streams.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-registry.js
+  function getRegisteredCodec(compressionMethod) {
+    return registeredCodecs.get(compressionMethod);
+  }
+  function getCodecStreams(format) {
+    return codecStreams.get(format);
+  }
+  function setCodecStreams(format, streams) {
+    const { CompressionStream: CompressionStream2, DecompressionStream: DecompressionStream2 } = streams;
+    if (typeof CompressionStream2 != FUNCTION_TYPE && typeof DecompressionStream2 != FUNCTION_TYPE) {
+      throw new Error(ERR_INVALID_CODEC_MODULE);
+    }
+    codecStreams.set(format, { CompressionStream: CompressionStream2, DecompressionStream: DecompressionStream2 });
+  }
+  async function ensureCodecStreams(format, codecURI) {
+    if (!codecStreams.has(format) && codecURI) {
+      setCodecStreams(format, await import(
+        /* webpackIgnore: true */
+        /* @vite-ignore */
+        codecURI
+      ));
+    }
+  }
+  var ERR_INVALID_CODEC_MODULE, ERR_UNSUPPORTED_COMPRESSION, registeredCodecs, codecStreams;
+  var init_codec_registry = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-registry.js"() {
+      init_constants();
+      ERR_INVALID_CODEC_MODULE = "Invalid codec module";
+      ERR_UNSUPPORTED_COMPRESSION = "Compression method not supported";
+      registeredCodecs = /* @__PURE__ */ new Map();
+      codecStreams = /* @__PURE__ */ new Map();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zip-entry-stream.js
+  function pipeThroughGzipDecompressionStream(readable, gzipStream, outputSize, crc32, sourceErrors) {
+    const writer = gzipStream.writable.getWriter();
+    const reader = gzipStream.readable.getReader();
+    const outputCrc32 = crc32 === UNDEFINED_VALUE ? new Crc32() : UNDEFINED_VALUE;
+    let outputLength = 0;
+    let trailerWritten = false;
+    let settled = false;
+    let resolvePull, controller;
+    const output = new ReadableStream({
+      start(streamController) {
+        controller = streamController;
+      },
+      pull() {
+        resumePump();
+      },
+      cancel(reason) {
+        settled = true;
+        resumePump();
+        return reader.cancel(reason);
+      }
+    });
+    pump();
+    drain();
+    return output;
+    async function pump() {
+      const inputReader = readable.getReader();
+      try {
+        const header = new Uint8Array(GZIP_HEADER_LENGTH);
+        header.set(GZIP_HEADER_BYTES);
+        await writer.write(header);
+        for (; ; ) {
+          await outputCapacity();
+          await writer.ready;
+          const { value, done } = await readSource(inputReader, sourceErrors);
+          if (done) {
+            break;
+          }
+          await writer.write(value);
+        }
+        if (outputCrc32) {
+          await writer.write(new Uint8Array(0));
+        }
+        const trailer = new Uint8Array(GZIP_TRAILER_LENGTH);
+        const dataView = getDataView(trailer);
+        dataView.setUint32(0, outputCrc32 ? outputCrc32.get() : crc32, true);
+        dataView.setUint32(4, outputSize, true);
+        trailerWritten = true;
+        await writer.write(trailer);
+        await writer.close();
+      } catch (error) {
+        await abort(writer, error);
+        await cancel(inputReader, error);
+      }
+    }
+    async function drain() {
+      try {
+        for (; ; ) {
+          const { value, done } = await read();
+          if (done) {
+            break;
+          }
+          outputLength += value.length;
+          if (outputLength > outputSize) {
+            throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
+          }
+          if (outputCrc32) {
+            outputCrc32.append(value);
+          }
+          controller.enqueue(value);
+        }
+        if (!settled) {
+          settled = true;
+          controller.close();
+        }
+      } catch (error) {
+        fail(error);
+        await cancel(reader, error);
+      }
+    }
+    function read() {
+      return reader.read().catch((error) => {
+        if (trailerWritten) {
+          if (!outputCrc32) {
+            throw mapError(error, ERR_INVALID_CRC32);
+          }
+          if (outputLength != outputSize) {
+            throw mapError(error, ERR_INVALID_UNCOMPRESSED_SIZE);
+          }
+          return { done: true };
+        }
+        throw mapCodecError(error, sourceErrors);
+      });
+    }
+    function outputCapacity() {
+      if (!settled && controller.desiredSize <= 0) {
+        return new Promise((resolve2) => resolvePull = resolve2);
+      }
+    }
+    function resumePump() {
+      if (resolvePull) {
+        const resolve2 = resolvePull;
+        resolvePull = UNDEFINED_VALUE;
+        resolve2();
+      }
+    }
+    function fail(error) {
+      if (!settled) {
+        settled = true;
+        controller.error(error);
+        resumePump();
+      }
+    }
+  }
+  function supportsFormat(StreamClass, format) {
+    if (!StreamClass) {
+      return false;
+    }
+    let supportByFormat = formatSupportByStream.get(StreamClass);
+    if (!supportByFormat) {
+      supportByFormat = /* @__PURE__ */ new Map();
+      formatSupportByStream.set(StreamClass, supportByFormat);
+    }
+    let supported = supportByFormat.get(format);
+    if (supported === UNDEFINED_VALUE) {
+      try {
+        new StreamClass(format);
+        supported = true;
+      } catch {
+        supported = false;
+      }
+      supportByFormat.set(format, supported);
+    }
+    return supported;
+  }
+  function supportsDeflateRaw(StreamClass) {
+    return supportsFormat(StreamClass, FORMAT_DEFLATE_RAW);
+  }
+  function supportsGzip(StreamClass) {
+    return supportsFormat(StreamClass, FORMAT_GZIP);
+  }
+  function setReadable(stream, readable, flush) {
+    readable = pipeThrough(readable, new TransformStream({ flush }));
+    Object.defineProperty(stream, "readable", {
+      get() {
+        return readable;
+      }
+    });
+  }
+  function createCodecStream(CodecStreamClass, format, options) {
+    if (!CodecStreamClass) {
+      throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+    }
+    return new CodecStreamClass(format, options);
+  }
+  function getGzipCodecStream(useCompressionStream, CodecStreamNative, CodecStreamFallback) {
+    if (useCompressionStream && CodecStreamNative) {
+      return CodecStreamNative;
+    } else if (CodecStreamFallback && CodecStreamFallback.requiresModule) {
+      return CodecStreamFallback;
+    }
+  }
+  function pipeThroughCompressionStream(readable, useCompressionStream, options, CompressionStreamNative, CompressionStreamFallback, sourceErrors) {
+    const Stream2 = useCompressionStream && CompressionStreamNative ? CompressionStreamNative : CompressionStreamFallback || CompressionStreamNative;
+    const format = options.deflate64 ? FORMAT_DEFLATE64_RAW : FORMAT_DEFLATE_RAW;
+    let codecStream;
+    try {
+      codecStream = new Stream2(format, options);
+    } catch (error) {
+      if (useCompressionStream && CompressionStreamFallback && Stream2 != CompressionStreamFallback) {
+        codecStream = new CompressionStreamFallback(format, options);
+      } else {
+        throw error;
+      }
+    }
+    return pipeThroughBackpressured(readable, codecStream, sourceErrors);
+  }
+  function pipeThrough(readable, transformStream) {
+    return toCompatibleReadable(readable).pipeThrough(transformStream);
+  }
+  function pipeThroughBackpressured(readable, transformStream, sourceErrors) {
+    const writer = transformStream.writable.getWriter();
+    const reader = readable.getReader();
+    pump();
+    return transformStream.readable;
+    async function pump() {
+      try {
+        for (; ; ) {
+          await writer.ready;
+          const result = await readSource(reader, sourceErrors);
+          if (result.done) {
+            await writer.close();
+            break;
+          }
+          await writer.write(result.value);
+        }
+      } catch (error) {
+        await abort(writer, error);
+        await cancel(reader, error);
+      }
+    }
+  }
+  async function abort(writer, error) {
+    try {
+      await writer.abort(error);
+    } catch {
+    }
+  }
+  async function cancel(reader, error) {
+    try {
+      await reader.cancel(error);
+    } catch {
+    }
+  }
+  function readSource(reader, sourceErrors) {
+    const result = reader.read();
+    return sourceErrors ? result.catch((error) => {
+      sourceErrors.add(error);
+      throw error;
+    }) : result;
+  }
+  function mapCodecError(error, sourceErrors) {
+    if (sourceErrors.has(error)) {
+      return error;
+    }
+    return mapError(error, isMemoryError(error) ? ERR_CODEC_OUT_OF_MEMORY : ERR_INVALID_COMPRESSED_DATA);
+  }
+  function mapMemoryError(error) {
+    return isMemoryError(error) ? mapError(error, ERR_CODEC_OUT_OF_MEMORY) : error;
+  }
+  function isMemoryError(error) {
+    return isErrorObject(error) && error.code == Z_MEM_ERROR_CODE;
+  }
+  function mapError(error, message) {
+    const mappedError = new Error(message);
+    mappedError.cause = error;
+    return mappedError;
+  }
+  function mapInflateStreamError(readable, sourceErrors) {
+    const reader = readable.getReader();
+    return new ReadableStream({
+      async pull(controller) {
+        try {
+          const { value, done } = await reader.read();
+          if (done) {
+            controller.close();
+          } else {
+            controller.enqueue(value);
+          }
+        } catch (error) {
+          await cancel(reader, error);
+          throw mapCodecError(error, sourceErrors);
+        }
+      },
+      cancel(reason) {
+        return reader.cancel(reason);
+      }
+    });
+  }
+  var ERR_INVALID_UNCOMPRESSED_SIZE, ERR_INVALID_COMPRESSED_DATA, ERR_CODEC_OUT_OF_MEMORY, ERR_INVALID_CRC32, Z_MEM_ERROR_CODE, FORMAT_DEFLATE_RAW, FORMAT_DEFLATE64_RAW, FORMAT_GZIP, GZIP_HEADER_LENGTH, GZIP_TRAILER_LENGTH, GZIP_HEADER_BYTES, DeflateStream, GzipToRawDeflateStream, InflateStream, formatSupportByStream;
+  var init_zip_entry_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/zip-entry-stream.js"() {
+      init_crc32();
+      init_crc32_stream();
+      init_aes_crypto_stream();
+      init_zip_crypto_stream();
+      init_common_crypto();
+      init_constants();
+      init_array();
+      init_compatible_streams();
+      init_error();
+      init_codec_registry();
+      ERR_INVALID_UNCOMPRESSED_SIZE = "Invalid uncompressed size";
+      ERR_INVALID_COMPRESSED_DATA = "Invalid compressed data";
+      ERR_CODEC_OUT_OF_MEMORY = "Codec out of memory";
+      ERR_INVALID_CRC32 = "Invalid CRC32";
+      Z_MEM_ERROR_CODE = "Z_MEM_ERROR";
+      FORMAT_DEFLATE_RAW = "deflate-raw";
+      FORMAT_DEFLATE64_RAW = "deflate64-raw";
+      FORMAT_GZIP = "gzip";
+      GZIP_HEADER_LENGTH = 10;
+      GZIP_TRAILER_LENGTH = 8;
+      GZIP_HEADER_BYTES = [31, 139, 8];
+      DeflateStream = class extends TransformStream {
+        constructor(options, { chunkSize, CompressionStreamFallback, CompressionStream: CompressionStream2 }) {
+          super({});
+          const { compressed, encrypted, useCompressionStream, zipCrypto, computeCrc32, level, deflate64, format, compressionMethod, inputSize } = options;
+          const stream = this;
+          let crc32Stream, encryptionStream, gzipCrc32Stream;
+          let readable = super.readable;
+          const codecStreams2 = format && getCodecStreams(format);
+          const GzipCompressionStream = getGzipCodecStream(useCompressionStream, CompressionStream2, CompressionStreamFallback);
+          const useGzipCrc32 = computeCrc32 && compressed && !deflate64 && !codecStreams2 && (!encrypted || zipCrypto) && Boolean(GzipCompressionStream);
+          if ((!encrypted || zipCrypto) && computeCrc32 && !useGzipCrc32) {
+            crc32Stream = new Crc32Stream();
+            readable = pipeThrough(readable, crc32Stream);
+          }
+          if (compressed) {
+            if (codecStreams2) {
+              readable = pipeThroughBackpressured(readable, createCodecStream(codecStreams2.CompressionStream, format, { level, chunkSize, compressionMethod, uncompressedSize: inputSize }));
+            } else if (useGzipCrc32) {
+              gzipCrc32Stream = new GzipToRawDeflateStream();
+              readable = pipeThroughBackpressured(readable, new GzipCompressionStream(FORMAT_GZIP, { level, chunkSize }));
+              readable = pipeThrough(readable, gzipCrc32Stream);
+            } else {
+              try {
+                readable = pipeThroughCompressionStream(readable, useCompressionStream, { level, chunkSize }, CompressionStream2, CompressionStreamFallback);
+              } catch (error) {
+                if (!useCompressionStream && CompressionStreamFallback) {
+                  throw mapMemoryError(error);
+                }
+                let gzipStream;
+                try {
+                  gzipStream = new CompressionStream2(FORMAT_GZIP);
+                } catch {
+                  throw mapMemoryError(error);
+                }
+                readable = pipeThroughBackpressured(readable, gzipStream);
+                readable = pipeThrough(readable, new GzipToRawDeflateStream());
+              }
+            }
+          }
+          if (encrypted) {
+            if (zipCrypto) {
+              readable = pipeThrough(readable, new ZipCryptoEncryptionStream(options));
+            } else {
+              encryptionStream = new AESEncryptionStream(options);
+              readable = pipeThrough(readable, encryptionStream);
+            }
+          }
+          setReadable(stream, readable, () => {
+            if ((!encrypted || zipCrypto) && computeCrc32) {
+              stream.crc32 = useGzipCrc32 ? gzipCrc32Stream.crc32 : new DataView(crc32Stream.value.buffer).getUint32(0);
+            }
+          });
+        }
+      };
+      GzipToRawDeflateStream = class extends TransformStream {
+        constructor() {
+          let stream;
+          let headerBytesLeft = GZIP_HEADER_LENGTH;
+          let trailerCandidate = new Uint8Array(0);
+          super({
+            transform(chunk, controller) {
+              if (headerBytesLeft) {
+                const droppedLength = Math.min(headerBytesLeft, chunk.length);
+                headerBytesLeft -= droppedLength;
+                chunk = chunk.subarray(droppedLength);
+                if (!chunk.length) {
+                  return;
+                }
+              }
+              const availableLength = trailerCandidate.length + chunk.length;
+              if (availableLength <= GZIP_TRAILER_LENGTH) {
+                trailerCandidate = concat(trailerCandidate, chunk);
+                return;
+              }
+              const emitLength = availableLength - GZIP_TRAILER_LENGTH;
+              const emittedFromTrailer = Math.min(emitLength, trailerCandidate.length);
+              controller.enqueue(concat(
+                trailerCandidate.subarray(0, emittedFromTrailer),
+                chunk.subarray(0, emitLength - emittedFromTrailer)
+              ));
+              trailerCandidate = concat(
+                trailerCandidate.subarray(emittedFromTrailer),
+                chunk.subarray(emitLength - emittedFromTrailer)
+              );
+            },
+            flush() {
+              const dataView = getDataView(trailerCandidate);
+              stream.crc32 = dataView.getUint32(0, true);
+              stream.uncompressedSize = dataView.getUint32(4, true);
+            }
+          });
+          stream = this;
+        }
+      };
+      InflateStream = class extends TransformStream {
+        constructor(options, { chunkSize, DecompressionStreamFallback, DecompressionStream: DecompressionStream2 }) {
+          super({});
+          const { zipCrypto, encrypted, checkCrc32, crc32, compressed, useCompressionStream, deflate64, format, compressionMethod, rawBitFlag, outputSize } = options;
+          let crc32Stream, decryptionStream, gzipCrc32;
+          let readable = super.readable;
+          if (encrypted) {
+            if (zipCrypto) {
+              readable = pipeThrough(readable, new ZipCryptoDecryptionStream(options));
+            } else {
+              decryptionStream = new AESDecryptionStream(options);
+              readable = pipeThrough(readable, decryptionStream);
+            }
+          }
+          if (compressed) {
+            const sourceErrors = /* @__PURE__ */ new Set();
+            const codecStreams2 = format && getCodecStreams(format);
+            let gzipStream;
+            if (codecStreams2) {
+              readable = pipeThroughBackpressured(readable, createCodecStream(codecStreams2.DecompressionStream, format, { chunkSize, compressionMethod, rawBitFlag, uncompressedSize: outputSize }), sourceErrors);
+            } else {
+              const GzipDecompressionStream = getGzipCodecStream(useCompressionStream, DecompressionStream2, DecompressionStreamFallback);
+              if (checkCrc32 && !deflate64 && crc32 !== UNDEFINED_VALUE && outputSize !== UNDEFINED_VALUE && GzipDecompressionStream) {
+                try {
+                  gzipStream = new GzipDecompressionStream(FORMAT_GZIP, { chunkSize });
+                } catch {
+                  gzipStream = UNDEFINED_VALUE;
+                }
+              }
+              if (!gzipStream) {
+                try {
+                  readable = pipeThroughCompressionStream(readable, useCompressionStream, { chunkSize, deflate64 }, DecompressionStream2, DecompressionStreamFallback, sourceErrors);
+                } catch (error) {
+                  if (deflate64 || outputSize === UNDEFINED_VALUE || !useCompressionStream && DecompressionStreamFallback) {
+                    throw mapMemoryError(error);
+                  }
+                  try {
+                    gzipStream = new DecompressionStream2(FORMAT_GZIP);
+                  } catch {
+                    throw mapMemoryError(error);
+                  }
+                }
+              }
+            }
+            if (gzipStream) {
+              gzipCrc32 = true;
+              readable = pipeThroughGzipDecompressionStream(readable, gzipStream, outputSize, crc32, sourceErrors);
+            } else {
+              readable = mapInflateStreamError(readable, sourceErrors);
+            }
+          }
+          if (checkCrc32 && !gzipCrc32) {
+            crc32Stream = new Crc32Stream();
+            readable = pipeThrough(readable, crc32Stream);
+          }
+          setReadable(this, readable, () => {
+            if (crc32Stream) {
+              const computedCrc32 = new DataView(crc32Stream.value.buffer).getUint32(0, false);
+              if (crc32 != computedCrc32) {
+                throw new Error(ERR_INVALID_CRC32);
+              }
+            }
+          });
+        }
+      };
+      formatSupportByStream = /* @__PURE__ */ new Map();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/codec-stream.js
+  var DEFAULT_CHUNK_SIZE2, MESSAGE_EVENT_TYPE, MESSAGE_START, MESSAGE_PULL, MESSAGE_DATA, MESSAGE_ACK_DATA, MESSAGE_CLOSE, CODEC_DEFLATE, CODEC_INFLATE, CodecStream, ChunkStream;
+  var init_codec_stream = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/streams/codec-stream.js"() {
+      init_constants();
+      init_zip_entry_stream();
+      DEFAULT_CHUNK_SIZE2 = 256 * 1024;
+      MESSAGE_EVENT_TYPE = "message";
+      MESSAGE_START = "start";
+      MESSAGE_PULL = "pull";
+      MESSAGE_DATA = "data";
+      MESSAGE_ACK_DATA = "ack";
+      MESSAGE_CLOSE = "close";
+      CODEC_DEFLATE = "deflate";
+      CODEC_INFLATE = "inflate";
+      CodecStream = class extends TransformStream {
+        constructor(options, config2) {
+          super({});
+          const codec = this;
+          const { codecType } = options;
+          let Stream2;
+          if (codecType.startsWith(CODEC_DEFLATE)) {
+            Stream2 = DeflateStream;
+          } else if (codecType.startsWith(CODEC_INFLATE)) {
+            Stream2 = InflateStream;
+          }
+          codec.outputSize = 0;
+          let inputSize = 0;
+          const stream = new Stream2(options, config2);
+          const readable = super.readable;
+          const inputSizeStream = new TransformStream({
+            transform(chunk, controller) {
+              if (chunk && chunk.length) {
+                inputSize += chunk.length;
+                controller.enqueue(chunk);
+              }
+            },
+            flush() {
+              Object.assign(codec, {
+                inputSize
+              });
+            }
+          });
+          const outputSizeStream = new TransformStream({
+            transform(chunk, controller) {
+              if (chunk && chunk.length) {
+                controller.enqueue(chunk);
+                codec.outputSize += chunk.length;
+                if (options.outputSize !== UNDEFINED_VALUE && codec.outputSize > options.outputSize) {
+                  throw new Error(ERR_INVALID_UNCOMPRESSED_SIZE);
+                }
+              }
+            },
+            flush() {
+              const { crc32 } = stream;
+              Object.assign(codec, {
+                crc32,
+                inputSize
+              });
+            }
+          });
+          Object.defineProperty(codec, "readable", {
+            get() {
+              return readable.pipeThrough(inputSizeStream).pipeThrough(stream).pipeThrough(outputSizeStream);
+            }
+          });
+        }
+      };
+      ChunkStream = class extends TransformStream {
+        constructor(chunkSize) {
+          const pendingChunks = [];
+          let pendingLength = 0;
+          let outputSize = 0;
+          if (!Number.isFinite(chunkSize) || chunkSize < 1) {
+            chunkSize = DEFAULT_CHUNK_SIZE2;
+          }
+          super({
+            transform(chunk, controller) {
+              pendingChunks.push(chunk);
+              pendingLength += chunk.length;
+              while (pendingLength > chunkSize) {
+                outputSize += chunkSize;
+                controller.enqueue(shiftChunk());
+              }
+            },
+            flush(controller) {
+              if (pendingLength) {
+                outputSize += pendingLength;
+                controller.enqueue(concatChunks(pendingChunks, pendingLength));
+              }
+            }
+          });
+          Object.defineProperty(this, "outputSize", {
+            get: () => outputSize
+          });
+          function shiftChunk() {
+            const result = new Uint8Array(chunkSize);
+            let resultOffset = 0;
+            while (resultOffset < chunkSize) {
+              const firstChunk = pendingChunks[0];
+              const remainingLength = chunkSize - resultOffset;
+              if (firstChunk.length <= remainingLength) {
+                result.set(firstChunk, resultOffset);
+                resultOffset += firstChunk.length;
+                pendingChunks.shift();
+              } else {
+                result.set(firstChunk.subarray(0, remainingLength), resultOffset);
+                pendingChunks[0] = firstChunk.subarray(remainingLength);
+                resultOffset += remainingLength;
+              }
+            }
+            pendingLength -= chunkSize;
+            return result;
+          }
+          function concatChunks(chunks, length) {
+            const result = new Uint8Array(length);
+            let offset = 0;
+            for (const chunk of chunks) {
+              result.set(chunk, offset);
+              offset += chunk.length;
+            }
+            return result;
+          }
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-worker.js
+  function configureWorker({ initModule: initModuleFunction }) {
+    initModule = initModuleFunction;
+  }
+  function setWebWorkerBackend(backend) {
+    webWorkerBackend = backend;
+  }
+  async function supportsDeflate(config2) {
+    const { CompressionStream: NativeStream, CompressionStreamFallback: FallbackStream } = config2;
+    if (FallbackStream && !FallbackStream.requiresModule) {
+      return true;
+    }
+    if (supportsDeflateRaw(NativeStream) || supportsGzip(NativeStream)) {
+      return true;
+    }
+    if (FallbackStream) {
+      return await loadModule(config2);
+    }
+    return false;
+  }
+  async function loadModule(config2) {
+    if (initModule) {
+      try {
+        await initModule(config2);
+        return true;
+      } catch {
+      }
+    }
+    return false;
+  }
+  function disableWebWorker(workerData) {
+    if (workerData.createWorker) {
+      createWorkerFailed = true;
+    } else {
+      webWorkerSupported = false;
+    }
+  }
+  async function callHandler(handler, ...parameters) {
+    try {
+      await handler(...parameters);
+    } catch {
+    }
+  }
+  function createWorkerInterface(workerData, config2) {
+    return {
+      run: () => runWorker(workerData, config2)
+    };
+  }
+  async function runWorker({ options, readable, writable, onTaskFinished, workerOptions }, config2) {
+    let codecStream, chunkStream, modulePromise2;
+    try {
+      if (options.compressed && !options.format) {
+        const deflate = options.codecType.startsWith(CODEC_DEFLATE);
+        const FallbackStream = deflate ? config2.CompressionStreamFallback : config2.DecompressionStreamFallback;
+        const NativeStream = deflate ? config2.CompressionStream : config2.DecompressionStream;
+        if (!options.useCompressionStream) {
+          if (!await moduleLoaded() && (!FallbackStream || FallbackStream.requiresModule)) {
+            options.useCompressionStream = true;
+          }
+        } else if (FallbackStream && FallbackStream.requiresModule && !supportsDeflateRaw(NativeStream)) {
+          await moduleLoaded();
+        }
+      }
+      if (options.encrypted && !options.zipCrypto) {
+        await moduleLoaded();
+      }
+      codecStream = new CodecStream(options, config2);
+      chunkStream = new ChunkStream(getChunkSize(config2));
+      const { signal } = workerOptions.streamOptions;
+      await readable.pipeThrough(codecStream).pipeThrough(chunkStream).pipeTo(writable, { preventClose: true, preventAbort: true, signal });
+      const {
+        crc32,
+        inputSize,
+        outputSize
+      } = codecStream;
+      return {
+        crc32,
+        inputSize,
+        outputSize
+      };
+    } catch (error) {
+      if (codecStream) {
+        const outputSize = chunkStream ? chunkStream.outputSize : 0;
+        workerOptions.outputSize = outputSize;
+        if (isErrorObject(error)) {
+          try {
+            error.outputSize = outputSize;
+          } catch {
+          }
+        }
+      }
+      throw error;
+    } finally {
+      onTaskFinished();
+    }
+    function moduleLoaded() {
+      if (!modulePromise2) {
+        modulePromise2 = loadModule(config2);
+      }
+      return modulePromise2;
+    }
+  }
+  var ERR_WORKER_STARTUP_TIMEOUT, webWorkerSupported, createWorkerFailed, webWorkerBackend, initModule, CodecWorker, ProgressWatcherStream;
+  var init_codec_worker = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-worker.js"() {
+      init_constants();
+      init_configuration();
+      init_error();
+      init_codec_stream();
+      ERR_WORKER_STARTUP_TIMEOUT = "Worker startup timeout";
+      initModule = () => {
+      };
+      CodecWorker = class {
+        constructor(workerData, { readable, writable }, workerOptions, onTaskFinished) {
+          const { options, config: config2, streamOptions, useWebWorkers, workerURI } = workerOptions;
+          let { createWorker } = workerOptions;
+          const { signal } = streamOptions;
+          if (createWorkerFailed) {
+            createWorker = UNDEFINED_VALUE;
+          }
+          Object.assign(workerData, {
+            busy: true,
+            generation: (workerData.generation || 0) + 1,
+            readable: readable.pipeThrough(new ChunkStream(getChunkSize(config2))).pipeThrough(new ProgressWatcherStream(streamOptions), { signal }),
+            writable,
+            options: Object.assign({}, options),
+            workerOptions,
+            workerURI,
+            createWorker,
+            terminate() {
+              return new Promise((resolve2) => {
+                const { worker, busy } = workerData;
+                if (busy) {
+                  workerData.terminateResolvers = workerData.terminateResolvers || [];
+                  workerData.terminateResolvers.push(resolve2);
+                } else {
+                  if (worker) {
+                    worker.terminate();
+                    workerData.worker = null;
+                  }
+                  resolve2();
+                }
+                workerData.interface = null;
+              });
+            },
+            onTaskFinished() {
+              if (workerData.busy) {
+                const { terminateResolvers, worker } = workerData;
+                if (terminateResolvers) {
+                  workerData.terminateResolvers = null;
+                  if (worker) {
+                    workerData.terminated = true;
+                    worker.terminate();
+                  }
+                }
+                workerData.busy = false;
+                const pendingTasks = onTaskFinished(workerData);
+                if (terminateResolvers) {
+                  terminateResolvers.forEach((resolve2) => resolve2(pendingTasks));
+                }
+              }
+            }
+          });
+          if (webWorkerSupported === UNDEFINED_VALUE) {
+            webWorkerSupported = typeof Worker != UNDEFINED_TYPE;
+          }
+          return (useWebWorkers && webWorkerBackend && (webWorkerSupported && workerURI || createWorker) ? webWorkerBackend : createWorkerInterface)(workerData, config2);
+        }
+      };
+      ProgressWatcherStream = class extends TransformStream {
+        constructor({ onstart, onprogress, size, onend }) {
+          let chunkOffset = 0;
+          super({
+            async start() {
+              if (onstart) {
+                await callHandler(onstart, size);
+              }
+            },
+            async transform(chunk, controller) {
+              chunkOffset += chunk.length;
+              if (onprogress) {
+                await callHandler(onprogress, chunkOffset, size);
+              }
+              controller.enqueue(chunk);
+            },
+            async flush() {
+              if (onend) {
+                await callHandler(onend, chunkOffset);
+              }
+            }
+          });
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-pool.js
+  async function runWorker2(stream, workerOptions) {
+    const { options, config: config2 } = workerOptions;
+    const { useWebWorkers, useCompressionStream, compressed, checkCrc32, computeCrc32, encrypted, format, codecURI } = options;
+    const { workerURI, createWorker, maxWorkers: maxWorkers2 } = config2;
+    if (format) {
+      if (codecURI) {
+        options.codecURI = resolveCodecURI(codecURI, config2.baseURI);
+      }
+      await ensureCodecStreams(format, options.codecURI);
+    }
+    const streamCopy = !compressed && !checkCrc32 && !computeCrc32 && !encrypted;
+    const workerSupported = format === UNDEFINED_VALUE || Boolean(options.codecURI);
+    workerOptions.useWebWorkers = !streamCopy && workerSupported && (useWebWorkers || useWebWorkers === UNDEFINED_VALUE && config2.useWebWorkers);
+    workerOptions.workerURI = workerOptions.useWebWorkers && workerURI ? workerURI : UNDEFINED_VALUE;
+    workerOptions.createWorker = workerOptions.useWebWorkers && createWorker ? createWorker : UNDEFINED_VALUE;
+    options.useCompressionStream = useCompressionStream || useCompressionStream === UNDEFINED_VALUE && config2.useCompressionStream;
+    return (await getWorker()).run();
+    async function getWorker() {
+      const workerData = pool.find((workerData2) => !workerData2.busy);
+      if (workerData) {
+        clearTerminateTimeout(workerData);
+        return new CodecWorker(workerData, stream, workerOptions, onTaskFinished);
+      } else if (pool.length < maxWorkers2) {
+        const workerData2 = { indexWorker };
+        indexWorker++;
+        pool.push(workerData2);
+        return new CodecWorker(workerData2, stream, workerOptions, onTaskFinished);
+      } else {
+        return new Promise((resolve2) => {
+          pendingRequests.push({ resolve: resolve2, stream, workerOptions });
+          starvationDelay = config2.workerStarvationTimeout;
+          armStarvationTimeout();
+        });
+      }
+    }
+    function onTaskFinished(workerData) {
+      clearStarvationTimeout();
+      if (workerData.terminated) {
+        workerData.terminated = false;
+        return runPendingRequestsInline();
+      } else if (pendingRequests.length) {
+        const [{ resolve: resolve2, stream: stream2, workerOptions: workerOptions2 }] = pendingRequests.splice(0, 1);
+        resolve2(new CodecWorker(workerData, stream2, workerOptions2, onTaskFinished));
+        armStarvationTimeout();
+      } else if (workerData.worker) {
+        clearTerminateTimeout(workerData);
+        terminateWorker2(workerData, workerOptions);
+      } else {
+        pool = pool.filter((data) => data != workerData);
+      }
+    }
+  }
+  function resolveCodecURI(codecURI, baseURI) {
+    try {
+      return new URL(codecURI, baseURI).toString();
+    } catch {
+      return codecURI;
+    }
+  }
+  function armStarvationTimeout() {
+    if (!starvationTimeout && pendingRequests.length && Number.isFinite(starvationDelay) && starvationDelay >= 0) {
+      starvationTimeout = setTimeout(onWorkerStarvation, starvationDelay);
+    }
+  }
+  function clearStarvationTimeout() {
+    if (starvationTimeout) {
+      clearTimeout(starvationTimeout);
+      starvationTimeout = null;
+    }
+  }
+  function onWorkerStarvation() {
+    starvationTimeout = null;
+    if (pendingRequests.length) {
+      const [{ resolve: resolve2, stream, workerOptions }] = pendingRequests.splice(0, 1);
+      resolve2(new CodecWorker({}, stream, getInlineWorkerOptions(workerOptions), onInlineTaskFinished));
+      armStarvationTimeout();
+    }
+  }
+  function runPendingRequestsInline() {
+    const tasks = pendingRequests.splice(0).map(({ resolve: resolve2, stream, workerOptions }) => new Promise((resolveTask) => {
+      resolve2(new CodecWorker({}, stream, getInlineWorkerOptions(workerOptions), () => {
+        onInlineTaskFinished();
+        resolveTask();
+      }));
+    }));
+    clearStarvationTimeout();
+    return Promise.all(tasks);
+  }
+  function getInlineWorkerOptions(workerOptions) {
+    return Object.assign({}, workerOptions, { useWebWorkers: false, workerURI: UNDEFINED_VALUE, createWorker: UNDEFINED_VALUE });
+  }
+  function onInlineTaskFinished() {
+    clearStarvationTimeout();
+    armStarvationTimeout();
+  }
+  function terminateWorker2(workerData, workerOptions) {
+    const { config: config2 } = workerOptions;
+    const { terminateWorkerTimeout } = config2;
+    if (Number.isFinite(terminateWorkerTimeout) && terminateWorkerTimeout >= 0) {
+      workerData.terminateTimeout = setTimeout(async () => {
+        pool = pool.filter((data) => data != workerData);
+        try {
+          await workerData.terminate();
+        } catch {
+        }
+      }, terminateWorkerTimeout);
+    }
+  }
+  function clearTerminateTimeout(workerData) {
+    const { terminateTimeout } = workerData;
+    if (terminateTimeout) {
+      clearTimeout(terminateTimeout);
+      workerData.terminateTimeout = null;
+    }
+  }
+  var pool, pendingRequests, starvationTimeout, starvationDelay, indexWorker;
+  var init_codec_pool = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/codec-pool.js"() {
+      init_constants();
+      init_codec_stream();
+      init_codec_registry();
+      init_codec_worker();
+      pool = [];
+      pendingRequests = [];
+      indexWorker = 0;
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/decode-cp437.js
+  function decodeCP437(stringValue) {
+    let result = "";
+    for (let indexCharacter = 0; indexCharacter < stringValue.length; indexCharacter++) {
+      result += CP437[stringValue[indexCharacter]];
+    }
+    return result;
+  }
+  var CP437;
+  var init_decode_cp437 = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/decode-cp437.js"() {
+      CP437 = "\0\u263A\u263B\u2665\u2666\u2663\u2660\u2022\u25D8\u25CB\u25D9\u2642\u2640\u266A\u266B\u263C\u25BA\u25C4\u2195\u203C\xB6\xA7\u25AC\u21A8\u2191\u2193\u2192\u2190\u221F\u2194\u25B2\u25BC !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\u2302\xC7\xFC\xE9\xE2\xE4\xE0\xE5\xE7\xEA\xEB\xE8\xEF\xEE\xEC\xC4\xC5\xC9\xE6\xC6\xF4\xF6\xF2\xFB\xF9\xFF\xD6\xDC\xA2\xA3\xA5\u20A7\u0192\xE1\xED\xF3\xFA\xF1\xD1\xAA\xBA\xBF\u2310\xAC\xBD\xBC\xA1\xAB\xBB\u2591\u2592\u2593\u2502\u2524\u2561\u2562\u2556\u2555\u2563\u2551\u2557\u255D\u255C\u255B\u2510\u2514\u2534\u252C\u251C\u2500\u253C\u255E\u255F\u255A\u2554\u2569\u2566\u2560\u2550\u256C\u2567\u2568\u2564\u2565\u2559\u2558\u2552\u2553\u256B\u256A\u2518\u250C\u2588\u2584\u258C\u2590\u2580\u03B1\xDF\u0393\u03C0\u03A3\u03C3\xB5\u03C4\u03A6\u0398\u03A9\u03B4\u221E\u03C6\u03B5\u2229\u2261\xB1\u2265\u2264\u2320\u2321\xF7\u2248\xB0\u2219\xB7\u221A\u207F\xB2\u25A0\xA0".split("");
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/decode-text.js
+  function decodeText(value, encoding) {
+    return decode2(value, encoding, true);
+  }
+  function isUTF8Text(value) {
+    if (value.some((byte) => byte > 127)) {
+      try {
+        new TextDecoder("utf-8", { fatal: true }).decode(value);
+        return true;
+      } catch {
+        return false;
+      }
+    } else {
+      return false;
+    }
+  }
+  function decodeTextRemovingBOM(value, encoding) {
+    return decode2(value, encoding, false);
+  }
+  function decode2(value, encoding, ignoreBOM) {
+    if (encoding && encoding.trim().toLowerCase() == "cp437") {
+      return decodeCP437(value);
+    } else {
+      return new TextDecoder(encoding, { ignoreBOM }).decode(value);
+    }
+  }
+  var init_decode_text = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/decode-text.js"() {
+      init_decode_cp437();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/io.js
+  function probeBlobSliceReliability() {
+    blobSliceProbe = (async () => {
+      try {
+        const slicedBlob = new Blob([new Uint8Array(3)]).slice(1, 2);
+        const streamReader = slicedBlob.stream().getReader();
+        let streamedLength = 0;
+        let result = await streamReader.read();
+        while (!result.done) {
+          streamedLength += result.value.length;
+          result = await streamReader.read();
+        }
+        blobSliceReliable = streamedLength == 1;
+      } catch {
+        blobSliceReliable = false;
+      }
+    })();
+  }
+  function ownsWritable(writer) {
+    return Boolean(writer && writer.getData);
+  }
+  async function initStream(stream, initSize) {
+    if (stream.init && !stream.initialized) {
+      await stream.init(initSize);
+    } else {
+      return Promise.resolve();
+    }
+  }
+  async function initDiskReader(diskReader) {
+    diskReader = new GenericReader(diskReader);
+    await initStream(diskReader);
+    if (diskReader.size === UNDEFINED_VALUE || !diskReader.readUint8Array) {
+      diskReader = new BlobReader(await streamToBlob(diskReader.readable));
+      await initStream(diskReader);
+    }
+    return diskReader;
+  }
+  function readUint8Array(reader, offset, size) {
+    return reader.readUint8Array(offset, size);
+  }
+  function createReadable(reader, options) {
+    if (reader.createReadable) {
+      return reader.createReadable(options);
+    } else if (reader.readUint8Array) {
+      return Reader.prototype.createReadable.call(reader, options);
+    } else {
+      return reader.readable;
+    }
+  }
+  var ERR_ITERATOR_COMPLETED_TOO_SOON, ERR_WRITER_NOT_INITIALIZED, ERR_WRITER_SIZE_NOT_WRITABLE, DEFAULT_BUFFER_SIZE, DEFAULT_MAXIMUM_RANGE_SIZE, END_OF_CENTRAL_DIR_SEARCH_LENGTH, PROPERTY_NAME_WRITABLE, DISK_BOUNDARY, Stream, Reader, Writer, Data64URIWriter, blobSliceReliable, blobSliceProbe, BlobReader, BlobWriter, TextWriter, SplitDataReader, SplitDataWriter, GenericReader, GenericWriter;
+  var init_io = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/io.js"() {
+      init_constants();
+      init_configuration();
+      init_array();
+      init_compatible_streams();
+      init_decode_text();
+      ERR_ITERATOR_COMPLETED_TOO_SOON = "Writer iterator completed too soon";
+      ERR_WRITER_NOT_INITIALIZED = "Writer not initialized";
+      ERR_WRITER_SIZE_NOT_WRITABLE = "Invalid writer (size must be writable)";
+      DEFAULT_BUFFER_SIZE = 256 * 1024;
+      DEFAULT_MAXIMUM_RANGE_SIZE = 16 * 1024 * 1024;
+      END_OF_CENTRAL_DIR_SEARCH_LENGTH = END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS;
+      PROPERTY_NAME_WRITABLE = "writable";
+      DISK_BOUNDARY = /* @__PURE__ */ Symbol();
+      Stream = class {
+        constructor() {
+          this.size = 0;
+        }
+        init() {
+          this.initialized = true;
+        }
+      };
+      Reader = class extends Stream {
+        get readable() {
+          return this.createReadable();
+        }
+        createReadable({ offset = 0, size, chunkSize = getChunkSize(getConfiguration()) } = {}) {
+          const reader = this;
+          let chunkOffset = 0;
+          chunkSize = normalizeChunkSize(chunkSize);
+          return new ReadableStream({
+            async pull(controller) {
+              const dataSize = size === UNDEFINED_VALUE ? chunkSize : Math.min(chunkSize, size - chunkOffset);
+              const data = await readUint8Array(reader, offset + chunkOffset, dataSize);
+              if (data.length) {
+                controller.enqueue(data);
+                chunkOffset += data.length;
+              }
+              if (size !== UNDEFINED_VALUE && chunkOffset >= size || !data.length && dataSize) {
+                controller.close();
+              }
+            }
+          });
+        }
+      };
+      Writer = class extends Stream {
+        constructor() {
+          super();
+          const writer = this;
+          const writable = new WritableStream({
+            write(chunk) {
+              if (!writer.initialized) {
+                throw new Error(ERR_WRITER_NOT_INITIALIZED);
+              }
+              return writer.writeUint8Array(toExactUint8Array(chunk));
+            }
+          });
+          Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
+            get() {
+              return writable;
+            }
+          });
+        }
+        writeUint8Array() {
+        }
+      };
+      Data64URIWriter = class extends Writer {
+        constructor(contentType) {
+          super();
+          Object.assign(this, {
+            contentType,
+            data: "data:" + (contentType || "") + ";base64,",
+            pendingCharacters: ""
+          });
+        }
+        writeUint8Array(array) {
+          const writer = this;
+          let indexArray;
+          let dataString = writer.pendingCharacters;
+          const delta = writer.pendingCharacters.length;
+          writer.pendingCharacters = "";
+          for (indexArray = 0; indexArray < Math.floor((delta + array.length) / 3) * 3 - delta; indexArray++) {
+            dataString += String.fromCharCode(array[indexArray]);
+          }
+          for (; indexArray < array.length; indexArray++) {
+            writer.pendingCharacters += String.fromCharCode(array[indexArray]);
+          }
+          if (dataString.length > 2) {
+            writer.data += btoa(dataString);
+          } else {
+            writer.pendingCharacters = dataString + writer.pendingCharacters;
+          }
+        }
+        getData() {
+          return this.data + btoa(this.pendingCharacters);
+        }
+      };
+      BlobReader = class extends Reader {
+        constructor(blob) {
+          super();
+          Object.assign(this, {
+            sourceBlob: blob,
+            size: blob.size
+          });
+          if (!blobSliceProbe) {
+            probeBlobSliceReliability();
+          }
+        }
+        createReadable(options) {
+          const reader = this;
+          const { sourceBlob, size } = reader;
+          const { offset = 0, size: readSize = size - offset } = options || {};
+          if (typeof sourceBlob.stream == FUNCTION_TYPE) {
+            if (!offset && readSize >= size) {
+              return toCompatibleReadable(sourceBlob.stream());
+            }
+            if (blobSliceReliable) {
+              return toCompatibleReadable(sourceBlob.slice(offset, offset + readSize).stream());
+            }
+          }
+          return super.createReadable(options);
+        }
+        async readUint8Array(offset, length) {
+          const reader = this;
+          const offsetEnd = offset + length;
+          const readsWholeBlob = !offset && offsetEnd >= reader.size;
+          const blob = readsWholeBlob ? reader.sourceBlob : reader.sourceBlob.slice(offset, offsetEnd);
+          let arrayBuffer = await blob.arrayBuffer();
+          const sliceIgnoredByBuggyImplementation = arrayBuffer.byteLength > length;
+          if (sliceIgnoredByBuggyImplementation) {
+            arrayBuffer = arrayBuffer.slice(offset, offsetEnd);
+          }
+          return new Uint8Array(arrayBuffer);
+        }
+      };
+      BlobWriter = class extends Stream {
+        constructor(contentType) {
+          super();
+          const writer = this;
+          const transformStream = new TransformStream();
+          Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
+            get() {
+              return transformStream.writable;
+            }
+          });
+          writer.contentType = contentType;
+          writer.blobPromise = streamToBlob(transformStream.readable, contentType);
+          writer.blobPromise.catch(() => {
+          });
+        }
+        getData() {
+          return this.blobPromise;
+        }
+      };
+      TextWriter = class extends BlobWriter {
+        constructor(encoding) {
+          super();
+          Object.assign(this, {
+            encoding,
+            utf8: !encoding || encoding.toLowerCase() == "utf-8"
+          });
+        }
+        async getData() {
+          const {
+            encoding,
+            utf8
+          } = this;
+          const blob = await super.getData();
+          if (blob.text && utf8) {
+            return blob.text();
+          } else {
+            return decodeTextRemovingBOM(new Uint8Array(await blob.arrayBuffer()), encoding);
+          }
+        }
+      };
+      SplitDataReader = class extends Reader {
+        constructor(readers) {
+          super();
+          this.readers = readers;
+        }
+        async init() {
+          const reader = this;
+          reader.lastDiskNumber = 0;
+          const readers = reader.readers = await Promise.all(reader.readers.map(initDiskReader));
+          reader.diskOffsets = readers.map((diskReader) => {
+            const diskOffset = reader.size;
+            reader.size += diskReader.size;
+            return diskOffset;
+          });
+          super.init();
+        }
+        getDiskOffset(diskNumber) {
+          const { diskOffsets, size } = this;
+          const diskOffset = diskOffsets[diskNumber];
+          return diskOffset === UNDEFINED_VALUE ? size : diskOffset;
+        }
+        async readUint8Array(offset, length) {
+          const reader = this;
+          const { readers } = this;
+          let result;
+          let currentDiskNumber = 0;
+          let currentReaderOffset = offset;
+          while (readers[currentDiskNumber] && currentReaderOffset >= readers[currentDiskNumber].size) {
+            currentReaderOffset -= readers[currentDiskNumber].size;
+            currentDiskNumber++;
+          }
+          const currentReader = readers[currentDiskNumber];
+          if (currentReader) {
+            const currentReaderSize = currentReader.size;
+            if (currentReaderOffset + length <= currentReaderSize) {
+              result = await readUint8Array(currentReader, currentReaderOffset, length);
+            } else {
+              const chunkLength = currentReaderSize - currentReaderOffset;
+              const firstPart = await readUint8Array(currentReader, currentReaderOffset, chunkLength);
+              const secondPart = await reader.readUint8Array(offset + chunkLength, length - chunkLength);
+              result = concat(firstPart, secondPart);
+            }
+          } else {
+            result = EMPTY_UINT8_ARRAY;
+          }
+          reader.lastDiskNumber = Math.max(currentDiskNumber, reader.lastDiskNumber);
+          return result;
+        }
+      };
+      SplitDataWriter = class extends Stream {
+        constructor(writerGenerator, maxSize = 4294967295) {
+          super();
+          const writer = this;
+          Object.assign(writer, {
+            diskNumber: 0,
+            diskOffset: 0,
+            size: 0,
+            maxSize,
+            availableSize: maxSize
+          });
+          let diskSourceWriter, diskWritable, diskWriter;
+          const writable = new WritableStream({
+            async write(chunk) {
+              if (chunk === DISK_BOUNDARY) {
+                if (diskWriter) {
+                  await endDisk();
+                }
+                return;
+              }
+              const { availableSize } = writer;
+              if (!diskWriter) {
+                const { value, done } = await writerGenerator.next();
+                if (done && !value) {
+                  throw new Error(ERR_ITERATOR_COMPLETED_TOO_SOON);
+                } else {
+                  diskSourceWriter = new GenericWriter(value);
+                  diskSourceWriter.size = 0;
+                  if (diskSourceWriter.maxSize) {
+                    writer.maxSize = diskSourceWriter.maxSize;
+                  }
+                  writer.availableSize = writer.maxSize;
+                  await initStream(diskSourceWriter);
+                  diskWritable = diskSourceWriter.writable;
+                  diskWriter = diskWritable.getWriter();
+                }
+                await this.write(chunk);
+              } else if (chunk.length >= availableSize) {
+                await writeChunk(chunk.subarray(0, availableSize));
+                await endDisk();
+                if (chunk.length > availableSize) {
+                  await this.write(chunk.subarray(availableSize));
+                }
+              } else {
+                await writeChunk(chunk);
+              }
+            },
+            async close() {
+              if (diskWriter) {
+                await diskWriter.ready;
+                await closeDiskWriter();
+              }
+            },
+            async abort(reason) {
+              if (diskWriter) {
+                await diskWriter.abort(reason);
+              }
+            }
+          });
+          Object.defineProperty(writer, PROPERTY_NAME_WRITABLE, {
+            get() {
+              return writable;
+            }
+          });
+          async function writeChunk(chunk) {
+            const chunkLength = chunk.length;
+            if (chunkLength) {
+              await diskWriter.ready;
+              await diskWriter.write(chunk);
+              diskSourceWriter.size += chunkLength;
+              writer.availableSize -= chunkLength;
+            }
+          }
+          async function endDisk() {
+            await closeDiskWriter();
+            writer.diskOffset += diskSourceWriter.size;
+            writer.diskNumber++;
+            diskWriter = null;
+            writer.availableSize = writer.maxSize;
+          }
+          async function closeDiskWriter() {
+            await diskWriter.close();
+          }
+        }
+        async closeDisk() {
+          const streamWriter = this.writable.getWriter();
+          try {
+            await streamWriter.ready;
+            await streamWriter.write(DISK_BOUNDARY);
+          } finally {
+            streamWriter.releaseLock();
+          }
+        }
+      };
+      GenericReader = class {
+        constructor(reader) {
+          if (Array.isArray(reader)) {
+            reader = new SplitDataReader(reader);
+          }
+          if (reader instanceof ReadableStream || typeof reader.getReader == FUNCTION_TYPE) {
+            reader = {
+              readable: toCompatibleReadable(reader)
+            };
+          }
+          return reader;
+        }
+      };
+      GenericWriter = class {
+        constructor(writer) {
+          if (writer.writable === UNDEFINED_VALUE && typeof writer.next == FUNCTION_TYPE) {
+            writer = new SplitDataWriter(writer);
+          }
+          if (writer instanceof WritableStream || typeof writer.getWriter == FUNCTION_TYPE) {
+            writer = {
+              writable: toCompatibleWritable(writer)
+            };
+          }
+          try {
+            writer.size = writer.size === UNDEFINED_VALUE ? 0 : writer.size;
+          } catch {
+            throw new Error(ERR_WRITER_SIZE_NOT_WRITABLE);
+          }
+          return writer;
+        }
+      };
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/util/warnings.js
+  function addWarning(warnings, reason, filename) {
+    if (!warnings.some((warning) => warning.reason == reason)) {
+      const warning = { reason };
+      if (filename !== UNDEFINED_VALUE) {
+        warning.filename = filename;
+      }
+      warnings.push(warning);
+    }
+  }
+  var init_warnings = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/util/warnings.js"() {
+      init_constants();
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-entry.js
+  function getUserExtraField(extraField) {
+    if (extraField) {
+      const userExtraField = /* @__PURE__ */ new Map();
+      extraField.forEach((field, type) => {
+        if (!INTERPRETED_EXTRA_FIELD_TYPES.has(type)) {
+          userExtraField.set(type, field.data);
+        }
+      });
+      if (userExtraField.size) {
+        return userExtraField;
+      }
+    }
+  }
+  function getEncryptionOverhead(encrypted, zipCrypto, encryptionStrength) {
+    return encrypted ? zipCrypto ? 12 : 16 + encryptionStrength * 4 : 0;
+  }
+  var PROPERTY_NAME_FILENAME, PROPERTY_NAME_RAW_FILENAME, PROPERTY_NAME_COMMENT, PROPERTY_NAME_RAW_COMMENT, PROPERTY_NAME_UNCOMPRESSED_SIZE, PROPERTY_NAME_COMPRESSED_SIZE, PROPERTY_NAME_OFFSET, PROPERTY_NAME_DISK_NUMBER_START, PROPERTY_NAME_LAST_MODIFICATION_DATE, PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE, PROPERTY_NAME_LAST_ACCESS_DATE, PROPERTY_NAME_RAW_LAST_ACCESS_DATE, PROPERTY_NAME_CREATION_DATE, PROPERTY_NAME_RAW_CREATION_DATE, PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES, PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES, PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW, PROPERTY_NAME_MSDOS_ATTRIBUTES, PROPERTY_NAME_MS_DOS_COMPATIBLE, PROPERTY_NAME_ZIP64, PROPERTY_NAME_ENCRYPTED, PROPERTY_NAME_VERSION, PROPERTY_NAME_VERSION_MADE_BY, PROPERTY_NAME_ZIPCRYPTO, PROPERTY_NAME_DIRECTORY, PROPERTY_NAME_EXECUTABLE, PROPERTY_NAME_SYMLINK, PROPERTY_NAME_COMPRESSION_METHOD, PROPERTY_NAME_SIGNATURE, PROPERTY_NAME_CRC32, PROPERTY_NAME_EXTRA_FIELD, PROPERTY_NAME_EXTRA_FIELD_INFOZIP, PROPERTY_NAME_EXTRA_FIELD_UNIX, PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1, PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX, PROPERTY_NAME_UID, PROPERTY_NAME_GID, PROPERTY_NAME_UNIX_MODE, PROPERTY_NAME_SETUID, PROPERTY_NAME_SETGID, PROPERTY_NAME_STICKY, PROPERTY_NAME_BITFLAG, PROPERTY_NAME_RAW_BITFLAG, PROPERTY_NAME_FILENAME_LENGTH, PROPERTY_NAME_EXTRA_FIELD_LENGTH, PROPERTY_NAME_UNIX_EXTERNAL_UPPER, PROPERTY_NAME_FILENAME_UTF8, PROPERTY_NAME_COMMENT_UTF8, PROPERTY_NAME_RAW_EXTRA_FIELD, PROPERTY_NAME_EXTRA_FIELD_ZIP64, PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH, PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT, PROPERTY_NAME_EXTRA_FIELD_AES, PROPERTY_NAME_EXTRA_FIELD_NTFS, PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP, PROPERTY_NAME_EXTRA_FIELD_USDZ, PROPERTY_NAMES, Entry, INTERPRETED_EXTRA_FIELD_TYPES;
+  var init_zip_entry = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/zip-entry.js"() {
+      init_constants();
+      PROPERTY_NAME_FILENAME = "filename";
+      PROPERTY_NAME_RAW_FILENAME = "rawFilename";
+      PROPERTY_NAME_COMMENT = "comment";
+      PROPERTY_NAME_RAW_COMMENT = "rawComment";
+      PROPERTY_NAME_UNCOMPRESSED_SIZE = "uncompressedSize";
+      PROPERTY_NAME_COMPRESSED_SIZE = "compressedSize";
+      PROPERTY_NAME_OFFSET = "offset";
+      PROPERTY_NAME_DISK_NUMBER_START = "diskNumberStart";
+      PROPERTY_NAME_LAST_MODIFICATION_DATE = "lastModDate";
+      PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE = "rawLastModDate";
+      PROPERTY_NAME_LAST_ACCESS_DATE = "lastAccessDate";
+      PROPERTY_NAME_RAW_LAST_ACCESS_DATE = "rawLastAccessDate";
+      PROPERTY_NAME_CREATION_DATE = "creationDate";
+      PROPERTY_NAME_RAW_CREATION_DATE = "rawCreationDate";
+      PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES = "internalFileAttributes";
+      PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES = "externalFileAttributes";
+      PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW = "msdosAttributesRaw";
+      PROPERTY_NAME_MSDOS_ATTRIBUTES = "msdosAttributes";
+      PROPERTY_NAME_MS_DOS_COMPATIBLE = "msDosCompatible";
+      PROPERTY_NAME_ZIP64 = "zip64";
+      PROPERTY_NAME_ENCRYPTED = "encrypted";
+      PROPERTY_NAME_VERSION = "version";
+      PROPERTY_NAME_VERSION_MADE_BY = "versionMadeBy";
+      PROPERTY_NAME_ZIPCRYPTO = "zipCrypto";
+      PROPERTY_NAME_DIRECTORY = "directory";
+      PROPERTY_NAME_EXECUTABLE = "executable";
+      PROPERTY_NAME_SYMLINK = "symlink";
+      PROPERTY_NAME_COMPRESSION_METHOD = "compressionMethod";
+      PROPERTY_NAME_SIGNATURE = "signature";
+      PROPERTY_NAME_CRC32 = "crc32";
+      PROPERTY_NAME_EXTRA_FIELD = "extraField";
+      PROPERTY_NAME_EXTRA_FIELD_INFOZIP = "extraFieldInfoZip";
+      PROPERTY_NAME_EXTRA_FIELD_UNIX = "extraFieldUnix";
+      PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1 = "extraFieldUnixType1";
+      PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX = "extraFieldPkwareUnix";
+      PROPERTY_NAME_UID = "uid";
+      PROPERTY_NAME_GID = "gid";
+      PROPERTY_NAME_UNIX_MODE = "unixMode";
+      PROPERTY_NAME_SETUID = "setuid";
+      PROPERTY_NAME_SETGID = "setgid";
+      PROPERTY_NAME_STICKY = "sticky";
+      PROPERTY_NAME_BITFLAG = "bitFlag";
+      PROPERTY_NAME_RAW_BITFLAG = "rawBitFlag";
+      PROPERTY_NAME_FILENAME_LENGTH = "filenameLength";
+      PROPERTY_NAME_EXTRA_FIELD_LENGTH = "extraFieldLength";
+      PROPERTY_NAME_UNIX_EXTERNAL_UPPER = "unixExternalUpper";
+      PROPERTY_NAME_FILENAME_UTF8 = "filenameUTF8";
+      PROPERTY_NAME_COMMENT_UTF8 = "commentUTF8";
+      PROPERTY_NAME_RAW_EXTRA_FIELD = "rawExtraField";
+      PROPERTY_NAME_EXTRA_FIELD_ZIP64 = "extraFieldZip64";
+      PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH = "extraFieldUnicodePath";
+      PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT = "extraFieldUnicodeComment";
+      PROPERTY_NAME_EXTRA_FIELD_AES = "extraFieldAES";
+      PROPERTY_NAME_EXTRA_FIELD_NTFS = "extraFieldNTFS";
+      PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP = "extraFieldExtendedTimestamp";
+      PROPERTY_NAME_EXTRA_FIELD_USDZ = "extraFieldUSDZ";
+      PROPERTY_NAMES = [
+        PROPERTY_NAME_FILENAME,
+        PROPERTY_NAME_RAW_FILENAME,
+        PROPERTY_NAME_UNCOMPRESSED_SIZE,
+        PROPERTY_NAME_COMPRESSED_SIZE,
+        PROPERTY_NAME_LAST_MODIFICATION_DATE,
+        PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE,
+        PROPERTY_NAME_COMMENT,
+        PROPERTY_NAME_RAW_COMMENT,
+        PROPERTY_NAME_LAST_ACCESS_DATE,
+        PROPERTY_NAME_RAW_LAST_ACCESS_DATE,
+        PROPERTY_NAME_CREATION_DATE,
+        PROPERTY_NAME_RAW_CREATION_DATE,
+        PROPERTY_NAME_OFFSET,
+        PROPERTY_NAME_DISK_NUMBER_START,
+        PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES,
+        PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES,
+        PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW,
+        PROPERTY_NAME_MSDOS_ATTRIBUTES,
+        PROPERTY_NAME_MS_DOS_COMPATIBLE,
+        PROPERTY_NAME_ZIP64,
+        PROPERTY_NAME_ENCRYPTED,
+        PROPERTY_NAME_VERSION,
+        PROPERTY_NAME_VERSION_MADE_BY,
+        PROPERTY_NAME_ZIPCRYPTO,
+        PROPERTY_NAME_DIRECTORY,
+        PROPERTY_NAME_EXECUTABLE,
+        PROPERTY_NAME_SYMLINK,
+        PROPERTY_NAME_COMPRESSION_METHOD,
+        PROPERTY_NAME_SIGNATURE,
+        PROPERTY_NAME_CRC32,
+        PROPERTY_NAME_EXTRA_FIELD,
+        PROPERTY_NAME_EXTRA_FIELD_UNIX,
+        PROPERTY_NAME_EXTRA_FIELD_INFOZIP,
+        PROPERTY_NAME_EXTRA_FIELD_UNIX_TYPE1,
+        PROPERTY_NAME_EXTRA_FIELD_PKWARE_UNIX,
+        PROPERTY_NAME_UID,
+        PROPERTY_NAME_GID,
+        PROPERTY_NAME_UNIX_MODE,
+        PROPERTY_NAME_UNIX_EXTERNAL_UPPER,
+        PROPERTY_NAME_SETUID,
+        PROPERTY_NAME_SETGID,
+        PROPERTY_NAME_STICKY,
+        PROPERTY_NAME_BITFLAG,
+        PROPERTY_NAME_RAW_BITFLAG,
+        PROPERTY_NAME_FILENAME_LENGTH,
+        PROPERTY_NAME_EXTRA_FIELD_LENGTH,
+        PROPERTY_NAME_FILENAME_UTF8,
+        PROPERTY_NAME_COMMENT_UTF8,
+        PROPERTY_NAME_RAW_EXTRA_FIELD,
+        PROPERTY_NAME_EXTRA_FIELD_ZIP64,
+        PROPERTY_NAME_EXTRA_FIELD_UNICODE_PATH,
+        PROPERTY_NAME_EXTRA_FIELD_UNICODE_COMMENT,
+        PROPERTY_NAME_EXTRA_FIELD_AES,
+        PROPERTY_NAME_EXTRA_FIELD_NTFS,
+        PROPERTY_NAME_EXTRA_FIELD_EXTENDED_TIMESTAMP,
+        PROPERTY_NAME_EXTRA_FIELD_USDZ
+      ];
+      Entry = class {
+        constructor(data) {
+          PROPERTY_NAMES.forEach((name) => this[name] = data[name]);
+        }
+      };
+      INTERPRETED_EXTRA_FIELD_TYPES = /* @__PURE__ */ new Set([
+        EXTRAFIELD_TYPE_ZIP64,
+        EXTRAFIELD_TYPE_AES,
+        EXTRAFIELD_TYPE_NTFS,
+        EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP,
+        EXTRAFIELD_TYPE_UNICODE_PATH,
+        EXTRAFIELD_TYPE_UNICODE_COMMENT,
+        EXTRAFIELD_TYPE_USDZ,
+        EXTRAFIELD_TYPE_INFOZIP,
+        EXTRAFIELD_TYPE_UNIX,
+        EXTRAFIELD_TYPE_UNIX_TYPE1,
+        EXTRAFIELD_TYPE_PKWARE_UNIX
+      ]);
+    }
+  });
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-reader.js
+  var zip_reader_exports = {};
+  __export(zip_reader_exports, {
+    ERR_AMBIGUOUS_ARCHIVE: () => ERR_AMBIGUOUS_ARCHIVE,
+    ERR_BAD_FORMAT: () => ERR_BAD_FORMAT,
+    ERR_CENTRAL_DIRECTORY_NOT_FOUND: () => ERR_CENTRAL_DIRECTORY_NOT_FOUND,
+    ERR_CODEC_OUT_OF_MEMORY: () => ERR_CODEC_OUT_OF_MEMORY,
+    ERR_ENCRYPTED: () => ERR_ENCRYPTED,
+    ERR_ENCRYPTED_CENTRAL_DIRECTORY: () => ERR_ENCRYPTED_CENTRAL_DIRECTORY,
+    ERR_ENTRY_DATA_OUT_OF_BOUNDS: () => ERR_ENTRY_DATA_OUT_OF_BOUNDS,
+    ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND: () => ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND,
+    ERR_EOCDR_NOT_FOUND: () => ERR_EOCDR_NOT_FOUND,
+    ERR_EXTRAFIELD_ZIP64_NOT_FOUND: () => ERR_EXTRAFIELD_ZIP64_NOT_FOUND,
+    ERR_INVALID_AUTHENTICATION_CODE: () => ERR_INVALID_AUTHENTICATION_CODE,
+    ERR_INVALID_COMPRESSED_DATA: () => ERR_INVALID_COMPRESSED_DATA,
+    ERR_INVALID_CRC32: () => ERR_INVALID_CRC32,
+    ERR_INVALID_FILENAME_VALIDATION: () => ERR_INVALID_FILENAME_VALIDATION,
+    ERR_INVALID_MAX_APPENDED_DATA_SIZE: () => ERR_INVALID_MAX_APPENDED_DATA_SIZE,
+    ERR_INVALID_PASSWORD: () => ERR_INVALID_PASSWORD,
+    ERR_INVALID_STRICTNESS: () => ERR_INVALID_STRICTNESS,
+    ERR_INVALID_UNCOMPRESSED_SIZE: () => ERR_INVALID_UNCOMPRESSED_SIZE,
+    ERR_LOCAL_FILE_HEADER_NOT_FOUND: () => ERR_LOCAL_FILE_HEADER_NOT_FOUND,
+    ERR_OVERLAPPING_ENTRY: () => ERR_OVERLAPPING_ENTRY,
+    ERR_SPLIT_ZIP_FILE: () => ERR_SPLIT_ZIP_FILE,
+    ERR_UNSAFE_FILENAME: () => ERR_UNSAFE_FILENAME,
+    ERR_UNSUPPORTED_COMPRESSION: () => ERR_UNSUPPORTED_COMPRESSION,
+    ERR_UNSUPPORTED_ENCRYPTION: () => ERR_UNSUPPORTED_ENCRYPTION,
+    ERR_UNSUPPORTED_UINT64: () => ERR_UNSUPPORTED_UINT64,
+    ERR_WORKER_STARTUP_TIMEOUT: () => ERR_WORKER_STARTUP_TIMEOUT,
+    WARNING_APPENDED_DATA: () => WARNING_APPENDED_DATA,
+    WARNING_COMPRESSED_PATCHED_DATA: () => WARNING_COMPRESSED_PATCHED_DATA,
+    WARNING_DUPLICATE_FILENAME: () => WARNING_DUPLICATE_FILENAME,
+    WARNING_MALFORMED_EXTRA_FIELD: () => WARNING_MALFORMED_EXTRA_FIELD,
+    WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET: () => WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES,
+    WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME: () => WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME,
+    WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY: () => WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY,
+    WARNING_MISSING_ZIP64_EXTRA_FIELD: () => WARNING_MISSING_ZIP64_EXTRA_FIELD,
+    WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY: () => WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY,
+    WARNING_PREPENDED_CENTRAL_DIRECTORY: () => WARNING_PREPENDED_CENTRAL_DIRECTORY,
+    WARNING_PREPENDED_DATA: () => WARNING_PREPENDED_DATA,
+    WARNING_TRAILING_CENTRAL_DIRECTORY_DATA: () => WARNING_TRAILING_CENTRAL_DIRECTORY_DATA,
+    WARNING_UNKNOWN_VERSION: () => WARNING_UNKNOWN_VERSION,
+    WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA: () => WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA,
+    WARNING_UNSORTED_CENTRAL_DIRECTORY: () => WARNING_UNSORTED_CENTRAL_DIRECTORY,
+    WARNING_WRAPPED_ENTRIES_COUNT: () => WARNING_WRAPPED_ENTRIES_COUNT,
+    ZipReader: () => ZipReader,
+    ZipReaderStream: () => ZipReaderStream,
+    getEntryDataDescriptorLength: () => getEntryDataDescriptorLength,
+    isZipFile: () => isZipFile
+  });
+  function createEntryStream(entry, pendingEntries2) {
+    const { readable, writable } = new TransformStream();
+    let dataReader;
+    const entryStream = {
+      cancel: async (reason) => {
+        pendingEntries2.delete(entryStream);
+        await (dataReader ? dataReader.cancel(reason) : readable.cancel(reason));
+      }
+    };
+    entryStream.readable = new ReadableStream({
+      async pull(controller) {
+        if (!dataReader) {
+          dataReader = readable.getReader();
+          pendingEntries2.add(entryStream);
+          getData();
+        }
+        const { done, value } = await dataReader.read();
+        if (done) {
+          controller.close();
+        } else {
+          controller.enqueue(value);
+        }
+      },
+      cancel: (reason) => entryStream.cancel(reason)
+    }, { highWaterMark: 0 });
+    return entryStream;
+    async function getData() {
+      try {
+        await entry.getData(writable, { preventClose: false });
+      } catch (error) {
+        try {
+          await writable.abort(error);
+        } catch {
+        }
+      } finally {
+        pendingEntries2.delete(entryStream);
+      }
+    }
+  }
+  async function isZipFile(reader, options = {}) {
+    reader = new GenericReader(reader);
+    await initStream(reader);
+    if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+      reader = new BlobReader(await streamToBlob(reader.readable));
+      await initStream(reader);
+    }
+    if (reader.size < END_OF_CENTRAL_DIR_LENGTH) {
+      return false;
+    }
+    const strictness = getStrictness(options, {});
+    const rejectAmbiguousEndOfDirectory = strictness != STRICTNESS_TOLERANT;
+    const maxAppendedDataSize = getMaxAppendedDataSize(options[OPTION_MAX_APPENDED_DATA_SIZE], strictness);
+    const { endOfDirectoryInfo, endOfDirectoryReachingEndCount } = await findEndOfCentralDirectory(reader, rejectAmbiguousEndOfDirectory, maxAppendedDataSize);
+    if (!endOfDirectoryInfo || strictness == STRICTNESS_STRICT && endOfDirectoryReachingEndCount > 1) {
+      return false;
+    }
+    const commentLength = getUint16(getDataView(endOfDirectoryInfo), 20);
+    const appendedDataOffset = endOfDirectoryInfo.offset + END_OF_CENTRAL_DIR_LENGTH + commentLength;
+    return reader.size - appendedDataOffset <= maxAppendedDataSize;
+  }
+  function detectEncryptedCentralDirectory(directoryView) {
+    return directoryView.byteLength >= 4 && getUint32(directoryView, 0) == ARCHIVE_EXTRA_DATA_SIGNATURE;
+  }
+  function getWrappedFilesLength(directoryView, directoryArray, offset) {
+    let wrappedFilesLength = 0;
+    while (offset + CENTRAL_FILE_HEADER_LENGTH <= directoryArray.length && getUint32(directoryView, offset) == CENTRAL_FILE_HEADER_SIGNATURE) {
+      offset += CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, offset + 28) + getUint16(directoryView, offset + 30) + getUint16(directoryView, offset + 32);
+      wrappedFilesLength++;
+    }
+    return wrappedFilesLength % (MAX_16_BITS + 1) ? 0 : wrappedFilesLength;
+  }
+  function pointsAtDirectory(reader, offset) {
+    return startsWithSignature(reader, offset, CENTRAL_FILE_HEADER_SIGNATURE);
+  }
+  async function startsWithSignature(reader, offset, signature) {
+    if (offset < 0 || offset + 4 > reader.size) {
+      return false;
+    }
+    const signatureArray = await readUint8Array(reader, offset, 4);
+    return getUint32(getDataView(signatureArray), 0) == signature;
+  }
+  async function findDigitalSignatureRecordOffset(reader, endOffset) {
+    const startOffset = Math.max(0, endOffset - (6 + MAX_16_BITS));
+    const tailArray = await readUint8Array(reader, startOffset, endOffset - startOffset);
+    const tailView = getDataView(tailArray);
+    for (let indexByte = tailArray.length - 6; indexByte >= 0; indexByte--) {
+      if (getUint32(tailView, indexByte) == DIGITAL_SIGNATURE_RECORD_SIGNATURE && indexByte + 6 + getUint16(tailView, indexByte + 4) == tailArray.length) {
+        return startOffset + indexByte;
+      }
+    }
+  }
+  async function findZip64EndOfDirectoryOffset(reader, endOffset) {
+    const startOffset = Math.max(0, endOffset - (ZIP64_END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS));
+    const tailArray = await readUint8Array(reader, startOffset, endOffset - startOffset);
+    const tailView = getDataView(tailArray);
+    for (let indexByte = tailArray.length - ZIP64_END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
+      if (getUint32(tailView, indexByte) == ZIP64_END_OF_CENTRAL_DIR_SIGNATURE && indexByte + 12 + Number(tailView.getBigUint64(indexByte + 4, true)) == tailArray.length) {
+        return startOffset + indexByte;
+      }
+    }
+  }
+  async function probeLocalHeaders(reader, directoryArray, directoryView, offsetDelta) {
+    let result = { localHeaderFound: false, shiftedLocalHeaderFound: false };
+    let recordOffset = 0;
+    while (recordOffset + CENTRAL_FILE_HEADER_LENGTH <= directoryArray.length && getUint32(directoryView, recordOffset) == CENTRAL_FILE_HEADER_SIGNATURE) {
+      const localHeaderOffset = getLocalHeaderOffset(directoryArray, directoryView, recordOffset);
+      if (localHeaderOffset !== UNDEFINED_VALUE) {
+        const localHeaderFound = await startsWithSignature(reader, localHeaderOffset, LOCAL_FILE_HEADER_SIGNATURE);
+        const shiftedLocalHeaderFound = await startsWithSignature(reader, localHeaderOffset + offsetDelta, LOCAL_FILE_HEADER_SIGNATURE);
+        if (!recordOffset) {
+          result = { localHeaderFound, shiftedLocalHeaderFound };
+        }
+        if (localHeaderFound != shiftedLocalHeaderFound) {
+          return { localHeaderFound, shiftedLocalHeaderFound };
+        }
+      }
+      recordOffset += CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, recordOffset + 28) + getUint16(directoryView, recordOffset + 30) + getUint16(directoryView, recordOffset + 32);
+    }
+    return result;
+  }
+  function getLocalHeaderOffset(directoryArray, directoryView, recordOffset) {
+    const localHeaderOffset = getUint32(directoryView, recordOffset + 42);
+    if (localHeaderOffset != MAX_32_BITS) {
+      return localHeaderOffset;
+    }
+    let offsetExtraField = recordOffset + CENTRAL_FILE_HEADER_LENGTH + getUint16(directoryView, recordOffset + 28);
+    const endExtraField = Math.min(offsetExtraField + getUint16(directoryView, recordOffset + 30), directoryArray.length);
+    while (offsetExtraField + 4 <= endExtraField) {
+      const type = getUint16(directoryView, offsetExtraField);
+      const size = getUint16(directoryView, offsetExtraField + 2);
+      if (type == EXTRAFIELD_TYPE_ZIP64) {
+        let offsetValue = offsetExtraField + 4;
+        if (getUint32(directoryView, recordOffset + 24) == MAX_32_BITS) {
+          offsetValue += 8;
+        }
+        if (getUint32(directoryView, recordOffset + 20) == MAX_32_BITS) {
+          offsetValue += 8;
+        }
+        return offsetValue + 8 <= endExtraField ? getBigUint64(directoryView, offsetValue) : UNDEFINED_VALUE;
+      }
+      offsetExtraField += 4 + size;
+    }
+    return UNDEFINED_VALUE;
+  }
+  function readDigitalSignature(signatureRecordArray) {
+    if (signatureRecordArray.length >= 6) {
+      const signatureRecordView = getDataView(signatureRecordArray);
+      if (getUint32(signatureRecordView, 0) == DIGITAL_SIGNATURE_RECORD_SIGNATURE) {
+        const signatureDataLength = getUint16(signatureRecordView, 4);
+        if (6 + signatureDataLength <= signatureRecordArray.length) {
+          return new Uint8Array(signatureRecordArray.subarray(6, 6 + signatureDataLength));
+        }
+      }
+    }
+  }
+  function getEncryptedDirectoryDataLength(directoryEncryptionInfo, declaredDirectoryDataLength, directoryDataLength) {
+    const encryptedDirectoryDataLength = directoryEncryptionInfo && directoryEncryptionInfo.compressedSize ? directoryEncryptionInfo.compressedSize : declaredDirectoryDataLength;
+    return encryptedDirectoryDataLength > 0 && encryptedDirectoryDataLength <= directoryDataLength ? encryptedDirectoryDataLength : directoryDataLength;
+  }
+  function getDirectoryEncryptionInfo(rawExtensibleData) {
+    const directoryEncryptionInfo = { rawExtensibleData };
+    if (rawExtensibleData.length >= 28) {
+      const extensibleDataView = getDataView(rawExtensibleData);
+      const hashDataLength = getUint16(extensibleDataView, 26);
+      Object.assign(directoryEncryptionInfo, {
+        compressionMethod: getUint16(extensibleDataView, 0),
+        compressedSize: getBigUint64(extensibleDataView, 2),
+        uncompressedSize: getBigUint64(extensibleDataView, 10),
+        encryptionAlgorithm: getUint16(extensibleDataView, 18),
+        bitLength: getUint16(extensibleDataView, 20),
+        flags: getUint16(extensibleDataView, 22),
+        hashAlgorithm: getUint16(extensibleDataView, 24),
+        hashData: rawExtensibleData.subarray(28, 28 + hashDataLength)
+      });
+    }
+    return directoryEncryptionInfo;
+  }
+  function readCommonHeader(directory, dataView, offset) {
+    const rawBitFlag = directory.rawBitFlag = getUint16(dataView, offset + 2);
+    const encrypted = (rawBitFlag & BITFLAG_ENCRYPTED) == BITFLAG_ENCRYPTED;
+    const rawLastModDate = getUint32(dataView, offset + 6);
+    Object.assign(directory, {
+      encrypted,
+      version: getUint16(dataView, offset),
+      bitFlag: {
+        level: (rawBitFlag & BITFLAG_LEVEL) >> 1,
+        dataDescriptor: (rawBitFlag & BITFLAG_DATA_DESCRIPTOR) == BITFLAG_DATA_DESCRIPTOR,
+        languageEncodingFlag: (rawBitFlag & BITFLAG_LANG_ENCODING_FLAG) == BITFLAG_LANG_ENCODING_FLAG
+      },
+      rawLastModDate,
+      lastModDate: getDate(rawLastModDate),
+      filenameLength: getUint16(dataView, offset + 22),
+      extraFieldLength: getUint16(dataView, offset + 24)
+    });
+  }
+  function readCommonFooter(fileEntry, directory, dataView, offset, localDirectory) {
+    const { rawExtraField } = directory;
+    const extraField = directory.extraField = /* @__PURE__ */ new Map();
+    const rawExtraFieldView = getDataView(rawExtraField);
+    let offsetExtraField = 0;
+    let malformedExtraField = false;
+    try {
+      while (offsetExtraField < rawExtraField.length) {
+        const type = getUint16(rawExtraFieldView, offsetExtraField);
+        const size = getUint16(rawExtraFieldView, offsetExtraField + 2);
+        extraField.set(type, {
+          type,
+          data: rawExtraField.slice(offsetExtraField + 4, offsetExtraField + 4 + size)
+        });
+        offsetExtraField += 4 + size;
+      }
+    } catch {
+      malformedExtraField = true;
+    }
+    if (offsetExtraField > rawExtraField.length) {
+      malformedExtraField = true;
+    }
+    const compressionMethod = getUint16(dataView, offset + 4);
+    Object.assign(directory, {
+      signature: getUint32(dataView, offset + HEADER_OFFSET_SIGNATURE),
+      crc32: getUint32(dataView, offset + HEADER_OFFSET_SIGNATURE),
+      compressedSize: getUint32(dataView, offset + HEADER_OFFSET_COMPRESSED_SIZE),
+      uncompressedSize: getUint32(dataView, offset + HEADER_OFFSET_UNCOMPRESSED_SIZE)
+    });
+    const extraFieldZip64 = extraField.get(EXTRAFIELD_TYPE_ZIP64);
+    let extraFieldZip64Missing;
+    if (extraFieldZip64) {
+      if (!readExtraFieldZip64(extraFieldZip64, directory, localDirectory)) {
+        malformedExtraField = true;
+      }
+      directory.extraFieldZip64 = extraFieldZip64;
+    } else if (ZIP64_PROPERTIES.some(([propertyName, max]) => directory[propertyName] == max)) {
+      if (localDirectory) {
+        malformedExtraField = true;
+      } else {
+        extraFieldZip64Missing = true;
+      }
+    }
+    const extraFieldUnicodePath = extraField.get(EXTRAFIELD_TYPE_UNICODE_PATH);
+    if (extraFieldUnicodePath) {
+      readExtraFieldUnicode(extraFieldUnicodePath, PROPERTY_NAME_FILENAME, PROPERTY_NAME_RAW_FILENAME, directory, fileEntry);
+      directory.extraFieldUnicodePath = extraFieldUnicodePath;
+    }
+    const extraFieldUnicodeComment = extraField.get(EXTRAFIELD_TYPE_UNICODE_COMMENT);
+    if (extraFieldUnicodeComment) {
+      readExtraFieldUnicode(extraFieldUnicodeComment, PROPERTY_NAME_COMMENT, PROPERTY_NAME_RAW_COMMENT, directory, fileEntry);
+      directory.extraFieldUnicodeComment = extraFieldUnicodeComment;
+    }
+    const extraFieldAES = extraField.get(EXTRAFIELD_TYPE_AES);
+    if (extraFieldAES && (compressionMethod == COMPRESSION_METHOD_AES || directory.encrypted) && extraFieldAES.data.length >= 7) {
+      readExtraFieldAES(extraFieldAES, directory, compressionMethod);
+      directory.extraFieldAES = extraFieldAES;
+    } else {
+      if (extraFieldAES) {
+        malformedExtraField = true;
+      }
+      directory.compressionMethod = compressionMethod;
+    }
+    const extraFieldPkwareUnix = extraField.get(EXTRAFIELD_TYPE_PKWARE_UNIX);
+    if (extraFieldPkwareUnix) {
+      readExtraFieldUnixDates(extraFieldPkwareUnix, directory);
+      directory.extraFieldPkwareUnix = extraFieldPkwareUnix;
+    }
+    const extraFieldUnixType1 = extraField.get(EXTRAFIELD_TYPE_UNIX_TYPE1);
+    if (extraFieldUnixType1) {
+      readExtraFieldUnixDates(extraFieldUnixType1, directory);
+      directory.extraFieldUnixType1 = extraFieldUnixType1;
+    }
+    const extraFieldExtendedTimestamp = extraField.get(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+    if (extraFieldExtendedTimestamp) {
+      readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory);
+      directory.extraFieldExtendedTimestamp = extraFieldExtendedTimestamp;
+    }
+    const extraFieldNTFS = extraField.get(EXTRAFIELD_TYPE_NTFS);
+    if (extraFieldNTFS) {
+      readExtraFieldNTFS(extraFieldNTFS, directory);
+      directory.extraFieldNTFS = extraFieldNTFS;
+    }
+    const extraFieldInfoZip = extraField.get(EXTRAFIELD_TYPE_INFOZIP);
+    let unixIdsRead;
+    if (extraFieldInfoZip) {
+      unixIdsRead = readExtraFieldUnix(extraFieldInfoZip, directory, true);
+      directory.extraFieldInfoZip = extraFieldInfoZip;
+    }
+    const extraFieldUnix = extraField.get(EXTRAFIELD_TYPE_UNIX);
+    if (extraFieldUnix) {
+      readExtraFieldUnix(extraFieldUnix, unixIdsRead ? {} : directory, false);
+      directory.extraFieldUnix = extraFieldUnix;
+    }
+    const extraFieldUSDZ = extraField.get(EXTRAFIELD_TYPE_USDZ);
+    if (extraFieldUSDZ) {
+      directory.extraFieldUSDZ = extraFieldUSDZ;
+    }
+    if (extraFieldZip64Missing) {
+      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+    }
+    return malformedExtraField;
+  }
+  function readExtraFieldZip64(extraFieldZip64, directory, localDirectory) {
+    directory.zip64 = true;
+    const extraFieldView = getDataView(extraFieldZip64.data);
+    const missingProperties = ZIP64_PROPERTIES.filter(([propertyName, max]) => directory[propertyName] == max);
+    const requiredLength = missingProperties.reduce((length, [, max]) => length + ZIP64_EXTRACTION[max].bytes, 0);
+    if (extraFieldZip64.data.length < requiredLength) {
+      if (localDirectory) {
+        return false;
+      }
+      throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+    }
+    const values = [];
+    try {
+      for (let indexMissingProperty = 0, offset = 0; indexMissingProperty < missingProperties.length; indexMissingProperty++) {
+        const [, max] = missingProperties[indexMissingProperty];
+        const extraction = ZIP64_EXTRACTION[max];
+        values.push(extraction.getValue(extraFieldView, offset));
+        offset += extraction.bytes;
+      }
+    } catch (error) {
+      if (localDirectory) {
+        return false;
+      }
+      throw error;
+    }
+    missingProperties.forEach(([propertyName], indexMissingProperty) => {
+      directory[propertyName] = extraFieldZip64[propertyName] = values[indexMissingProperty];
+    });
+    return true;
+  }
+  function readExtraFieldUnicode(extraFieldUnicode, propertyName, rawPropertyName, directory, fileEntry) {
+    if (extraFieldUnicode.data.length < 5) {
+      extraFieldUnicode.valid = false;
+      return;
+    }
+    const extraFieldView = getDataView(extraFieldUnicode.data);
+    const computedCrc32 = new Crc32();
+    computedCrc32.append(fileEntry[rawPropertyName]);
+    const computedCrc32View = getDataView(new Uint8Array(4));
+    computedCrc32View.setUint32(0, computedCrc32.get(), true);
+    const nameCrc32 = getUint32(extraFieldView, 1);
+    const version = getUint8(extraFieldView, 0);
+    Object.assign(extraFieldUnicode, {
+      version,
+      [propertyName]: decodeText(extraFieldUnicode.data.subarray(5)),
+      valid: version == 1 && !fileEntry.bitFlag.languageEncodingFlag && nameCrc32 == getUint32(computedCrc32View, 0)
+    });
+    if (extraFieldUnicode.valid) {
+      directory[propertyName] = extraFieldUnicode[propertyName];
+      directory[propertyName + PROPERTY_NAME_UTF8_SUFFIX] = true;
+    }
+  }
+  function readExtraFieldAES(extraFieldAES, directory, compressionMethod) {
+    const extraFieldView = getDataView(extraFieldAES.data);
+    const strength = getUint8(extraFieldView, 4);
+    Object.assign(extraFieldAES, {
+      vendorVersion: getUint8(extraFieldView, 0),
+      vendorId: getUint8(extraFieldView, 2),
+      strength,
+      originalCompressionMethod: compressionMethod,
+      compressionMethod: getUint16(extraFieldView, 5)
+    });
+    directory.compressionMethod = extraFieldAES.compressionMethod;
+    if (extraFieldAES.vendorVersion != VENDOR_VERSION_AE_1) {
+      directory.crc32 = UNDEFINED_VALUE;
+    }
+  }
+  function readExtraFieldNTFS(extraFieldNTFS, directory) {
+    const extraFieldView = getDataView(extraFieldNTFS.data);
+    let offsetExtraField = 4;
+    let tag1Data;
+    try {
+      while (offsetExtraField < extraFieldNTFS.data.length && !tag1Data) {
+        const tagValue = getUint16(extraFieldView, offsetExtraField);
+        const attributeSize = getUint16(extraFieldView, offsetExtraField + 2);
+        if (tagValue == EXTRAFIELD_TYPE_NTFS_TAG1) {
+          tag1Data = extraFieldNTFS.data.slice(offsetExtraField + 4, offsetExtraField + 4 + attributeSize);
+        }
+        offsetExtraField += 4 + attributeSize;
+      }
+    } catch {
+    }
+    if (tag1Data && tag1Data.length == 24) {
+      const tag1View = getDataView(tag1Data);
+      const rawLastModDate = tag1View.getBigUint64(0, true);
+      const rawLastAccessDate = tag1View.getBigUint64(8, true);
+      const rawCreationDate = tag1View.getBigUint64(16, true);
+      Object.assign(extraFieldNTFS, {
+        rawLastModDate,
+        rawLastAccessDate,
+        rawCreationDate
+      });
+      const lastModDate = getDateNTFS(rawLastModDate);
+      const lastAccessDate = getDateNTFS(rawLastAccessDate);
+      const creationDate = getDateNTFS(rawCreationDate);
+      const extraFieldData = { lastModDate, lastAccessDate, creationDate };
+      Object.assign(extraFieldNTFS, extraFieldData);
+      Object.assign(directory, extraFieldData, { rawLastAccessDate, rawCreationDate });
+    }
+  }
+  function readExtraFieldUnixDates(extraField, directory) {
+    if (extraField.data.length < 8) {
+      return;
+    }
+    const extraFieldView = getDataView(extraField.data);
+    const lastAccessDate = new Date((getUint32(extraFieldView, 0) | 0) * 1e3);
+    const lastModDate = new Date((getUint32(extraFieldView, 4) | 0) * 1e3);
+    const extraFieldData = { lastAccessDate, lastModDate };
+    if (extraField.data.length >= 12) {
+      extraFieldData.uid = getUint16(extraFieldView, 8);
+      extraFieldData.gid = getUint16(extraFieldView, 10);
+    }
+    Object.assign(extraField, extraFieldData);
+    Object.assign(directory, extraFieldData);
+  }
+  function readExtraFieldUnix(extraField, directory, isInfoZip) {
+    try {
+      const view = getDataView(extraField.data);
+      let uid, gid;
+      if (isInfoZip) {
+        let offset = 0;
+        const version = getUint8(view, offset++);
+        const uidSize = getUint8(view, offset++);
+        uid = unpackUnixId(extraField.data.subarray(offset, offset + uidSize));
+        offset += uidSize;
+        const gidSize = getUint8(view, offset++);
+        gid = unpackUnixId(extraField.data.subarray(offset, offset + gidSize));
+        Object.assign(extraField, { version, uid, gid });
+      } else if (extraField.data.length >= 4) {
+        uid = getUint16(view, 0);
+        gid = getUint16(view, 2);
+        Object.assign(extraField, { uid, gid });
+      }
+      if (uid !== UNDEFINED_VALUE) {
+        directory.uid = uid;
+      }
+      if (gid !== UNDEFINED_VALUE) {
+        directory.gid = gid;
+      }
+      return uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE;
+    } catch {
+    }
+  }
+  function unpackUnixId(bytes) {
+    const buffer2 = new Uint8Array(4);
+    buffer2.set(bytes, 0);
+    const view = new DataView(buffer2.buffer, buffer2.byteOffset, 4);
+    return view.getUint32(0, true);
+  }
+  function readExtraFieldExtendedTimestamp(extraFieldExtendedTimestamp, directory, localDirectory) {
+    if (!extraFieldExtendedTimestamp.data.length) {
+      return;
+    }
+    const extraFieldView = getDataView(extraFieldExtendedTimestamp.data);
+    const flags = getUint8(extraFieldView, 0);
+    const timeProperties = [];
+    const timeRawProperties = [];
+    if (localDirectory) {
+      if ((flags & 1) == 1) {
+        timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+      }
+      if ((flags & 2) == 2) {
+        timeProperties.push(PROPERTY_NAME_LAST_ACCESS_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_LAST_ACCESS_DATE);
+      }
+      if ((flags & 4) == 4) {
+        timeProperties.push(PROPERTY_NAME_CREATION_DATE);
+        timeRawProperties.push(PROPERTY_NAME_RAW_CREATION_DATE);
+      }
+    } else if (extraFieldExtendedTimestamp.data.length >= 5) {
+      timeProperties.push(PROPERTY_NAME_LAST_MODIFICATION_DATE);
+      timeRawProperties.push(PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+    }
+    let offset = 1;
+    timeProperties.forEach((propertyName, indexProperty) => {
+      if (extraFieldExtendedTimestamp.data.length >= offset + 4) {
+        const time = getUint32(extraFieldView, offset);
+        directory[propertyName] = extraFieldExtendedTimestamp[propertyName] = new Date((time | 0) * 1e3);
+        const rawPropertyName = timeRawProperties[indexProperty];
+        extraFieldExtendedTimestamp[rawPropertyName] = time;
+      }
+      offset += 4;
+    });
+  }
+  async function detectOverlappingEntry({
+    reader,
+    fileEntry,
+    index,
+    offset,
+    crc32,
+    compressedSize,
+    uncompressedSize,
+    dataOffset,
+    dataDescriptor,
+    extraFieldZip64,
+    readRanges
+  }) {
+    let dataDescriptorLength = 0;
+    if (dataDescriptor) {
+      const zip64 = Boolean(extraFieldZip64);
+      const localDataDescriptor = await readLocalDataDescriptor(reader, dataOffset + compressedSize, { crc32, compressedSize, uncompressedSize, zip64 });
+      if (localDataDescriptor) {
+        fileEntry.localDirectory.dataDescriptor = localDataDescriptor;
+        dataDescriptorLength = getDataDescriptorLength(localDataDescriptor.zip64, localDataDescriptor.signature);
+      } else {
+        dataDescriptorLength = getDataDescriptorLength(zip64, false);
+      }
+    }
+    const range = {
+      start: offset,
+      end: dataOffset + compressedSize + dataDescriptorLength,
+      fileEntry
+    };
+    const { indexes, sortedRanges, pendingRanges } = readRanges;
+    if (!indexes.has(index)) {
+      const overlappingRange = findOverlappingRange(sortedRanges, range) || pendingRanges.find((otherRange) => rangesOverlap(range, otherRange));
+      if (overlappingRange) {
+        const error = new Error(ERR_OVERLAPPING_ENTRY);
+        error.overlappingEntry = overlappingRange.fileEntry;
+        throw error;
+      }
+      indexes.add(index);
+      pendingRanges.push(range);
+      if (pendingRanges.length * pendingRanges.length > sortedRanges.length) {
+        pendingRanges.sort((range2, otherRange) => range2.start - otherRange.start);
+        readRanges.sortedRanges = mergeRanges(sortedRanges, pendingRanges);
+        pendingRanges.length = 0;
+      }
+    }
+  }
+  function findOverlappingRange(sortedRanges, range) {
+    let low = 0;
+    let high = sortedRanges.length;
+    while (low < high) {
+      const middle = low + high >>> 1;
+      if (sortedRanges[middle].start < range.start) {
+        low = middle + 1;
+      } else {
+        high = middle;
+      }
+    }
+    const previousRange = sortedRanges[low - 1];
+    const nextRange = sortedRanges[low];
+    if (previousRange && rangesOverlap(range, previousRange)) {
+      return previousRange;
+    }
+    if (nextRange && rangesOverlap(range, nextRange)) {
+      return nextRange;
+    }
+  }
+  function rangesOverlap(range, otherRange) {
+    return range.start < otherRange.end && otherRange.start < range.end;
+  }
+  function mergeRanges(sortedRanges, pendingRanges) {
+    const mergedRanges = [];
+    let indexSorted = 0;
+    let indexPending = 0;
+    while (indexSorted < sortedRanges.length || indexPending < pendingRanges.length) {
+      if (indexPending == pendingRanges.length || indexSorted < sortedRanges.length && sortedRanges[indexSorted].start < pendingRanges[indexPending].start) {
+        mergedRanges.push(sortedRanges[indexSorted++]);
+      } else {
+        mergedRanges.push(pendingRanges[indexPending++]);
+      }
+    }
+    return mergedRanges;
+  }
+  async function readLocalDataDescriptor(reader, offset, { crc32, compressedSize, uncompressedSize, zip64 }) {
+    const maxLength = DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH + DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
+    const length = Math.min(maxLength, Math.max(0, reader.size - offset));
+    const dataDescriptorArray = length ? await readUint8Array(reader, offset, length) : EMPTY_UINT8_ARRAY;
+    const dataDescriptorView = getDataView(dataDescriptorArray);
+    const candidates = [[zip64, true], [zip64, false], [!zip64, true], [!zip64, false]].map(([zip64Layout, signature]) => readDataDescriptor(dataDescriptorView, zip64Layout, signature)).filter((candidate) => candidate && candidate.compressedSize == compressedSize && candidate.uncompressedSize == uncompressedSize);
+    return candidates.find((candidate) => candidate.crc32 == crc32) || candidates[0] || readDataDescriptor(dataDescriptorView, zip64, true) || readDataDescriptor(dataDescriptorView, zip64, false);
+  }
+  async function getEntryDataDescriptorLength(reader, offset, { crc32, compressedSize, uncompressedSize, extraFieldZip64 }) {
+    const dataDescriptor = await readLocalDataDescriptor(reader, offset, { crc32, compressedSize, uncompressedSize, zip64: Boolean(extraFieldZip64) });
+    if (dataDescriptor && dataDescriptor.compressedSize == compressedSize && dataDescriptor.uncompressedSize == uncompressedSize) {
+      return getDataDescriptorLength(dataDescriptor.zip64, dataDescriptor.signature);
+    }
+  }
+  function readDataDescriptor(dataDescriptorView, zip64, signature) {
+    const offset = signature ? DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH : 0;
+    if (dataDescriptorView.byteLength < getDataDescriptorLength(zip64, signature) || signature && getUint32(dataDescriptorView, 0) != DATA_DESCRIPTOR_RECORD_SIGNATURE) {
+      return UNDEFINED_VALUE;
+    }
+    const crc32 = getUint32(dataDescriptorView, offset);
+    let compressedSize;
+    let uncompressedSize;
+    try {
+      if (zip64) {
+        compressedSize = getBigUint64(dataDescriptorView, offset + 4);
+        uncompressedSize = getBigUint64(dataDescriptorView, offset + 12);
+      } else {
+        compressedSize = getUint32(dataDescriptorView, offset + 4);
+        uncompressedSize = getUint32(dataDescriptorView, offset + 8);
+      }
+    } catch {
+      return UNDEFINED_VALUE;
+    }
+    return { signature, zip64, crc32, compressedSize, uncompressedSize };
+  }
+  function getDataDescriptorLength(zip64, signature) {
+    return (zip64 ? DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH : DATA_DESCRIPTOR_RECORD_LENGTH) + (signature ? DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH : 0);
+  }
+  function getDiskOffset(reader, diskNumber) {
+    return reader.getDiskOffset ? reader.getDiskOffset(diskNumber) : 0;
+  }
+  async function startsWithSplitZipSignature(reader) {
+    return await getFirstSignature(reader) == SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  async function startsWithSplitZipMarker(reader) {
+    const signature = await getFirstSignature(reader);
+    return signature == SPLIT_ZIP_FILE_SIGNATURE || signature == TEMPORARY_SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  async function getFirstSignature(reader) {
+    const signatureArray = await readUint8Array(reader, 0, SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    return getUint32(getDataView(signatureArray));
+  }
+  function isStrictnessValue(value) {
+    return value === STRICTNESS_STRICT || value === STRICTNESS_BALANCED || value === STRICTNESS_TOLERANT;
+  }
+  function getDecodableOutputSize(outputSize, compressedSize, compressed) {
+    return Math.min(outputSize, compressed ? compressedSize * MAX_DEFLATE_EXPANSION_RATIO : compressedSize);
+  }
+  function getStrictness(options, inheritedOptions) {
+    return resolveStrictness(options, resolveStrictness(inheritedOptions, STRICTNESS_BALANCED));
+  }
+  function resolveStrictness(options, inheritedStrictness) {
+    const strictness = options[OPTION_STRICTNESS];
+    if (strictness !== UNDEFINED_VALUE) {
+      if (!isStrictnessValue(strictness)) {
+        throw new Error(ERR_INVALID_STRICTNESS);
+      }
+      return strictness;
+    }
+    const checkAmbiguity = options[OPTION_CHECK_AMBIGUITY];
+    if (checkAmbiguity === UNDEFINED_VALUE) {
+      return inheritedStrictness;
+    }
+    if (checkAmbiguity) {
+      return STRICTNESS_STRICT;
+    }
+    return inheritedStrictness == STRICTNESS_TOLERANT ? STRICTNESS_TOLERANT : STRICTNESS_BALANCED;
+  }
+  function getCheckLocalDirectory(checkLocalDirectory, strictness) {
+    if (checkLocalDirectory === UNDEFINED_VALUE) {
+      return strictness != STRICTNESS_TOLERANT;
+    }
+    return Boolean(checkLocalDirectory);
+  }
+  function getCheckLocalFilename(checkLocalFilename, strictness) {
+    if (checkLocalFilename === UNDEFINED_VALUE) {
+      return strictness == STRICTNESS_STRICT;
+    }
+    return Boolean(checkLocalFilename);
+  }
+  function getFilenameValidation(filenameValidation, strictness) {
+    if (filenameValidation === UNDEFINED_VALUE) {
+      return strictness;
+    }
+    if (!isStrictnessValue(filenameValidation)) {
+      throw new Error(ERR_INVALID_FILENAME_VALIDATION);
+    }
+    return filenameValidation;
+  }
+  function isUnsafeFilename(filename, filenameValidation) {
+    if (filenameValidation == STRICTNESS_TOLERANT) {
+      return false;
+    }
+    const pathParts = filename.split("/");
+    if (pathParts.length > 1 && pathParts[pathParts.length - 1] === "") {
+      pathParts.pop();
+    }
+    if (PARENT_DIRECTORY_REGEXP.test(filename) || filename.startsWith("/") || filename.startsWith("\\") || DRIVE_LETTER_REGEXP.test(filename)) {
+      return true;
+    }
+    return filenameValidation == STRICTNESS_STRICT && (pathParts.includes(".") || pathParts.includes("") || filename.includes("\0"));
+  }
+  function getMaxAppendedDataSize(maxAppendedDataSize, strictness) {
+    if (maxAppendedDataSize !== UNDEFINED_VALUE) {
+      const size = toNumber(maxAppendedDataSize);
+      if (typeof size != NUMBER_TYPE || Number.isNaN(size) || size < 0) {
+        throw new Error(ERR_INVALID_MAX_APPENDED_DATA_SIZE);
+      }
+      return size;
+    }
+    if (strictness == STRICTNESS_STRICT) {
+      return 0;
+    }
+    if (strictness == STRICTNESS_TOLERANT) {
+      return Infinity;
+    }
+    return MAX_16_BITS;
+  }
+  async function findEndOfCentralDirectory(reader, rejectAmbiguous, maxAppendedDataSize) {
+    const { size } = reader;
+    const anchoredLength = Math.min(size, END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS);
+    const remoteProbeBudget = { remaining: MAX_END_OF_CENTRAL_DIR_PROBES };
+    let endOfDirectoryInfo;
+    let plausibleEndOfDirectoryInfo;
+    let endOfDirectoryReachingEndCount = 0;
+    for await (const [anchoredView, anchoredOffset, anchoredArray, indexByte, offset] of scanEndOfCentralDirectory(reader, anchoredLength)) {
+      const commentLength = getUint16(anchoredView, indexByte + 20);
+      if (offset + END_OF_CENTRAL_DIR_LENGTH + commentLength == size) {
+        const reachability = await getCentralDirectoryReachability(reader, anchoredView, anchoredOffset, indexByte, offset, size, remoteProbeBudget);
+        if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
+          if (!endOfDirectoryInfo) {
+            endOfDirectoryInfo = getEndOfCentralDirectoryInfo(anchoredArray, indexByte, offset);
+          }
+          endOfDirectoryReachingEndCount++;
+          if (!rejectAmbiguous || endOfDirectoryReachingEndCount > 1) {
+            break;
+          }
+        } else if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleEndOfDirectoryInfo) {
+          plausibleEndOfDirectoryInfo = getEndOfCentralDirectoryInfo(anchoredArray, indexByte, offset);
+        }
+      }
+    }
+    if (!endOfDirectoryInfo) {
+      endOfDirectoryInfo = plausibleEndOfDirectoryInfo;
+    }
+    if (!endOfDirectoryInfo) {
+      endOfDirectoryInfo = await seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget);
+    }
+    return { endOfDirectoryInfo, endOfDirectoryReachingEndCount };
+  }
+  async function seekEndOfCentralDirectory(reader, maxAppendedDataSize, remoteProbeBudget) {
+    const { size } = reader;
+    const searchLength = Math.min(size, maxAppendedDataSize == Infinity ? size : END_OF_CENTRAL_DIR_LENGTH + MAX_16_BITS + maxAppendedDataSize);
+    let firstSignatureInfo, plausibleInfo;
+    for await (const [searchView, searchOffset, searchArray, indexByte, offset] of scanEndOfCentralDirectory(reader, searchLength)) {
+      const record = getEndOfCentralDirectoryInfo(searchArray, indexByte, offset);
+      if (!firstSignatureInfo) {
+        firstSignatureInfo = record;
+      }
+      const reachability = await getCentralDirectoryReachability(reader, searchView, searchOffset, indexByte, offset, size, remoteProbeBudget);
+      if (reachability == CENTRAL_DIRECTORY_REACHABLE) {
+        return record;
+      }
+      if (reachability == CENTRAL_DIRECTORY_PLAUSIBLE && !plausibleInfo) {
+        plausibleInfo = record;
+      }
+    }
+    return plausibleInfo || firstSignatureInfo;
+  }
+  async function* scanEndOfCentralDirectory(reader, scanLength) {
+    const scanOffset = reader.size - scanLength;
+    const scanArray = await readUint8Array(reader, scanOffset, scanLength);
+    const scanView = getDataView(scanArray);
+    for (let indexByte = scanArray.length - END_OF_CENTRAL_DIR_LENGTH; indexByte >= 0; indexByte--) {
+      if (getUint32(scanView, indexByte) == END_OF_CENTRAL_DIR_SIGNATURE) {
+        yield [scanView, scanOffset, scanArray, indexByte, scanOffset + indexByte];
+      }
+    }
+  }
+  function getEndOfCentralDirectoryInfo(scanArray, indexByte, offset) {
+    return { offset, buffer: new Uint8Array(scanArray.subarray(indexByte, indexByte + END_OF_CENTRAL_DIR_LENGTH)).buffer };
+  }
+  async function getCentralDirectoryReachability(reader, view, anchoredOffset, indexByte, offset, size, remoteProbeBudget) {
+    const filesLength = getUint16(view, indexByte + 10);
+    const directoryDataLength = getUint32(view, indexByte + 12);
+    const directoryDataOffset = getUint32(view, indexByte + 16);
+    if (filesLength == MAX_16_BITS || directoryDataLength == MAX_32_BITS || directoryDataOffset == MAX_32_BITS) {
+      const locatorSignature = await readSignature(reader, view, anchoredOffset, offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, size, remoteProbeBudget);
+      return locatorSignature == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE ? CENTRAL_DIRECTORY_REACHABLE : CENTRAL_DIRECTORY_UNREACHABLE;
+    }
+    if (!filesLength && !directoryDataLength) {
+      return CENTRAL_DIRECTORY_PLAUSIBLE;
+    }
+    const directoryDiskNumber = getUint16(view, indexByte + 6);
+    for (const centralDirectoryOffset of [offset - directoryDataLength, getDiskOffset(reader, directoryDiskNumber) + directoryDataOffset]) {
+      if (await readSignature(reader, view, anchoredOffset, centralDirectoryOffset, size, remoteProbeBudget) == CENTRAL_FILE_HEADER_SIGNATURE) {
+        return CENTRAL_DIRECTORY_REACHABLE;
+      }
+    }
+    return CENTRAL_DIRECTORY_UNREACHABLE;
+  }
+  async function readSignature(reader, view, anchoredOffset, signatureOffset, size, remoteProbeBudget) {
+    if (signatureOffset < 0 || signatureOffset + 4 > size) {
+      return UNDEFINED_VALUE;
+    }
+    if (signatureOffset >= anchoredOffset) {
+      return getUint32(view, signatureOffset - anchoredOffset);
+    }
+    if (remoteProbeBudget.remaining > 0) {
+      remoteProbeBudget.remaining--;
+      const signatureArray = await readUint8Array(reader, signatureOffset, 4);
+      return getUint32(getDataView(signatureArray), 0);
+    }
+    return UNDEFINED_VALUE;
+  }
+  function validateLocalDirectory(zipEntry, localDirectory, rawLocalFilename, checkLocalFilename, warnings) {
+    const { rawFilename } = zipEntry;
+    const reject = !warnings;
+    const maskedLocalDirectory = zipEntry.decryptedDirectory && (localDirectory.rawBitFlag & BITFLAG_MASKED_LOCAL_HEADERS) == BITFLAG_MASKED_LOCAL_HEADERS;
+    if (checkLocalFilename && !maskedLocalDirectory && (rawLocalFilename.length != rawFilename.length || rawLocalFilename.some((byteValue, indexByte) => byteValue != rawFilename[indexByte]))) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME);
+    }
+    if ((localDirectory.rawBitFlag & BITFLAG_AMBIGUITY_MASK) != (zipEntry.rawBitFlag & BITFLAG_AMBIGUITY_MASK)) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG);
+    }
+    if (localDirectory.compressionMethod != zipEntry.compressionMethod) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD);
+    }
+    if (!localDirectory.bitFlag.dataDescriptor && !maskedLocalDirectory && (localDirectory.crc32 || localDirectory.compressedSize || localDirectory.uncompressedSize) && (localDirectory.crc32 != zipEntry.crc32 || localDirectory.compressedSize != zipEntry.compressedSize || localDirectory.uncompressedSize != zipEntry.uncompressedSize)) {
+      reportAmbiguity(reject, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES);
+    }
+  }
+  function validateDataDescriptor(zipEntry, localDirectory, warnings) {
+    const { dataDescriptor } = localDirectory;
+    const maskedLocalDirectory = zipEntry.decryptedDirectory && (localDirectory.rawBitFlag & BITFLAG_MASKED_LOCAL_HEADERS) == BITFLAG_MASKED_LOCAL_HEADERS;
+    if (dataDescriptor && !maskedLocalDirectory && (zipEntry.crc32 !== UNDEFINED_VALUE && dataDescriptor.crc32 != zipEntry.crc32 || dataDescriptor.compressedSize != zipEntry.compressedSize || dataDescriptor.uncompressedSize != zipEntry.uncompressedSize)) {
+      reportAmbiguity(!warnings, warnings, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES);
+    }
+  }
+  function reportAmbiguity(reject, warnings, reason) {
+    if (reject) {
+      throwAmbiguousArchive(reason);
+    } else {
+      addWarning(warnings, reason);
+    }
+  }
+  function throwAmbiguousArchive(reason) {
+    const error = new Error(ERR_AMBIGUOUS_ARCHIVE);
+    error.reason = reason;
+    throw error;
+  }
+  function getOptionValue(zipReader, options, name) {
+    return options[name] === UNDEFINED_VALUE ? zipReader.options[name] : options[name];
+  }
+  function getFunctionOptionValue(zipReader, options, name) {
+    return checkFunctionOption(getOptionValue(zipReader, options, name));
+  }
+  function getDate(timeRaw) {
+    const date = (timeRaw & 4294901760) >> 16, time = timeRaw & MAX_16_BITS;
+    const result = new Date(1980 + ((date & 65024) >> 9), ((date & 480) >> 5) - 1, date & 31, (time & 63488) >> 11, (time & 2016) >> 5, (time & 31) * 2, 0);
+    return result < MIN_DATE ? MIN_DATE : result;
+  }
+  function getDateNTFS(timeRaw) {
+    return new Date(Number(timeRaw / BigInt(1e4) - BigInt(116444736e5)));
+  }
+  function getUint8(view, offset) {
+    return view.getUint8(offset);
+  }
+  function getUint16(view, offset) {
+    return view.getUint16(offset, true);
+  }
+  function getUint32(view, offset) {
+    return view.getUint32(offset, true);
+  }
+  function getBigUint64(view, offset) {
+    const value = view.getBigUint64(offset, true);
+    if (value > MAX_SAFE_UINT64) {
+      throw new Error(ERR_UNSUPPORTED_UINT64);
+    }
+    return Number(value);
+  }
+  var ERR_BAD_FORMAT, ERR_EOCDR_NOT_FOUND, ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND, ERR_CENTRAL_DIRECTORY_NOT_FOUND, ERR_ENCRYPTED, ERR_UNSUPPORTED_ENCRYPTION, ERR_SPLIT_ZIP_FILE, ERR_ENTRY_DATA_OUT_OF_BOUNDS, ERR_AMBIGUOUS_ARCHIVE, ERR_ENCRYPTED_CENTRAL_DIRECTORY, ERR_UNSAFE_FILENAME, ERR_INVALID_STRICTNESS, ERR_INVALID_FILENAME_VALIDATION, ERR_INVALID_MAX_APPENDED_DATA_SIZE, ERR_UNSUPPORTED_UINT64, WARNING_UNSORTED_CENTRAL_DIRECTORY, WARNING_UNKNOWN_VERSION, WARNING_COMPRESSED_PATCHED_DATA, WARNING_MALFORMED_EXTRA_FIELD, WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA, WARNING_WRAPPED_ENTRIES_COUNT, WARNING_APPENDED_DATA, WARNING_PREPENDED_DATA, WARNING_PREPENDED_CENTRAL_DIRECTORY, WARNING_TRAILING_CENTRAL_DIRECTORY_DATA, WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET, WARNING_MISSING_ZIP64_EXTRA_FIELD, WARNING_DUPLICATE_FILENAME, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY, WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY, WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME, WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG, WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD, WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES, MAX_KNOWN_VERSION, DRIVE_LETTER_REGEXP, PARENT_DIRECTORY_REGEXP, CHARSET_UTF8, PROPERTY_NAME_UTF8_SUFFIX, CHARSET_CP437, BITFLAG_AMBIGUITY_MASK, VENDOR_VERSION_AE_1, ZIP64_PROPERTIES, ZIP64_EXTRACTION, MAX_SAFE_UINT64, MAX_END_OF_CENTRAL_DIR_PROBES, MAX_DEFLATE_EXPANSION_RATIO, CENTRAL_DIRECTORY_UNREACHABLE, CENTRAL_DIRECTORY_PLAUSIBLE, CENTRAL_DIRECTORY_REACHABLE, ZipReader, ZipReaderStream, ZipEntry;
+  var init_zip_reader = __esm({
+    "node_modules/@zip.js/zip.js/lib/core/zip-reader.js"() {
+      init_constants();
+      init_configuration();
+      init_codec_registry();
+      init_codec_pool();
+      init_io();
+      init_decode_text();
+      init_array();
+      init_warnings();
+      init_compatible_streams();
+      init_error();
+      init_crc32();
+      init_zip_entry();
+      init_options();
+      ERR_BAD_FORMAT = "File format is not recognized";
+      ERR_EOCDR_NOT_FOUND = "End of central directory not found";
+      ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND = "End of Zip64 central directory locator not found";
+      ERR_CENTRAL_DIRECTORY_NOT_FOUND = "Central directory header not found";
+      ERR_ENCRYPTED = "File contains encrypted entry";
+      ERR_UNSUPPORTED_ENCRYPTION = "Encryption method not supported";
+      ERR_SPLIT_ZIP_FILE = "Split zip file";
+      ERR_ENTRY_DATA_OUT_OF_BOUNDS = "Entry data out of bounds";
+      ERR_AMBIGUOUS_ARCHIVE = "Ambiguous archive";
+      ERR_ENCRYPTED_CENTRAL_DIRECTORY = "Encrypted central directory is not supported";
+      ERR_UNSAFE_FILENAME = "Unsafe filename";
+      ERR_INVALID_STRICTNESS = "Invalid strictness (must be 'strict', 'balanced' or 'tolerant')";
+      ERR_INVALID_FILENAME_VALIDATION = "Invalid filenameValidation (must be 'strict', 'balanced' or 'tolerant')";
+      ERR_INVALID_MAX_APPENDED_DATA_SIZE = "Invalid maxAppendedDataSize (must be a number greater than or equal to 0)";
+      ERR_UNSUPPORTED_UINT64 = "64-bit value exceeds Number.MAX_SAFE_INTEGER";
+      WARNING_UNSORTED_CENTRAL_DIRECTORY = "unsorted central directory";
+      WARNING_UNKNOWN_VERSION = "unknown version needed to extract";
+      WARNING_COMPRESSED_PATCHED_DATA = "compressed patched data";
+      WARNING_MALFORMED_EXTRA_FIELD = "malformed extra field";
+      WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA = "unknown zip64 extensible data";
+      WARNING_WRAPPED_ENTRIES_COUNT = "wrapped entries count";
+      WARNING_APPENDED_DATA = "appended data";
+      WARNING_PREPENDED_DATA = "prepended data";
+      WARNING_PREPENDED_CENTRAL_DIRECTORY = "prepended central directory";
+      WARNING_TRAILING_CENTRAL_DIRECTORY_DATA = "trailing central directory data";
+      WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET = "mismatched central directory offset";
+      WARNING_MISSING_ZIP64_EXTRA_FIELD = "missing zip64 extra field";
+      WARNING_DUPLICATE_FILENAME = "duplicate filename";
+      WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY = "mismatched zip64 end of central directory record";
+      WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY = "multiple end of central directory records";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_FILENAME = "mismatched local file header (filename)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_BIT_FLAG = "mismatched local file header (general purpose bit flag)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_COMPRESSION_METHOD = "mismatched local file header (compression method)";
+      WARNING_MISMATCHED_LOCAL_FILE_HEADER_CRC32_OR_SIZES = "mismatched local file header (crc32 or sizes)";
+      MAX_KNOWN_VERSION = 63;
+      DRIVE_LETTER_REGEXP = /^[a-zA-Z]:/;
+      PARENT_DIRECTORY_REGEXP = /(^|[\\/])\.\.([\\/]|$)/;
+      CHARSET_UTF8 = "utf-8";
+      PROPERTY_NAME_UTF8_SUFFIX = "UTF8";
+      CHARSET_CP437 = "cp437";
+      BITFLAG_AMBIGUITY_MASK = BITFLAG_ENCRYPTED | BITFLAG_DATA_DESCRIPTOR | BITFLAG_STRONG_ENCRYPTION | BITFLAG_LANG_ENCODING_FLAG;
+      VENDOR_VERSION_AE_1 = 1;
+      ZIP64_PROPERTIES = [
+        [PROPERTY_NAME_UNCOMPRESSED_SIZE, MAX_32_BITS],
+        [PROPERTY_NAME_COMPRESSED_SIZE, MAX_32_BITS],
+        [PROPERTY_NAME_OFFSET, MAX_32_BITS],
+        [PROPERTY_NAME_DISK_NUMBER_START, MAX_16_BITS]
+      ];
+      ZIP64_EXTRACTION = {
+        [MAX_16_BITS]: {
+          getValue: getUint32,
+          bytes: 4
+        },
+        [MAX_32_BITS]: {
+          getValue: getBigUint64,
+          bytes: 8
+        }
+      };
+      MAX_SAFE_UINT64 = BigInt(Number.MAX_SAFE_INTEGER);
+      MAX_END_OF_CENTRAL_DIR_PROBES = 64;
+      MAX_DEFLATE_EXPANSION_RATIO = 1032;
+      CENTRAL_DIRECTORY_UNREACHABLE = 0;
+      CENTRAL_DIRECTORY_PLAUSIBLE = 1;
+      CENTRAL_DIRECTORY_REACHABLE = 2;
+      ZipReader = class {
+        constructor(reader, options = {}) {
+          Object.assign(this, {
+            reader: new GenericReader(reader),
+            options: options || {},
+            readRanges: { indexes: /* @__PURE__ */ new Set(), sortedRanges: [], pendingRanges: [] },
+            entriesMissingZip64ExtraField: /* @__PURE__ */ new WeakSet()
+          });
+        }
+        async *getEntriesGenerator(options = {}) {
+          const zipReader = this;
+          let { reader } = zipReader;
+          await initStream(reader);
+          if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+            reader = new BlobReader(await streamToBlob(reader.readable));
+            await initStream(reader);
+          }
+          if (reader.size < END_OF_CENTRAL_DIR_LENGTH) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          const warnings = zipReader.warnings = [];
+          const strictness = getStrictness(options, zipReader.options);
+          const checkAmbiguity = strictness == STRICTNESS_STRICT;
+          const rejectAmbiguousEndOfDirectory = strictness != STRICTNESS_TOLERANT;
+          const maxAppendedDataSize = getMaxAppendedDataSize(getOptionValue(zipReader, options, OPTION_MAX_APPENDED_DATA_SIZE), strictness);
+          const filenameValidation = getFilenameValidation(getOptionValue(zipReader, options, OPTION_FILENAME_VALIDATION), strictness);
+          const normalizeFilename = getOptionValue(zipReader, options, OPTION_NORMALIZE_FILENAME);
+          const { endOfDirectoryInfo, endOfDirectoryReachingEndCount } = await findEndOfCentralDirectory(reader, rejectAmbiguousEndOfDirectory, maxAppendedDataSize);
+          if (!endOfDirectoryInfo) {
+            if (await startsWithSplitZipSignature(reader)) {
+              throw new Error(ERR_SPLIT_ZIP_FILE);
+            } else {
+              throw new Error(ERR_EOCDR_NOT_FOUND);
+            }
+          }
+          if (rejectAmbiguousEndOfDirectory && endOfDirectoryReachingEndCount > 1) {
+            throwAmbiguousArchive(WARNING_MULTIPLE_END_OF_CENTRAL_DIRECTORY);
+          }
+          const endOfDirectoryView = getDataView(endOfDirectoryInfo);
+          let directoryDataLength = getUint32(endOfDirectoryView, 12);
+          let directoryDataOffset = getUint32(endOfDirectoryView, 16);
+          const commentOffset = endOfDirectoryInfo.offset;
+          const commentLength = getUint16(endOfDirectoryView, 20);
+          const appendedDataOffset = commentOffset + END_OF_CENTRAL_DIR_LENGTH + commentLength;
+          const appendedDataLength = reader.size - appendedDataOffset;
+          if (appendedDataLength > maxAppendedDataSize) {
+            throwAmbiguousArchive(WARNING_APPENDED_DATA);
+          }
+          if (appendedDataLength > 0) {
+            addWarning(warnings, WARNING_APPENDED_DATA);
+          }
+          let lastDiskNumber = getUint16(endOfDirectoryView, 4);
+          const expectedLastDiskNumber = reader.lastDiskNumber || 0;
+          let diskNumber = getUint16(endOfDirectoryView, 6);
+          let filesLength = getUint16(endOfDirectoryView, 10);
+          let prependedDataLength = 0;
+          let prependedCentralDirectory;
+          let startOffset;
+          let zip64EndOfDirectory;
+          let zip64EndOfDirectoryVersion2;
+          let zip64EndOfDirectoryLength = ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+          let directoryEncryptionInfo;
+          const requiresZip64 = directoryDataOffset == MAX_32_BITS || directoryDataLength == MAX_32_BITS || filesLength == MAX_16_BITS || diskNumber == MAX_16_BITS;
+          if (directoryDataOffset != MAX_32_BITS && diskNumber != MAX_16_BITS) {
+            directoryDataOffset += getDiskOffset(reader, diskNumber);
+          }
+          if (requiresZip64) {
+            const endOfDirectoryLocatorArray = endOfDirectoryInfo.offset >= ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH ? await readUint8Array(reader, endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH, ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH) : EMPTY_UINT8_ARRAY;
+            const endOfDirectoryLocatorView = getDataView(endOfDirectoryLocatorArray);
+            if (endOfDirectoryLocatorArray.length == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH && getUint32(endOfDirectoryLocatorView, 0) == ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE) {
+              directoryDataOffset = getDiskOffset(reader, getUint32(endOfDirectoryLocatorView, 4)) + getBigUint64(endOfDirectoryLocatorView, 8);
+              let endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH);
+              let endOfDirectoryView2 = getDataView(endOfDirectoryArray);
+              if (endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) {
+                const locatorOffset = endOfDirectoryInfo.offset - ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH;
+                let expectedDirectoryDataOffset = locatorOffset - ZIP64_END_OF_CENTRAL_DIR_LENGTH;
+                if (!await startsWithSignature(reader, expectedDirectoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_SIGNATURE)) {
+                  expectedDirectoryDataOffset = await findZip64EndOfDirectoryOffset(reader, locatorOffset);
+                }
+                if (expectedDirectoryDataOffset !== UNDEFINED_VALUE && expectedDirectoryDataOffset >= 0 && directoryDataOffset != expectedDirectoryDataOffset) {
+                  const originalDirectoryDataOffset = directoryDataOffset;
+                  directoryDataOffset = expectedDirectoryDataOffset;
+                  if (directoryDataOffset > originalDirectoryDataOffset) {
+                    prependedDataLength = directoryDataOffset - originalDirectoryDataOffset;
+                  }
+                  endOfDirectoryArray = await readUint8Array(reader, directoryDataOffset, ZIP64_END_OF_CENTRAL_DIR_LENGTH);
+                  endOfDirectoryView2 = getDataView(endOfDirectoryArray);
+                }
+              }
+              if (endOfDirectoryArray.length < ZIP64_END_OF_CENTRAL_DIR_LENGTH || getUint32(endOfDirectoryView2, 0) != ZIP64_END_OF_CENTRAL_DIR_SIGNATURE) {
+                throw new Error(ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND);
+              }
+              zip64EndOfDirectory = true;
+              zip64EndOfDirectoryVersion2 = getBigUint64(endOfDirectoryView2, 4) > ZIP64_END_OF_CENTRAL_DIR_LENGTH - 12;
+              if (zip64EndOfDirectoryVersion2) {
+                const extensibleDataLength = Math.min(
+                  getBigUint64(endOfDirectoryView2, 4) - (ZIP64_END_OF_CENTRAL_DIR_LENGTH - 12),
+                  reader.size - directoryDataOffset - ZIP64_END_OF_CENTRAL_DIR_LENGTH
+                );
+                if (extensibleDataLength > 0) {
+                  zip64EndOfDirectoryLength += extensibleDataLength;
+                  const rawExtensibleData = await readUint8Array(reader, directoryDataOffset + ZIP64_END_OF_CENTRAL_DIR_LENGTH, extensibleDataLength);
+                  directoryEncryptionInfo = getDirectoryEncryptionInfo(rawExtensibleData);
+                }
+              }
+              if (lastDiskNumber == MAX_16_BITS) {
+                lastDiskNumber = getUint32(endOfDirectoryView2, 16);
+              } else if (lastDiskNumber != getUint32(endOfDirectoryView2, 16)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (diskNumber == MAX_16_BITS) {
+                diskNumber = getUint32(endOfDirectoryView2, 20);
+              } else if (diskNumber != getUint32(endOfDirectoryView2, 20)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (filesLength == MAX_16_BITS) {
+                filesLength = getBigUint64(endOfDirectoryView2, 32);
+              } else if (filesLength != getBigUint64(endOfDirectoryView2, 32)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              if (directoryDataLength == MAX_32_BITS) {
+                directoryDataLength = getBigUint64(endOfDirectoryView2, 40);
+              } else if (directoryDataLength != getBigUint64(endOfDirectoryView2, 40)) {
+                reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_ZIP64_END_OF_CENTRAL_DIRECTORY);
+              }
+              directoryDataOffset = getDiskOffset(reader, diskNumber) + getBigUint64(endOfDirectoryView2, 48) + prependedDataLength;
+            } else if (directoryDataOffset == MAX_32_BITS || directoryDataLength == MAX_32_BITS || diskNumber == MAX_16_BITS) {
+              throw new Error(ERR_EOCDR_LOCATOR_ZIP64_NOT_FOUND);
+            }
+          }
+          let declaredDirectoryDataLength = directoryDataLength;
+          const centralDirectoryEndOffset = endOfDirectoryInfo.offset - (zip64EndOfDirectory ? zip64EndOfDirectoryLength + ZIP64_END_OF_CENTRAL_DIR_LOCATOR_LENGTH : 0);
+          if (expectedLastDiskNumber != lastDiskNumber) {
+            throw new Error(ERR_SPLIT_ZIP_FILE);
+          }
+          if (directoryDataOffset < 0) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          let offset = 0;
+          let directoryArray = directoryDataOffset < reader.size ? await readUint8Array(reader, directoryDataOffset, directoryDataLength) : EMPTY_UINT8_ARRAY;
+          let directoryView = getDataView(directoryArray);
+          if (directoryDataLength) {
+            let expectedDirectoryDataOffset = centralDirectoryEndOffset - directoryDataLength;
+            if (directoryDataOffset != expectedDirectoryDataOffset && diskNumber == lastDiskNumber) {
+              const storedPointsAtDirectory = directoryArray.length >= 4 && (getUint32(directoryView, offset) == CENTRAL_FILE_HEADER_SIGNATURE || Boolean(directoryEncryptionInfo && directoryEncryptionInfo.compressedSize) || detectEncryptedCentralDirectory(directoryView));
+              if (!storedPointsAtDirectory && expectedDirectoryDataOffset < 0) {
+                throw new Error(ERR_BAD_FORMAT);
+              }
+              let reconcile = !storedPointsAtDirectory;
+              if (expectedDirectoryDataOffset >= 0 && expectedDirectoryDataOffset + 4 <= reader.size) {
+                let expectedPointsAtDirectory = await pointsAtDirectory(reader, expectedDirectoryDataOffset);
+                if (!expectedPointsAtDirectory) {
+                  const signatureRecordOffset = await findDigitalSignatureRecordOffset(reader, centralDirectoryEndOffset);
+                  const signedDirectoryDataOffset = signatureRecordOffset - directoryDataLength;
+                  if (signatureRecordOffset !== UNDEFINED_VALUE && signedDirectoryDataOffset >= 0 && await pointsAtDirectory(reader, signedDirectoryDataOffset)) {
+                    expectedDirectoryDataOffset = signedDirectoryDataOffset;
+                    expectedPointsAtDirectory = true;
+                  }
+                }
+                if (storedPointsAtDirectory) {
+                  reconcile = expectedPointsAtDirectory;
+                }
+              }
+              if (reconcile && expectedDirectoryDataOffset != directoryDataOffset) {
+                const originalDirectoryDataOffset = directoryDataOffset;
+                directoryDataOffset = expectedDirectoryDataOffset;
+                directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength);
+                directoryView = getDataView(directoryArray);
+                const offsetDelta = directoryDataOffset - originalDirectoryDataOffset;
+                const { localHeaderFound, shiftedLocalHeaderFound } = await probeLocalHeaders(reader, directoryArray, directoryView, offsetDelta);
+                if (offsetDelta > 0 && !(localHeaderFound && !shiftedLocalHeaderFound)) {
+                  prependedDataLength += offsetDelta;
+                  prependedCentralDirectory = storedPointsAtDirectory;
+                } else {
+                  reportAmbiguity(checkAmbiguity, warnings, WARNING_MISMATCHED_CENTRAL_DIRECTORY_OFFSET);
+                  if (offsetDelta < 0 && !localHeaderFound && shiftedLocalHeaderFound) {
+                    prependedDataLength += offsetDelta;
+                  }
+                }
+              }
+            }
+            if (directoryArray.length < 4) {
+              throw new Error(ERR_BAD_FORMAT);
+            }
+          } else if (!filesLength && directoryDataOffset < centralDirectoryEndOffset && diskNumber == lastDiskNumber) {
+            prependedDataLength += centralDirectoryEndOffset - directoryDataOffset;
+            directoryDataOffset = centralDirectoryEndOffset;
+          }
+          const expectedDirectoryDataLength = centralDirectoryEndOffset - directoryDataOffset;
+          if (directoryDataLength != expectedDirectoryDataLength && expectedDirectoryDataLength >= 0 && diskNumber == lastDiskNumber) {
+            directoryDataLength = expectedDirectoryDataLength;
+            directoryArray = await readUint8Array(reader, directoryDataOffset, directoryDataLength);
+            directoryView = getDataView(directoryArray);
+          }
+          if (directoryDataOffset < 0 || directoryDataOffset >= reader.size) {
+            throw new Error(ERR_BAD_FORMAT);
+          }
+          zipReader.directoryOffset = directoryDataOffset;
+          zipReader.directoryLength = declaredDirectoryDataLength;
+          const decryptCentralDirectory = getFunctionOptionValue(zipReader, options, OPTION_DECRYPT_CENTRAL_DIRECTORY);
+          let decryptedDirectory, dataAfterEncryptedDirectory;
+          if (decryptCentralDirectory && filesLength && directoryArray.length >= 4 && getUint32(directoryView, 0) != CENTRAL_FILE_HEADER_SIGNATURE && (zip64EndOfDirectoryVersion2 || detectEncryptedCentralDirectory(directoryView))) {
+            const encryptedDirectoryDataLength = getEncryptedDirectoryDataLength(directoryEncryptionInfo, declaredDirectoryDataLength, directoryArray.length);
+            dataAfterEncryptedDirectory = directoryArray.subarray(encryptedDirectoryDataLength);
+            directoryArray = await decryptCentralDirectory(directoryArray.subarray(0, encryptedDirectoryDataLength), directoryEncryptionInfo);
+            directoryView = getDataView(directoryArray);
+            declaredDirectoryDataLength = directoryArray.length;
+            decryptedDirectory = true;
+          }
+          if (directoryEncryptionInfo && !decryptedDirectory && (directoryArray.length < 4 || getUint32(directoryView, 0) == CENTRAL_FILE_HEADER_SIGNATURE)) {
+            addWarning(warnings, WARNING_UNKNOWN_ZIP64_EXTENSIBLE_DATA);
+          }
+          startOffset = directoryDataOffset;
+          const filenameEncoding = getOptionValue(zipReader, options, OPTION_FILENAME_ENCODING);
+          const commentEncoding = getOptionValue(zipReader, options, OPTION_COMMENT_ENCODING);
+          const filenames = /* @__PURE__ */ new Set();
+          let duplicateFilename;
+          let previousEntryPosition = -Infinity;
+          const recoverWrappedFilesLength = !checkAmbiguity && !zip64EndOfDirectory;
+          if (!filesLength && recoverWrappedFilesLength) {
+            filesLength = getWrappedFilesLength(directoryView, directoryArray, offset);
+            if (filesLength) {
+              addWarning(warnings, WARNING_WRAPPED_ENTRIES_COUNT);
+            }
+          }
+          const entryOptions = Object.assign({}, zipReader.options, options, { [OPTION_STRICTNESS]: strictness });
+          delete entryOptions[OPTION_CHECK_AMBIGUITY];
+          for (let indexFile = 0; indexFile < filesLength; indexFile++) {
+            const fileEntry = new ZipEntry(reader, entryOptions);
+            if (offset + CENTRAL_FILE_HEADER_LENGTH > directoryArray.length || getUint32(directoryView, offset) != CENTRAL_FILE_HEADER_SIGNATURE) {
+              if (indexFile == 0 && !decryptedDirectory && (zip64EndOfDirectoryVersion2 || detectEncryptedCentralDirectory(directoryView))) {
+                throw new Error(ERR_ENCRYPTED_CENTRAL_DIRECTORY);
+              }
+              throw new Error(ERR_CENTRAL_DIRECTORY_NOT_FOUND);
+            }
+            readCommonHeader(fileEntry, directoryView, offset + 6);
+            const languageEncodingFlag = Boolean(fileEntry.bitFlag.languageEncodingFlag);
+            const filenameOffset = offset + CENTRAL_FILE_HEADER_LENGTH;
+            const extraFieldOffset = filenameOffset + fileEntry.filenameLength;
+            const commentOffset2 = extraFieldOffset + fileEntry.extraFieldLength;
+            const versionMadeBy = getUint16(directoryView, offset + 4);
+            const msDosCompatible = versionMadeBy >> 8 == 0;
+            const unixCompatible = versionMadeBy >> 8 == 3;
+            const commentLength2 = getUint16(directoryView, offset + 32);
+            const endOffset = commentOffset2 + commentLength2;
+            const rawEntryData = new Uint8Array(directoryArray.subarray(filenameOffset, endOffset));
+            const rawFilename = rawEntryData.subarray(0, fileEntry.filenameLength);
+            const rawComment = rawEntryData.subarray(fileEntry.filenameLength + fileEntry.extraFieldLength);
+            const filenameUTF8 = languageEncodingFlag || !filenameEncoding && isUTF8Text(rawFilename);
+            const commentUTF8 = languageEncodingFlag || !commentEncoding && isUTF8Text(rawComment);
+            const externalFileAttributes = getUint32(directoryView, offset + 38);
+            const msdosAttributesRaw = externalFileAttributes & MAX_8_BITS;
+            const msdosAttributes = {
+              readOnly: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_READONLY_MASK),
+              hidden: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_HIDDEN_MASK),
+              system: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_SYSTEM_MASK),
+              directory: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_DIR_MASK),
+              archive: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_ARCHIVE_MASK)
+            };
+            const offsetFileEntry = getUint32(directoryView, offset + 42);
+            const decode3 = getFunctionOptionValue(zipReader, options, OPTION_DECODE_TEXT) || decodeText;
+            const rawFilenameEncoding = filenameUTF8 ? CHARSET_UTF8 : filenameEncoding || CHARSET_CP437;
+            const rawCommentEncoding = commentUTF8 ? CHARSET_UTF8 : commentEncoding || CHARSET_CP437;
+            let filename = decode3(rawFilename, rawFilenameEncoding, TEXT_TYPE_FILENAME);
+            if (filename === UNDEFINED_VALUE) {
+              filename = decodeText(rawFilename, rawFilenameEncoding);
+            }
+            let comment = decode3(rawComment, rawCommentEncoding, TEXT_TYPE_COMMENT);
+            if (comment === UNDEFINED_VALUE) {
+              comment = decodeText(rawComment, rawCommentEncoding);
+            }
+            Object.assign(fileEntry, {
+              index: indexFile,
+              decryptedDirectory,
+              versionMadeBy,
+              msDosCompatible,
+              zip64: false,
+              compressedSize: 0,
+              uncompressedSize: 0,
+              commentLength: commentLength2,
+              offset: offsetFileEntry,
+              diskNumberStart: getUint16(directoryView, offset + 34),
+              internalFileAttributes: getUint16(directoryView, offset + 36),
+              externalFileAttributes,
+              msdosAttributesRaw,
+              msdosAttributes,
+              rawFilename,
+              filenameUTF8,
+              commentUTF8,
+              rawExtraField: rawEntryData.subarray(fileEntry.filenameLength, fileEntry.filenameLength + fileEntry.extraFieldLength),
+              rawComment,
+              filename,
+              comment
+            });
+            let malformedExtraField;
+            try {
+              malformedExtraField = readCommonFooter(fileEntry, fileEntry, directoryView, offset + 6);
+            } catch (error) {
+              if (checkAmbiguity || error.message != ERR_EXTRAFIELD_ZIP64_NOT_FOUND) {
+                throw error;
+              }
+              fileEntry.zip64ExtraFieldMissing = true;
+              addWarning(warnings, WARNING_MISSING_ZIP64_EXTRA_FIELD, fileEntry.filename);
+            }
+            filename = fileEntry.filename;
+            if (normalizeFilename) {
+              const normalizedFilename = normalizeFilename(filename);
+              if (normalizedFilename !== UNDEFINED_VALUE) {
+                filename = fileEntry.filename = normalizedFilename;
+              }
+            }
+            if (isUnsafeFilename(filename, filenameValidation)) {
+              const error = new Error(ERR_UNSAFE_FILENAME);
+              error.filename = filename;
+              throw error;
+            }
+            if (malformedExtraField) {
+              addWarning(warnings, WARNING_MALFORMED_EXTRA_FIELD, filename);
+            }
+            if (fileEntry.zip64ExtraFieldMissing && fileEntry.offset == MAX_32_BITS) {
+              startOffset = 0;
+            } else {
+              fileEntry.offset += prependedDataLength;
+              const entryPosition = getDiskOffset(reader, fileEntry.diskNumberStart) + fileEntry.offset;
+              startOffset = Math.min(entryPosition, startOffset);
+              if (entryPosition < previousEntryPosition) {
+                addWarning(warnings, WARNING_UNSORTED_CENTRAL_DIRECTORY, filename);
+              }
+              previousEntryPosition = entryPosition;
+            }
+            if ((fileEntry.version & MAX_8_BITS) > MAX_KNOWN_VERSION) {
+              addWarning(warnings, WARNING_UNKNOWN_VERSION, filename);
+            }
+            if ((fileEntry.rawBitFlag & BITFLAG_COMPRESSED_PATCHED_DATA) == BITFLAG_COMPRESSED_PATCHED_DATA) {
+              addWarning(warnings, WARNING_COMPRESSED_PATCHED_DATA, filename);
+            }
+            if (filenames.has(fileEntry.filename)) {
+              duplicateFilename = true;
+            }
+            filenames.add(fileEntry.filename);
+            const unixExternalUpper = fileEntry.externalFileAttributes >> 16 & MAX_16_BITS;
+            if (fileEntry.unixMode === UNDEFINED_VALUE && (unixExternalUpper & (FILE_ATTR_UNIX_DEFAULT_MASK | FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_TYPE_DIR)) != 0) {
+              fileEntry.unixMode = unixExternalUpper;
+            }
+            const setuid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETUID_MASK);
+            const setgid = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_SETGID_MASK);
+            const sticky = Boolean(fileEntry.unixMode & FILE_ATTR_UNIX_STICKY_MASK);
+            const unixType = fileEntry.unixMode === UNDEFINED_VALUE ? unixExternalUpper : fileEntry.unixMode;
+            const symlink = (unixType & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_SYMLINK;
+            const modeIsDir = fileEntry.unixMode !== UNDEFINED_VALUE && (fileEntry.unixMode & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
+            const upperIsDir = (unixExternalUpper & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_DIR;
+            const directory = modeIsDir || upperIsDir || msDosCompatible && msdosAttributes.directory || fileEntry.filename.endsWith(DIRECTORY_SIGNATURE);
+            const executable = !symlink && !directory && (fileEntry.unixMode !== UNDEFINED_VALUE ? (fileEntry.unixMode & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0 : unixCompatible && (unixExternalUpper & FILE_ATTR_UNIX_EXECUTABLE_MASK) != 0);
+            Object.assign(fileEntry, {
+              setuid,
+              setgid,
+              sticky,
+              symlink,
+              unixExternalUpper,
+              executable,
+              directory,
+              zipCrypto: fileEntry.encrypted && !fileEntry.extraFieldAES
+            });
+            const entry = new Entry(fileEntry);
+            if (fileEntry.zip64ExtraFieldMissing) {
+              zipReader.entriesMissingZip64ExtraField.add(entry);
+            }
+            entry.getData = (writer, options2) => fileEntry.getData(writer, entry, zipReader, options2);
+            entry.arrayBuffer = async (options2) => {
+              const writer = new TransformStream();
+              const arrayBufferPromise = streamToBlob(writer.readable).then((blob) => blob.arrayBuffer());
+              arrayBufferPromise.catch(() => {
+              });
+              await fileEntry.getData(
+                writer,
+                entry,
+                zipReader,
+                Object.assign({}, options2, { preventClose: false })
+              );
+              return arrayBufferPromise;
+            };
+            offset = endOffset;
+            if (indexFile == filesLength - 1 && recoverWrappedFilesLength) {
+              const wrappedFilesLength = getWrappedFilesLength(directoryView, directoryArray, offset);
+              if (wrappedFilesLength) {
+                filesLength += wrappedFilesLength;
+                addWarning(warnings, WARNING_WRAPPED_ENTRIES_COUNT);
+              }
+            }
+            const { onprogress } = options;
+            if (onprogress) {
+              try {
+                await onprogress(indexFile + 1, filesLength, new Entry(fileEntry));
+              } catch {
+              }
+            }
+            yield entry;
+          }
+          let offsetAfterSignature = offset;
+          let digitalSignature = readDigitalSignature(directoryArray.subarray(offset)) || (decryptedDirectory ? readDigitalSignature(dataAfterEncryptedDirectory) : UNDEFINED_VALUE);
+          if (!digitalSignature && !decryptedDirectory) {
+            const signatureRecordOffset = directoryDataOffset + offset;
+            const signatureRecordLength = Math.min(centralDirectoryEndOffset - signatureRecordOffset, 6 + MAX_16_BITS);
+            if (signatureRecordLength >= 6) {
+              digitalSignature = readDigitalSignature(await readUint8Array(reader, signatureRecordOffset, signatureRecordLength));
+            }
+          }
+          if (digitalSignature) {
+            zipReader.digitalSignature = digitalSignature;
+            offsetAfterSignature = offset + 6 + digitalSignature.length;
+          }
+          if (offset != declaredDirectoryDataLength && offsetAfterSignature != declaredDirectoryDataLength || !decryptedDirectory && offset != directoryDataLength && offsetAfterSignature != directoryDataLength) {
+            reportAmbiguity(checkAmbiguity, warnings, WARNING_TRAILING_CENTRAL_DIRECTORY_DATA);
+          }
+          if (duplicateFilename) {
+            reportAmbiguity(checkAmbiguity, warnings, WARNING_DUPLICATE_FILENAME);
+          }
+          const extractPrependedData = getOptionValue(zipReader, options, OPTION_EXTRACT_PREPENDED_DATA);
+          const extractAppendedData = getOptionValue(zipReader, options, OPTION_EXTRACT_APPENDED_DATA);
+          const splitZipSignatureLength = (checkAmbiguity || extractPrependedData) && filesLength && startOffset == SPLIT_ZIP_FILE_SIGNATURE_LENGTH && await startsWithSplitZipMarker(reader) ? SPLIT_ZIP_FILE_SIGNATURE_LENGTH : 0;
+          if (checkAmbiguity && (prependedDataLength > 0 || filesLength && startOffset > splitZipSignatureLength)) {
+            throwAmbiguousArchive(WARNING_PREPENDED_DATA);
+          }
+          if (prependedDataLength > 0 || filesLength && startOffset > SPLIT_ZIP_FILE_SIGNATURE_LENGTH) {
+            addWarning(warnings, WARNING_PREPENDED_DATA);
+          }
+          if (prependedCentralDirectory) {
+            addWarning(warnings, WARNING_PREPENDED_CENTRAL_DIRECTORY);
+          }
+          if (extractPrependedData) {
+            zipReader.prependedData = startOffset > splitZipSignatureLength ? await readUint8Array(reader, splitZipSignatureLength, startOffset - splitZipSignatureLength) : EMPTY_UINT8_ARRAY;
+          }
+          zipReader.comment = commentLength ? await readUint8Array(reader, commentOffset + END_OF_CENTRAL_DIR_LENGTH, commentLength) : EMPTY_UINT8_ARRAY;
+          if (extractAppendedData) {
+            zipReader.appendedData = appendedDataOffset < reader.size ? await readUint8Array(reader, appendedDataOffset, reader.size - appendedDataOffset) : EMPTY_UINT8_ARRAY;
+          }
+          return true;
+        }
+        async getEntries(options = {}) {
+          const entries = [];
+          for await (const entry of this.getEntriesGenerator(options)) {
+            entries.push(entry);
+          }
+          return entries;
+        }
+        async close() {
+          const { reader } = this;
+          if (!reader.readUint8Array && reader.readable && !reader.readable.locked) {
+            await reader.readable.cancel();
+          }
+        }
+        [SYMBOL_ASYNC_DISPOSE]() {
+          return this.close();
+        }
+      };
+      ZipReaderStream = class {
+        constructor(options = {}) {
+          let sourceController;
+          const { readable, writable } = new TransformStream({
+            start(controller) {
+              sourceController = controller;
+            }
+          });
+          const zipReader = new ZipReader(readable, options);
+          const gen = zipReader.getEntriesGenerator();
+          const pendingEntries2 = /* @__PURE__ */ new Set();
+          this.readable = new ReadableStream({
+            async pull(controller) {
+              const { done, value } = await gen.next();
+              if (done)
+                return controller.close();
+              const entryStream = createEntryStream(value, pendingEntries2);
+              const chunk = {
+                ...value,
+                readable: entryStream.readable
+              };
+              delete chunk.getData;
+              Object.defineProperties(chunk, {
+                localDirectory: {
+                  get: () => value.localDirectory,
+                  enumerable: true
+                },
+                warnings: {
+                  get: () => value.warnings,
+                  enumerable: true
+                }
+              });
+              controller.enqueue(chunk);
+            },
+            async cancel(reason) {
+              const entryStreams = Array.from(pendingEntries2);
+              pendingEntries2.clear();
+              sourceController.error(reason);
+              await Promise.allSettled(entryStreams.map((entryStream) => entryStream.cancel(reason)));
+              await Promise.allSettled([gen.return(), zipReader.close()]);
+            }
+          });
+          this.writable = writable;
+        }
+      };
+      ZipEntry = class {
+        constructor(reader, options) {
+          Object.assign(this, {
+            reader,
+            options
+          });
+        }
+        async getData(writer, fileEntry, zipReader, options = {}) {
+          const zipEntry = this;
+          const { readRanges, directoryOffset } = zipReader;
+          if (zipEntry.zip64ExtraFieldMissing) {
+            throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+          }
+          const config2 = getConfiguration();
+          const {
+            reader,
+            index,
+            offset,
+            diskNumberStart,
+            extraFieldAES,
+            extraFieldZip64,
+            compressionMethod,
+            bitFlag,
+            rawBitFlag,
+            crc32,
+            rawLastModDate,
+            uncompressedSize,
+            compressedSize
+          } = zipEntry;
+          const {
+            dataDescriptor
+          } = bitFlag;
+          const localDirectory = fileEntry.localDirectory = {};
+          const warnings = fileEntry.warnings = [];
+          const localHeaderOffset = getDiskOffset(reader, diskNumberStart) + offset;
+          const dataArray = await readUint8Array(reader, localHeaderOffset, HEADER_SIZE);
+          const dataView = getDataView(dataArray);
+          let password = getOptionValue(zipEntry, options, OPTION_PASSWORD);
+          let rawPassword = getOptionValue(zipEntry, options, OPTION_RAW_PASSWORD);
+          const passThrough = checkPassThroughOption(getOptionValue(zipEntry, options, OPTION_PASS_THROUGH));
+          const passThroughCompression = Boolean(passThrough);
+          const passThroughEncryption = passThrough === true;
+          checkPasswordOption(password, rawPassword);
+          password = password && password.length ? password : UNDEFINED_VALUE;
+          rawPassword = rawPassword && rawPassword.length ? rawPassword : UNDEFINED_VALUE;
+          if (extraFieldAES) {
+            if (extraFieldAES.originalCompressionMethod != COMPRESSION_METHOD_AES) {
+              throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+            }
+          }
+          if (dataArray.length < HEADER_SIZE || getUint32(dataView, 0) != LOCAL_FILE_HEADER_SIGNATURE) {
+            throw new Error(ERR_LOCAL_FILE_HEADER_NOT_FOUND);
+          }
+          readCommonHeader(localDirectory, dataView, 4);
+          const {
+            extraFieldLength,
+            filenameLength
+          } = localDirectory;
+          const dataOffset = localDirectory.dataOffset = localHeaderOffset + HEADER_SIZE + filenameLength + extraFieldLength;
+          const checkLocalDirectoryOption = getOptionValue(zipEntry, options, OPTION_CHECK_LOCAL_DIRECTORY);
+          const entryStrictness = getStrictness(options, zipEntry.options);
+          const checkLocalDirectory = getCheckLocalDirectory(checkLocalDirectoryOption, entryStrictness);
+          const checkLocalFilenameOption = getOptionValue(zipEntry, options, OPTION_CHECK_LOCAL_FILENAME);
+          const checkLocalFilename = getCheckLocalFilename(
+            checkLocalFilenameOption === UNDEFINED_VALUE ? checkLocalDirectoryOption : checkLocalFilenameOption,
+            entryStrictness
+          );
+          let rawLocalFilename = EMPTY_UINT8_ARRAY;
+          if (checkLocalFilename && (filenameLength || extraFieldLength)) {
+            const trailingDataArray = await readUint8Array(reader, localHeaderOffset + HEADER_SIZE, filenameLength + extraFieldLength);
+            rawLocalFilename = trailingDataArray.subarray(0, filenameLength);
+            localDirectory.rawExtraField = trailingDataArray.subarray(filenameLength);
+          } else {
+            localDirectory.rawExtraField = extraFieldLength ? await readUint8Array(reader, localHeaderOffset + HEADER_SIZE + filenameLength, extraFieldLength) : EMPTY_UINT8_ARRAY;
+          }
+          if (checkLocalFilename) {
+            localDirectory.rawFilename = rawLocalFilename;
+          }
+          if (readCommonFooter(zipEntry, localDirectory, dataView, 4, true)) {
+            addWarning(warnings, WARNING_MALFORMED_EXTRA_FIELD);
+          }
+          validateLocalDirectory(zipEntry, localDirectory, rawLocalFilename, checkLocalFilename, checkLocalDirectory ? UNDEFINED_VALUE : warnings);
+          const { lastAccessDate, creationDate, uid, gid } = localDirectory;
+          if (lastAccessDate && fileEntry.lastAccessDate === UNDEFINED_VALUE) {
+            fileEntry.lastAccessDate = lastAccessDate;
+          }
+          if (creationDate && fileEntry.creationDate === UNDEFINED_VALUE) {
+            fileEntry.creationDate = creationDate;
+          }
+          if (uid !== UNDEFINED_VALUE && fileEntry.uid === UNDEFINED_VALUE) {
+            fileEntry.uid = uid;
+          }
+          if (gid !== UNDEFINED_VALUE && fileEntry.gid === UNDEFINED_VALUE) {
+            fileEntry.gid = gid;
+          }
+          const checkPasswordOnly = getOptionValue(zipEntry, options, OPTION_CHECK_PASSWORD_ONLY);
+          const encrypted = zipEntry.encrypted && (!passThroughEncryption || checkPasswordOnly);
+          const zipCrypto = encrypted && !extraFieldAES;
+          if (!passThroughEncryption) {
+            fileEntry.zipCrypto = zipCrypto;
+          }
+          if (encrypted && (zipEntry.rawBitFlag & BITFLAG_STRONG_ENCRYPTION) == BITFLAG_STRONG_ENCRYPTION) {
+            throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
+          }
+          const registeredCodec = passThroughCompression ? UNDEFINED_VALUE : getRegisteredCodec(compressionMethod);
+          if (compressionMethod != COMPRESSION_METHOD_STORE && compressionMethod != COMPRESSION_METHOD_DEFLATE && compressionMethod != COMPRESSION_METHOD_DEFLATE_64 && !registeredCodec && !passThroughCompression) {
+            throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+          }
+          if (encrypted) {
+            if (!zipCrypto && (extraFieldAES.strength < 1 || extraFieldAES.strength > 3)) {
+              throw new Error(ERR_UNSUPPORTED_ENCRYPTION);
+            } else if (!password && !rawPassword) {
+              throw new Error(ERR_ENCRYPTED);
+            }
+          }
+          if (dataOffset + compressedSize > Math.min(reader.size, directoryOffset)) {
+            throw new Error(ERR_ENTRY_DATA_OUT_OF_BOUNDS);
+          }
+          const size = compressedSize;
+          const signal = checkSignalOption(getOptionValue(zipEntry, options, OPTION_SIGNAL));
+          throwIfAborted(signal);
+          let checkOverlappingEntry = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY);
+          const checkOverlappingEntryOnly = getOptionValue(zipEntry, options, OPTION_CHECK_OVERLAPPING_ENTRY_ONLY);
+          if (checkOverlappingEntryOnly) {
+            checkOverlappingEntry = true;
+          }
+          const { onstart, onprogress, onend } = options;
+          const compressed = compressionMethod != COMPRESSION_METHOD_STORE && !passThroughCompression;
+          const outputSize = passThroughCompression ? compressedSize - getEncryptionOverhead(encrypted, zipCrypto, extraFieldAES && extraFieldAES.strength) : uncompressedSize;
+          const deflate64 = compressionMethod == COMPRESSION_METHOD_DEFLATE_64;
+          let useCompressionStream = getOptionValue(zipEntry, options, OPTION_USE_COMPRESSION_STREAM);
+          if (deflate64) {
+            useCompressionStream = false;
+          }
+          const checkCrc32Option = getOptionValue(zipEntry, options, OPTION_CHECK_CRC32);
+          const checkCrc32 = (checkCrc32Option === UNDEFINED_VALUE ? getOptionValue(zipEntry, options, OPTION_CHECK_SIGNATURE) : checkCrc32Option) && !passThroughCompression && (!encrypted || zipCrypto || extraFieldAES && extraFieldAES.vendorVersion == VENDOR_VERSION_AE_1);
+          const workerOptions = {
+            options: {
+              codecType: CODEC_INFLATE,
+              password,
+              rawPassword,
+              zipCrypto,
+              encryptionStrength: extraFieldAES && extraFieldAES.strength,
+              checkCrc32,
+              checkAuthenticationCode: getOptionValue(zipEntry, options, OPTION_CHECK_AUTHENTICATION_CODE),
+              passwordVerification: zipCrypto && (dataDescriptor ? rawLastModDate >>> 8 & MAX_8_BITS : crc32 >>> 24 & MAX_8_BITS),
+              outputSize,
+              crc32,
+              compressed,
+              encrypted,
+              useWebWorkers: getOptionValue(zipEntry, options, OPTION_USE_WEB_WORKERS),
+              useCompressionStream,
+              deflate64,
+              format: registeredCodec ? registeredCodec.format : UNDEFINED_VALUE,
+              codecURI: registeredCodec ? registeredCodec.codecURI : UNDEFINED_VALUE,
+              compressionMethod,
+              rawBitFlag,
+              checkPasswordOnly
+            },
+            config: config2,
+            streamOptions: { signal, size, onstart, onprogress, onend }
+          };
+          if (checkOverlappingEntry) {
+            await detectOverlappingEntry({
+              reader,
+              fileEntry,
+              index,
+              offset: localHeaderOffset,
+              crc32,
+              compressedSize,
+              uncompressedSize,
+              dataOffset,
+              dataDescriptor: dataDescriptor || localDirectory.bitFlag.dataDescriptor,
+              extraFieldZip64: extraFieldZip64 || localDirectory.extraFieldZip64,
+              readRanges
+            });
+            validateDataDescriptor(zipEntry, localDirectory, checkLocalDirectory ? UNDEFINED_VALUE : warnings);
+          }
+          let writable, abortError, aborted;
+          try {
+            if (!checkOverlappingEntryOnly) {
+              if (checkPasswordOnly) {
+                writer = new WritableStream();
+              }
+              writer = new GenericWriter(writer);
+              await initStream(writer, getDecodableOutputSize(outputSize, compressedSize, compressed));
+              ({ writable } = writer);
+              const readable = toCompatibleReadable(reader.createReadable({ offset: dataOffset, size }));
+              const { outputSize: writtenSize } = await runWorker2({ readable, writable }, workerOptions);
+              throwIfAborted(signal);
+              if (writtenSize != outputSize) {
+                throw Object.assign(new Error(ERR_INVALID_UNCOMPRESSED_SIZE), { outputSize: writtenSize });
+              }
+              writer.size += writtenSize;
+            }
+          } catch (error) {
+            if (isErrorObject(error) && error.outputSize !== UNDEFINED_VALUE) {
+              writer.size += error.outputSize;
+            }
+            if (!checkPasswordOnly || !isErrorObject(error) || error.message != ERR_ABORT_CHECK_PASSWORD) {
+              abortError = error;
+              aborted = true;
+              throw error;
+            }
+          } finally {
+            const preventClose = !ownsWritable(writer) && getOptionValue(zipEntry, options, OPTION_PREVENT_CLOSE);
+            if (!preventClose && writable && !writable.locked) {
+              const writableWriter = writable.getWriter();
+              if (aborted) {
+                try {
+                  await writableWriter.abort(abortError);
+                } catch {
+                }
+              } else {
+                await writableWriter.close();
+              }
+            }
+          }
+          return checkPasswordOnly || checkOverlappingEntryOnly ? UNDEFINED_VALUE : writer.getData ? writer.getData() : writable;
+        }
+      };
+    }
+  });
+
   // src/backup-page.js
   var import_jszip = __toESM(require_jszip_min(), 1);
   init_dist();
@@ -3558,29 +8197,29 @@
   init_dist();
 
   // node_modules/@capacitor/synapse/dist/synapse.mjs
-  function s(t) {
-    t.CapacitorUtils.Synapse = new Proxy(
+  function s(t3) {
+    t3.CapacitorUtils.Synapse = new Proxy(
       {},
       {
-        get(e, n) {
+        get(e3, n3) {
           return new Proxy({}, {
-            get(w, o) {
-              return (c, p, r) => {
-                const i = t.Capacitor.Plugins[n];
+            get(w, o2) {
+              return (c, p2, r2) => {
+                const i = t3.Capacitor.Plugins[n3];
                 if (i === void 0) {
-                  r(new Error(`Capacitor plugin ${n} not found`));
+                  r2(new Error(`Capacitor plugin ${n3} not found`));
                   return;
                 }
-                if (typeof i[o] != "function") {
-                  r(new Error(`Method ${o} not found in Capacitor plugin ${n}`));
+                if (typeof i[o2] != "function") {
+                  r2(new Error(`Method ${o2} not found in Capacitor plugin ${n3}`));
                   return;
                 }
                 (async () => {
                   try {
-                    const a = await i[o](c);
-                    p(a);
+                    const a = await i[o2](c);
+                    p2(a);
                   } catch (a) {
-                    r(a);
+                    r2(a);
                   }
                 })();
               };
@@ -3590,18 +8229,18 @@
       }
     );
   }
-  function u(t) {
-    t.CapacitorUtils.Synapse = new Proxy(
+  function u(t3) {
+    t3.CapacitorUtils.Synapse = new Proxy(
       {},
       {
-        get(e, n) {
-          return t.cordova.plugins[n];
+        get(e3, n3) {
+          return t3.cordova.plugins[n3];
         }
       }
     );
   }
-  function f(t = false) {
-    typeof window > "u" || (window.CapacitorUtils = window.CapacitorUtils || {}, window.Capacitor !== void 0 && !t ? s(window) : window.cordova !== void 0 && u(window));
+  function f(t3 = false) {
+    typeof window > "u" || (window.CapacitorUtils = window.CapacitorUtils || {}, window.Capacitor !== void 0 && !t3 ? s(window) : window.cordova !== void 0 && u(window));
   }
 
   // node_modules/@capacitor/filesystem/dist/esm/index.js
@@ -3617,147 +8256,3358 @@
     web: () => Promise.resolve().then(() => (init_web2(), web_exports2)).then((m) => new m.ShareWeb())
   });
 
-  // node_modules/@capawesome/capacitor-file-picker/dist/esm/index.js
-  init_dist();
+  // node_modules/@zip.js/zip.js/lib/zip-fs-wasm.js
+  init_configuration();
 
-  // node_modules/@capawesome/capacitor-file-picker/dist/esm/web.js
-  init_dist();
-  var FilePickerWeb = class extends WebPlugin {
-    constructor() {
-      super(...arguments);
-      this.ERROR_PICK_FILE_CANCELED = "pickFiles canceled.";
+  // node_modules/@zip.js/zip.js/lib/core/web-worker-inline-wasm.js
+  var t = new Uint8Array(288);
+  t.fill(8, 0, 144), t.fill(9, 144, 256), t.fill(7, 256, 280), t.fill(8, 280, 288), new Uint8Array(30).fill(5);
+  var n = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  var e = (t3) => t3({ workerURI: (t4) => {
+    const e3 = "text/javascript";
+    let r2 = '!function(t){"function"==typeof define&&define.amd?define(t):t()}(function(){"use strict";const{Array:t,Object:n,Number:e,Math:o,Error:r,Uint8Array:c,Uint16Array:s,Uint32Array:a,Int32Array:i,Map:f,DataView:u,Promise:w,TextEncoder:l,crypto:d,postMessage:p,TransformStream:h,ReadableStream:y,WritableStream:m,CompressionStream:S,DecompressionStream:g}=self,v=void 0,b="undefined",k="function",z=new c,C=[[],[],[],[],[],[],[],[]];for(let t=0;t<256;t++){let n=t;for(let t=0;t<8;t++)n=1&n?n>>>1^3988292384:n>>>1;C[0][t]=n}for(let t=0;t<256;t++)for(let n=1;n<8;n++){const e=C[n-1][t];C[n][t]=e>>>8^C[0][255&e]}const[I,M,A,E,R,x,P,D]=C;class F{constructor(t){this.o=t||-1}append(t){let n=0|this.o;const e=0|t.length;let o=0;if(e>=8&&t.buffer){const r=new u(t.buffer,t.byteOffset,e),c=e-8;for(;o<=c;o+=8){const t=n^r.getInt32(o,!0),e=r.getInt32(o+4,!0);n=D[255&t]^P[t>>>8&255]^x[t>>>16&255]^R[t>>>24&255]^E[255&e]^A[e>>>8&255]^M[e>>>16&255]^I[e>>>24&255]}}for(;o<e;o++)n=n>>>8^I[255&(n^t[o])];this.o=n}get(){return~this.o}}class U extends h{constructor(){let t;const n=new F;super({transform(t,e){n.append(t),e.enqueue(t)},flush(){const e=new c(4);new u(e.buffer).setUint32(0,n.get()),t.value=e}}),t=this}}function B(t,n){const e=new c(t.length+n.length);return e.set(t),e.set(n,t.length),e}function W(t){return new u(t.buffer,t.byteOffset,t.byteLength)}const O=64,V=20,K=new c([128]),T=new c(1),_=new i([1732584193,4023233417,2562383102,271733878,3285377520]),j=new c(256),H=new i(256),L=new i(256),Z=new i(256),N=new i(256);let q=!1;function G(t,n){!function(){if(!q){let t=1,n=1;do{t=255&(t^t<<1^(128&t?27:0)),n=255&(n^n<<1),n=255&(n^n<<2),n=255&(n^n<<4),128&n&&(n^=9),j[t]=255&(n^(n<<1|n>>7)^(n<<2|n>>6)^(n<<3|n>>5)^(n<<4|n>>4)^99)}while(1!=t);j[0]=99;for(let t=0;t<256;t++){const n=j[t],e=Y(n),o=e<<24|n<<16|n<<8|e^n;H[t]=o,L[t]=o>>>8|o<<24,Z[t]=o>>>16|o<<16,N[t]=o>>>24|o<<8}q=!0}}();const e=new i(60),o=function(t,n){const e=t.length>>2,o=e+6,r=4*(o+1);let c=1;for(let o=0;o<e;o++)n[o]=t[4*o]<<24|t[4*o+1]<<16|t[4*o+2]<<8|t[4*o+3];for(let t=e;t<r;t++){let o=n[t-1];t%e==0?(o=Q(o<<8|o>>>24)^c<<24,c=Y(c)):e>6&&t%e==4&&(o=Q(o)),n[t]=n[t-e]^o}return o}(t,e),r=new i(4),c=J(n);let s=0,a=0,f=0,w=0;return{process(t,n){n&&c.update(t,0,t.length),function(t){const n=new u(t.buffer,t.byteOffset,t.byteLength),e=t.length;let o=0;for(;o+16<=e;o+=16)l(),n.setInt32(o,n.getInt32(o)^r[0]),n.setInt32(o+4,n.getInt32(o+4)^r[1]),n.setInt32(o+8,n.getInt32(o+8)^r[2]),n.setInt32(o+12,n.getInt32(o+12)^r[3]);if(o<e){l();for(let n=0;o<e;o++,n++)t[o]^=r[n>>2]>>>24-8*(3&n)}}(t),n||c.update(t,0,t.length)},digest:()=>c.digest()};function l(){s=s+1|0,s||(a=a+1|0,a||(f=f+1|0,f||(w=w+1|0)));let t=X(s)^e[0],n=X(a)^e[1],c=X(f)^e[2],i=X(w)^e[3],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[4],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[5],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[6],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[7];t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[8],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[9],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[10],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[11],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[12],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[13],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[14],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[15],t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[16],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[17],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[18],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[19],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[20],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[21],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[22],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[23],t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[24],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[25],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[26],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[27],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[28],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[29],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[30],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[31],t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[32],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[33],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[34],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[35],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[36],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[37],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[38],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[39];let h=40;o>10&&(t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[40],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[41],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[42],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[43],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[44],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[45],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[46],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[47],h=48),o>12&&(t=H[u>>>24]^L[l>>>16&255]^Z[d>>>8&255]^N[255&p]^e[48],n=H[l>>>24]^L[d>>>16&255]^Z[p>>>8&255]^N[255&u]^e[49],c=H[d>>>24]^L[p>>>16&255]^Z[u>>>8&255]^N[255&l]^e[50],i=H[p>>>24]^L[u>>>16&255]^Z[l>>>8&255]^N[255&d]^e[51],u=H[t>>>24]^L[n>>>16&255]^Z[c>>>8&255]^N[255&i]^e[52],l=H[n>>>24]^L[c>>>16&255]^Z[i>>>8&255]^N[255&t]^e[53],d=H[c>>>24]^L[i>>>16&255]^Z[t>>>8&255]^N[255&n]^e[54],p=H[i>>>24]^L[t>>>16&255]^Z[n>>>8&255]^N[255&c]^e[55],h=56),r[0]=(j[u>>>24]<<24|j[l>>>16&255]<<16|j[d>>>8&255]<<8|j[255&p])^e[h],r[1]=(j[l>>>24]<<24|j[d>>>16&255]<<16|j[p>>>8&255]<<8|j[255&u])^e[h+1],r[2]=(j[d>>>24]<<24|j[p>>>16&255]<<16|j[u>>>8&255]<<8|j[255&l])^e[h+2],r[3]=(j[p>>>24]<<24|j[u>>>16&255]<<16|j[l>>>8&255]<<8|j[255&d])^e[h+3]}}function J(t){const n=function(){const t=new i(_),n=new i(16),e=new c(O),r=new u(e.buffer),s=new c(8);let a=0,f=0;return{update:w,digest:function(){const n=8*f,e=o.floor(n/4294967296),r=n>>>0;for(w(K,0,1);56!=a;)w(T,0,1);s[0]=e>>>24,s[1]=e>>>16,s[2]=e>>>8,s[3]=e,s[4]=r>>>24,s[5]=r>>>16,s[6]=r>>>8,s[7]=r,w(s,0,8);const i=new c(V),l=new u(i.buffer);for(let n=0;n<t.length;n++)l.setInt32(4*n,t[n]);return t.set(_),a=0,f=0,i}};function w(t,n,o){const c=n+o;if(f+=o,a){for(;n<c&&a<O;)e[a++]=t[n++];a==O&&(l(r,0),a=0)}if(n+O<=c){const e=new u(t.buffer,t.byteOffset,t.byteLength);for(;n+O<=c;n+=O)l(e,n)}for(;n<c;)e[a++]=t[n++]}function l(e,o){for(let t=0;t<16;t++)n[t]=e.getInt32(o+4*t);let r,c=t[0],s=t[1],a=t[2],i=t[3],f=t[4];for(let t=0;t<15;t+=5)f=(c<<5|c>>>27)+((a^i)&s^i)+f+1518500249+n[t]|0,s=s<<30|s>>>2,i=(f<<5|f>>>27)+((s^a)&c^a)+i+1518500249+n[t+1]|0,c=c<<30|c>>>2,a=(i<<5|i>>>27)+((c^s)&f^s)+a+1518500249+n[t+2]|0,f=f<<30|f>>>2,s=(a<<5|a>>>27)+((f^c)&i^c)+s+1518500249+n[t+3]|0,i=i<<30|i>>>2,c=(s<<5|s>>>27)+((i^f)&a^f)+c+1518500249+n[t+4]|0,a=a<<30|a>>>2;f=(c<<5|c>>>27)+((a^i)&s^i)+f+1518500249+n[15]|0,s=s<<30|s>>>2,r=n[13]^n[8]^n[2]^n[0],r=r<<1|r>>>31,n[0]=r,i=(f<<5|f>>>27)+((s^a)&c^a)+i+1518500249+r|0,c=c<<30|c>>>2,r=n[14]^n[9]^n[3]^n[1],r=r<<1|r>>>31,n[1]=r,a=(i<<5|i>>>27)+((c^s)&f^s)+a+1518500249+r|0,f=f<<30|f>>>2,r=n[15]^n[10]^n[4]^n[2],r=r<<1|r>>>31,n[2]=r,s=(a<<5|a>>>27)+((f^c)&i^c)+s+1518500249+r|0,i=i<<30|i>>>2,r=n[0]^n[11]^n[5]^n[3],r=r<<1|r>>>31,n[3]=r,c=(s<<5|s>>>27)+((i^f)&a^f)+c+1518500249+r|0,a=a<<30|a>>>2;for(let t=20;t<40;t+=5)r=n[t-3&15]^n[t-8&15]^n[t-14&15]^n[15&t],r=r<<1|r>>>31,n[15&t]=r,f=(c<<5|c>>>27)+(s^a^i)+f+1859775393+r|0,s=s<<30|s>>>2,r=n[t-2&15]^n[t-7&15]^n[t-13&15]^n[t+1&15],r=r<<1|r>>>31,n[t+1&15]=r,i=(f<<5|f>>>27)+(c^s^a)+i+1859775393+r|0,c=c<<30|c>>>2,r=n[t-1&15]^n[t-6&15]^n[t-12&15]^n[t+2&15],r=r<<1|r>>>31,n[t+2&15]=r,a=(i<<5|i>>>27)+(f^c^s)+a+1859775393+r|0,f=f<<30|f>>>2,r=n[15&t]^n[t-5&15]^n[t-11&15]^n[t+3&15],r=r<<1|r>>>31,n[t+3&15]=r,s=(a<<5|a>>>27)+(i^f^c)+s+1859775393+r|0,i=i<<30|i>>>2,r=n[t+1&15]^n[t-4&15]^n[t-10&15]^n[t+4&15],r=r<<1|r>>>31,n[t+4&15]=r,c=(s<<5|s>>>27)+(a^i^f)+c+1859775393+r|0,a=a<<30|a>>>2;for(let t=40;t<60;t+=5)r=n[t-3&15]^n[t-8&15]^n[t-14&15]^n[15&t],r=r<<1|r>>>31,n[15&t]=r,f=(c<<5|c>>>27)+(s&a|(s|a)&i)+f+2400959708+r|0,s=s<<30|s>>>2,r=n[t-2&15]^n[t-7&15]^n[t-13&15]^n[t+1&15],r=r<<1|r>>>31,n[t+1&15]=r,i=(f<<5|f>>>27)+(c&s|(c|s)&a)+i+2400959708+r|0,c=c<<30|c>>>2,r=n[t-1&15]^n[t-6&15]^n[t-12&15]^n[t+2&15],r=r<<1|r>>>31,n[t+2&15]=r,a=(i<<5|i>>>27)+(f&c|(f|c)&s)+a+2400959708+r|0,f=f<<30|f>>>2,r=n[15&t]^n[t-5&15]^n[t-11&15]^n[t+3&15],r=r<<1|r>>>31,n[t+3&15]=r,s=(a<<5|a>>>27)+(i&f|(i|f)&c)+s+2400959708+r|0,i=i<<30|i>>>2,r=n[t+1&15]^n[t-4&15]^n[t-10&15]^n[t+4&15],r=r<<1|r>>>31,n[t+4&15]=r,c=(s<<5|s>>>27)+(a&i|(a|i)&f)+c+2400959708+r|0,a=a<<30|a>>>2;for(let t=60;t<80;t+=5)r=n[t-3&15]^n[t-8&15]^n[t-14&15]^n[15&t],r=r<<1|r>>>31,n[15&t]=r,f=(c<<5|c>>>27)+(s^a^i)+f+3395469782+r|0,s=s<<30|s>>>2,r=n[t-2&15]^n[t-7&15]^n[t-13&15]^n[t+1&15],r=r<<1|r>>>31,n[t+1&15]=r,i=(f<<5|f>>>27)+(c^s^a)+i+3395469782+r|0,c=c<<30|c>>>2,r=n[t-1&15]^n[t-6&15]^n[t-12&15]^n[t+2&15],r=r<<1|r>>>31,n[t+2&15]=r,a=(i<<5|i>>>27)+(f^c^s)+a+3395469782+r|0,f=f<<30|f>>>2,r=n[15&t]^n[t-5&15]^n[t-11&15]^n[t+3&15],r=r<<1|r>>>31,n[t+3&15]=r,s=(a<<5|a>>>27)+(i^f^c)+s+3395469782+r|0,i=i<<30|i>>>2,r=n[t+1&15]^n[t-4&15]^n[t-10&15]^n[t+4&15],r=r<<1|r>>>31,n[t+4&15]=r,c=(s<<5|s>>>27)+(a^i^f)+c+3395469782+r|0,a=a<<30|a>>>2;t[0]=t[0]+c|0,t[1]=t[1]+s|0,t[2]=t[2]+a|0,t[3]=t[3]+i|0,t[4]=t[4]+f|0}}(),e=new c(O),r=new c(O);t.length>O&&(n.update(t,0,t.length),t=n.digest());for(let n=0;n<O;n++){const o=n<t.length?t[n]:0;e[n]=54^o,r[n]=92^o}return n.update(e,0,O),{update(t,e,o){n.update(t,e,o)},digest(){const t=n.digest();n.update(r,0,O),n.update(t,0,V);const o=n.digest();return n.update(e,0,O),o}}}function Q(t){return j[t>>>24]<<24|j[t>>>16&255]<<16|j[t>>>8&255]<<8|j[255&t]}function X(t){return t<<24|(65280&t)<<8|t>>>8&65280|t>>>24}function Y(t){return 255&(t<<1^27*(t>>7))}const $=typeof d!=b&&typeof d.getRandomValues==k,tt="Invalid password",nt="zipjs-abort-check-password";function et(t){if($)return d.getRandomValues(t);throw new r("Crypto API not supported")}const ot={name:"PBKDF2"},rt=n.assign({hash:{name:"HMAC"}},ot),ct=n.assign({iterations:1e3,hash:{name:"SHA-1"}},ot),st=["deriveBits"],at=[8,12,16],it=[16,24,32],ft=10,ut=typeof d!=b,wt=ut&&d.subtle;let lt=ut&&typeof wt!=b&&typeof wt.importKey==k&&typeof wt.deriveBits==k,dt=G;class pt extends h{constructor({password:t,rawPassword:n,encryptionStrength:e,checkPasswordOnly:o,checkAuthenticationCode:s=!0}){const a={};super({start(){yt(a,t,n,e)},async transform(t,n){const{password:e,strength:s,l:i,ready:f}=a;if(e?(await async function(t,n,e,o){const c=await vt(t,n,e,kt(o,0,at[n])),s=kt(o,at[n]);if(c[0]!=s[0]||c[1]!=s[1])throw gt(t),new r(tt)}(a,s,e,kt(t,0,at[s]+2)),t=kt(t,at[s]+2),o?(gt(a),n.error(new r(nt))):i()):await f,a.h)return;const u=new c(t.length-ft-(t.length-ft)%16);n.enqueue(St(a,t,u,0,ft,!0))},async flush(t){const{m:n,S:e,ready:o}=a;if(n){if(await o,a.h)return;const i=kt(e,e.length-ft),f=new c(kt(e,0,e.length-ft));n.process(f,!0);const u=n.digest();let w=e.length<ft?1:0;for(let t=0;t<ft;t++)w|=u[t]^i[t];if(w&&s)return void t.error(new r("Invalid authentication code"));t.enqueue(f)}}}),mt(this,a)}}class ht extends h{constructor({password:t,rawPassword:n,encryptionStrength:e}){const o={};super({start(){yt(o,t,n,e)},async transform(t,n){const{password:e,strength:r,l:s,ready:a}=o;let i=z;if(e?(i=await async function(t,n,e){const o=et(new c(at[n]));return B(o,await vt(t,n,e,o))}(o,r,e),s()):await a,o.h)return;const f=new c(i.length+t.length-t.length%16);f.set(i,0),n.enqueue(St(o,t,f,i.length,0,!1))},async flush(t){const{m:n,S:e,ready:r}=o;if(n){if(await r,o.h)return;const s=new c(e);n.process(s,!1);const a=kt(n.digest(),0,ft);t.enqueue(B(s,a))}}}),mt(this,o)}}function yt(t,e,o,r){n.assign(t,{ready:new w(n=>t.l=n),password:bt(e,o),strength:r-1,S:z,h:!1})}function mt(t,e){const o=t.readable.getReader(),r=new y({async pull(t){try{const{value:n,done:e}=await o.read();e?t.close():t.enqueue(n)}catch(t){throw gt(e),o.cancel(t).catch(()=>{}),t}},cancel:t=>(gt(e),o.cancel(t))});n.defineProperty(t,"readable",{get:()=>r})}function St(t,n,e,o,r,s){const{m:a,S:i}=t;i.length&&(n=B(i,n));const f=n.length-r,u=f-f%16;if(e=function(t,n){if(n&&n>t.length){const e=t;(t=new c(n)).set(e,0)}return t}(e,o+u),u){const t=kt(e,o,o+u);t.set(kt(n,0,u)),a.process(t,s)}return t.S=kt(n,u),e}function gt(t){const{m:n}=t;t.h=!0,n&&n.dispose&&n.dispose()}async function vt(t,e,r,s){t.password=null;const a=it[e],i=await async function(t,e,r){if(lt)try{const o=await wt.importKey("raw",t,rt,!1,st);return new c(await wt.deriveBits(n.assign({salt:e},ct),o,8*r))}catch{lt=!1}return function(t,n,e,r){const s=J(t),a=new c(r),i=new c(n.length+4),f=new u(i.buffer);i.set(n);for(let t=1,e=0;e<r;t++,e+=V){f.setUint32(n.length,t),s.update(i,0,i.length);let c=s.digest();const u=c.slice();for(let t=1;t<1e3;t++){s.update(c,0,V),c=s.digest();for(let t=0;t<V;t++)u[t]^=c[t]}a.set(u.subarray(0,o.min(V,r-e)),e)}return a}(t,e,0,r)}(r,s,2*a+2);return t.m=dt(kt(i,0,a),kt(i,a,2*a)),t.h&&gt(t),kt(i,2*a)}function bt(t,n){return n===v?function(t){if(typeof l==b){t=unescape(encodeURIComponent(t));const n=new c(t.length);for(let e=0;e<n.length;e++)n[e]=t.charCodeAt(e);return n}return(new l).encode(t)}(t):n}function kt(t,n,e){return t.subarray(n,e)}class zt extends h{constructor({password:t,rawPassword:n,passwordVerification:e,checkPasswordOnly:o}){super({start(){It(this,t,n,e)},transform(t,n){const e=this;if(e.password||e.rawPassword){const n=Mt(e,t.subarray(0,12));if(e.password=e.rawPassword=null,0!=(n[11]^e.passwordVerification))throw new r(tt);t=t.subarray(12)}o?n.error(new r(nt)):n.enqueue(Mt(e,t))}})}}class Ct extends h{constructor({password:t,rawPassword:n,passwordVerification:e}){super({start(){It(this,t,n,e)},transform(t,n){const e=this;let o,r;if(e.password||e.rawPassword){e.password=e.rawPassword=null;const n=et(new c(12));n[11]=e.passwordVerification,o=new c(t.length+n.length),o.set(At(e,n),0),r=12}else o=new c(t.length),r=0;o.set(At(e,t),r),n.enqueue(o)}})}}function It(t,e,o,r){n.assign(t,{password:e,rawPassword:o,passwordVerification:r}),function(t,e,o){const r=[305419896,591751049,878082192];if(n.assign(t,{v:r,C:new F(r[0]),I:new F(r[2])}),o)for(let n=0;n<o.length;n++)Et(t,o[n]);else for(let n=0;n<e.length;n++)Et(t,e.charCodeAt(n))}(t,e,o)}function Mt(t,n){const e=new c(n.length);for(let o=0;o<n.length;o++)e[o]=Rt(t)^n[o],Et(t,e[o]);return e}function At(t,n){const e=new c(n.length);for(let o=0;o<n.length;o++)e[o]=Rt(t)^n[o],Et(t,n[o]);return e}function Et(t,n){let[,e]=t.v;t.C.append([n]);const r=~t.C.get();e=Pt(o.imul(Pt(e+xt(r)),134775813)+1),t.I.append([e>>>24]);const c=~t.I.get();t.v=[r,e,c]}function Rt(t){const n=2|t.v[2];return xt(o.imul(n,1^n)>>>8)}function xt(t){return 255&t}function Pt(t){return 4294967295&t}function Dt(t){return Boolean(t)&&"object"==typeof t}const Ft=new f;function Ut(t){return Ft.get(t)}const Bt="Invalid uncompressed size",Wt="Codec out of memory",Ot="Invalid CRC32",Vt="deflate-raw",Kt="gzip",Tt=[31,139,8];class _t extends h{constructor(t,{chunkSize:n,CompressionStreamFallback:e,CompressionStream:o}){super({});const{compressed:r,encrypted:c,useCompressionStream:s,zipCrypto:a,computeCrc32:i,level:f,deflate64:w,format:l,compressionMethod:d,inputSize:p}=t,h=this;let y,m,S,g=super.readable;const v=l&&Ut(l),b=qt(s,o,e),k=i&&r&&!w&&!v&&(!c||a)&&Boolean(b);if(c&&!a||!i||k||(y=new U,g=Jt(g,y)),r)if(v)g=Qt(g,Nt(v.CompressionStream,l,{level:f,chunkSize:n,compressionMethod:d,uncompressedSize:p}));else if(k)S=new jt,g=Qt(g,new b(Kt,{level:f,chunkSize:n})),g=Jt(g,S);else try{g=Gt(g,s,{level:f,chunkSize:n},o,e)}catch(t){if(!s&&e)throw nn(t);let n;try{n=new o(Kt)}catch{throw nn(t)}g=Qt(g,n),g=Jt(g,new jt)}c&&(a?g=Jt(g,new Ct(t)):(m=new ht(t),g=Jt(g,m))),Zt(h,g,()=>{c&&!a||!i||(h.crc32=k?S.crc32:new u(y.value.buffer).getUint32(0))})}}class jt extends h{constructor(){let t,n=10,e=new c(0);super({transform(t,r){if(n){const e=o.min(n,t.length);if(n-=e,!(t=t.subarray(e)).length)return}const c=e.length+t.length;if(c<=8)return void(e=B(e,t));const s=c-8,a=o.min(s,e.length);r.enqueue(B(e.subarray(0,a),t.subarray(0,s-a))),e=B(e.subarray(a),t.subarray(s-a))},flush(){const n=W(e);t.crc32=n.getUint32(0,!0),t.uncompressedSize=n.getUint32(4,!0)}}),t=this}}class Ht extends h{constructor(t,{chunkSize:n,DecompressionStreamFallback:e,DecompressionStream:o}){super({});const{zipCrypto:s,encrypted:a,checkCrc32:i,crc32:f,compressed:l,useCompressionStream:d,deflate64:p,format:h,compressionMethod:m,rawBitFlag:S,outputSize:g}=t;let b,k,z,C=super.readable;if(a&&(s?C=Jt(C,new zt(t)):(k=new pt(t),C=Jt(C,k))),l){const t=new Set,s=h&&Ut(h);let a;if(s)C=Qt(C,Nt(s.DecompressionStream,h,{chunkSize:n,compressionMethod:m,rawBitFlag:S,uncompressedSize:g}),t);else{const r=qt(d,o,e);if(i&&!p&&f!==v&&g!==v&&r)try{a=new r(Kt,{chunkSize:n})}catch{a=v}if(!a)try{C=Gt(C,d,{chunkSize:n,deflate64:p},o,e,t)}catch(t){if(p||g===v||!d&&e)throw nn(t);try{a=new o(Kt)}catch{throw nn(t)}}}a?(z=!0,C=function(t,n,e,o,s){const a=n.writable.getWriter(),i=n.readable.getReader(),f=o===v?new F:v;let u,l,d=0,p=!1,h=!1;const m=new y({start(t){l=t},pull(){b()},cancel:t=>(h=!0,b(),i.cancel(t))});return async function(){const n=t.getReader();try{const t=new c(10);for(t.set(Tt),await a.write(t);;){await g(),await a.ready;const{value:t,done:e}=await $t(n,s);if(e)break;await a.write(t)}f&&await a.write(new c(0));const r=new c(8),i=W(r);i.setUint32(0,f?f.get():o,!0),i.setUint32(4,e,!0),p=!0,await a.write(r),await a.close()}catch(t){await Xt(a,t),await Yt(n,t)}}(),async function(){try{for(;;){const{value:t,done:n}=await S();if(n)break;if(d+=t.length,d>e)throw new r(Bt);f&&f.append(t),l.enqueue(t)}h||(h=!0,l.close())}catch(t){!function(t){h||(h=!0,l.error(t),b())}(t),await Yt(i,t)}}(),m;function S(){return i.read().catch(t=>{if(p){if(!f)throw on(t,Ot);if(d!=e)throw on(t,Bt);return{done:!0}}throw tn(t,s)})}function g(){if(!h&&l.desiredSize<=0)return new w(t=>u=t)}function b(){if(u){const t=u;u=v,t()}}}(C,a,g,f,t)):C=function(t,n){const e=t.getReader();return new y({async pull(t){try{const{value:n,done:o}=await e.read();o?t.close():t.enqueue(n)}catch(t){throw await Yt(e,t),tn(t,n)}},cancel:t=>e.cancel(t)})}(C,t)}i&&!z&&(b=new U,C=Jt(C,b)),Zt(this,C,()=>{if(b){const t=new u(b.value.buffer).getUint32(0,!1);if(f!=t)throw new r(Ot)}})}}const Lt=new f;function Zt(t,e,o){e=Jt(e,new h({flush:o})),n.defineProperty(t,"readable",{get:()=>e})}function Nt(t,n,e){if(!t)throw new r("Compression method not supported");return new t(n,e)}function qt(t,n,e){return t&&n?n:e&&e.requiresModule?e:void 0}function Gt(t,n,e,o,r,c){const s=n&&o?o:r||o,a=e.deflate64?"deflate64-raw":Vt;let i;try{i=new s(a,e)}catch(t){if(!n||!r||s==r)throw t;i=new r(a,e)}return Qt(t,i,c)}function Jt(t,n){return function(t){if(t instanceof y)return t;const n=t.getReader();return new y({async pull(t){try{const{value:e,done:o}=await n.read();o?t.close():t.enqueue(e)}catch(t){throw n.cancel(t).catch(()=>{}),t}},cancel:t=>n.cancel(t)})}(t).pipeThrough(n)}function Qt(t,n,e){const o=n.writable.getWriter(),r=t.getReader();return async function(){try{for(;;){await o.ready;const t=await $t(r,e);if(t.done){await o.close();break}await o.write(t.value)}}catch(t){await Xt(o,t),await Yt(r,t)}}(),n.readable}async function Xt(t,n){try{await t.abort(n)}catch{}}async function Yt(t,n){try{await t.cancel(n)}catch{}}function $t(t,n){const e=t.read();return n?e.catch(t=>{throw n.add(t),t}):e}function tn(t,n){return n.has(t)?t:on(t,en(t)?Wt:"Invalid compressed data")}function nn(t){return en(t)?on(t,Wt):t}function en(t){return Dt(t)&&"Z_MEM_ERROR"==t.code}function on(t,n){const e=new r(n);return e.cause=t,e}const rn="data",cn="deflate";class sn extends h{constructor(t,e){super({});const o=this,{codecType:c}=t;let s;c.startsWith(cn)?s=_t:c.startsWith("inflate")&&(s=Ht),o.outputSize=0;let a=0;const i=new s(t,e),f=super.readable,u=new h({transform(t,n){t&&t.length&&(a+=t.length,n.enqueue(t))},flush(){n.assign(o,{inputSize:a})}}),w=new h({transform(n,e){if(n&&n.length&&(e.enqueue(n),o.outputSize+=n.length,t.outputSize!==v&&o.outputSize>t.outputSize))throw new r(Bt)},flush(){const{crc32:t}=i;n.assign(o,{crc32:t,inputSize:a})}});n.defineProperty(o,"readable",{get:()=>f.pipeThrough(u).pipeThrough(i).pipeThrough(w)})}}class an extends h{constructor(t){const o=[];let r=0,s=0;function a(){const n=new c(t);let e=0;for(;e<t;){const r=o[0],c=t-e;r.length<=c?(n.set(r,e),e+=r.length,o.shift()):(n.set(r.subarray(0,c),e),o[0]=r.subarray(c),e+=c)}return r-=t,n}(!e.isFinite(t)||t<1)&&(t=262144),super({transform(n,e){for(o.push(n),r+=n.length;r>t;)s+=t,e.enqueue(a())},flush(t){r&&(s+=r,t.enqueue(function(t,n){const e=new c(n);let o=0;for(const n of t)e.set(n,o),o+=n.length;return e}(o,r)))}}),n.defineProperty(this,"outputSize",{get:()=>s})}}let fn=2;try{typeof navigator!=b&&navigator.hardwareConcurrency&&(fn=navigator.hardwareConcurrency)}catch{}const un=new f,wn=new f,ln=function(){try{return structuredClone(new r)instanceof r}catch{return!1}}();let dn=0;async function pn(t){let n,c,s;try{const{options:a,config:i}=t;if(a.format)try{await async function(t,n){!Ft.has(t)&&n&&function(t,n){const{CompressionStream:e,DecompressionStream:o}=n;if(typeof e!=k&&typeof o!=k)throw new r("Invalid codec module");Ft.set(t,{CompressionStream:e,DecompressionStream:o})}(t,await(import(n)))}(a.format,a.codecURI)}catch(t){if(Dt(t))try{t.codecImportFailed=!0}catch{}throw t}if(i.CompressionStream=self.CompressionStream,i.DecompressionStream=self.DecompressionStream,a.compressed&&!a.format)if(a.useCompressionStream){if(!function(t,n){if(!t)return!1;let e=Lt.get(t);e||(e=new f,Lt.set(t,e));let o=e.get(n);if(o===v){try{new t(n),o=!0}catch{o=!1}e.set(n,o)}return o}(a.codecType.startsWith(cn)?i.CompressionStream:i.DecompressionStream,Vt))try{await self.initModule(t.config)}catch{}}else try{await self.initModule(t.config)}catch{a.useCompressionStream=!0}if(a.encrypted&&!a.zipCrypto)try{await self.initModule(t.config)}catch{}!i.CompressionStreamFallback&&i.CompressionStreamZlib&&(i.CompressionStreamFallback=i.CompressionStreamZlib),!i.DecompressionStreamFallback&&i.DecompressionStreamZlib&&(i.DecompressionStreamFallback=i.DecompressionStreamZlib);const u={highWaterMark:1},l=new y({async pull(t){const n=new w(t=>un.set(dn,t));hn({type:"pull",messageId:dn}),dn=(dn+1)%e.MAX_SAFE_INTEGER;const{value:o,done:r}=await n;t.enqueue(o),r&&t.close()}},u);s=new m({async write(t){let n;const o=new w(t=>n=t);wn.set(dn,n),hn({type:rn,value:t,messageId:dn}),dn=(dn+1)%e.MAX_SAFE_INTEGER,await o}},u),n=new sn(a,i),c=new an(function(t){return r="string"==typeof(n=r=t.chunkSize)&&n.trim()?e(n):n,e.isInteger(r)&&r>=1?o.max(r,64):262144;var n,r}(i)),await l.pipeThrough(n).pipeThrough(c).pipeTo(s,{preventClose:!0,preventAbort:!0}),await s.getWriter().close();const{crc32:d,inputSize:p,outputSize:h}=n;hn({type:"close",result:{crc32:d,inputSize:p,outputSize:h}})}catch(t){const n=c?c.outputSize:0;if(Dt(t))try{t.outputSize=n}catch{}if(s&&!s.locked)try{await s.getWriter().close()}catch{}yn(t,n)}}function hn(t){const{value:n}=t;if(n)if(n.length)try{t.value=(e=n,e.byteOffset||e.byteLength!=e.buffer.byteLength?new c(e):e).buffer,p(t,[t.value])}catch{p(t)}else p(t);else p(t);var e}function yn(t,n){const{message:e,stack:o,code:c,name:s,outputSize:a,cause:i,codecImportFailed:f}=function(t=new r("Unknown error")){return Dt(t)?t:new r(String(t))}(t),u={message:e,stack:o,code:c,name:s,outputSize:a===v?n:a};if(Dt(i)&&(u.cause={name:i.name,message:i.message,code:i.code}),f&&(u.codecImportFailed=!0),ln)try{return void p({error:u,errorValue:{value:t}})}catch{}p({error:u})}addEventListener("message",({data:t})=>{const{type:n,messageId:e,value:o,done:r}=t;try{if("start"==n&&pn(t),n==rn){const t=un.get(e);un.delete(e),t({value:o||new c,done:r})}if("ack"==n){const t=wn.get(e);wn.delete(e),t()}}catch(t){yn(t)}}),p({type:"ready"});const mn="deflate",Sn="deflate-raw",gn="deflate64-raw",vn="gzip",bn=[mn,Sn,vn],kn=[mn,Sn,vn,gn];let zn,Cn,In,Mn,An;function En(t,n){return-4===n&&(t.code="Z_MEM_ERROR"),t}function Rn(t,n,e={}){if(!(t?bn:kn).includes(n))throw new TypeError("Unsupported format: "+n);if(!zn){const t=new r("WASM module not loaded");throw t.cause=An,t}const s="number"==typeof e.level?e.level:-1,a="number"==typeof e.outBuffer?e.outBuffer:65536,i="number"==typeof e.inBufferSize?e.inBufferSize:65536,f={M:0,in:0,inBufferSize:0,A:0,R:!1};let u,l,d,p,h=!0,S=!1;return function(){try{let e;if(f.M=Cn(a),f.in=Cn(i),f.inBufferSize=i,!f.M||!f.in)throw En(new r("allocation failed"),-4);if(t?(f.P=zn.deflate_process,f.D=zn.deflate_last_consumed,f.F=zn.deflate_end,f.A=zn.deflate_new(),e=n===vn?zn.deflate_init_gzip(f.A,s):n===Sn?zn.deflate_init_raw(f.A,s):zn.deflate_init(f.A,s)):n===gn?(f.P=zn.inflate9_process,f.D=zn.inflate9_last_consumed,f.F=zn.inflate9_end,f.A=zn.inflate9_new(),e=zn.inflate9_init_raw(f.A)):(f.P=zn.inflate_process,f.D=zn.inflate_last_consumed,f.F=zn.inflate_end,f.A=zn.inflate_new(),e=n===Sn?zn.inflate_init_raw(f.A):n===vn?zn.inflate_init_gzip(f.A):zn.inflate_init(f.A)),0!==e)throw En(new r("init failed:"+e),e)}catch(t){throw b(f),t}}(),{readable:new y({start(t){u=t},pull(){h=!1,v()},cancel(t){S=!0,p=t,b(f),l.error(t),v()}},{highWaterMark:0}),writable:new m({start(t){l=t},async write(t){if(h&&await new w(t=>d=t),S)throw p;try{!function(t){const n=new c(Mn.buffer),e=f.P,s=f.D,i=f.M;let u=0;for(;u<t.length;){if(f.R)throw new r("trailing data after the end of the stream");const c=o.min(t.length-u,32768);if((!f.in||f.inBufferSize<c)&&(f.in&&In&&(In(f.in),f.in=0),f.in=Cn(c),f.inBufferSize=c,!f.in))throw En(new r("allocation failed"),-4);n.set(t.subarray(u,u+c),f.in);const w=e(f.A,f.in,c,i,a,0),l=w>>24&255,d=128&l?l-256:l;if(d<0)throw En(new r("process error:"+d),d);const p=16777215&w;p&&g(n.slice(i,i+p));const h=s(f.A);if(1===l)f.R=!0;else if(0===h&&0===p)break;u+=h}}(t)}catch(t){throw b(f),u.error(t),t}},close(){if(S)return;try{!function(){const t=new c(Mn.buffer),n=f.P,e=f.M;for(;;){const o=n(f.A,0,0,e,a,4),c=o>>24&255,s=128&c?c-256:c;if(s<0)throw En(new r("process error:"+s),s);const i=16777215&o;if(i&&g(t.slice(e,e+i)),1===c||0===i)break}}()}catch(t){throw b(f),u.error(t),t}const t=b(f);if(0!==t){const n=En(new r("end error:"+t),t);throw u.error(n),n}u.close()},abort(t){b(f),u.error(t)}},{highWaterMark:1})};function g(t){h=!0,u.enqueue(t)}function v(){if(d){const t=d;d=null,t()}}function b(t){let n=0;return t.A&&t.F&&(n=t.F(t.A)),t.A=0,t.in&&In&&In(t.in),t.in=0,t.M&&In&&In(t.M),t.M=0,n}}class xn{constructor(t=mn,n){return Rn(!0,t,n)}}class Pn{constructor(t=mn,n){return Rn(!1,t,n)}}xn.requiresModule=!0,Pn.requiresModule=!0,xn.supportedFormats=bn,Pn.supportedFormats=kn;const Dn=65536;let Fn,Un;function Bn(t){return new c(t.memory.buffer)}let Wn=!1;!function(t={}){const{init:n,U:e}=t,o=t.CompressionStreamFallback||t.CompressionStreamZlib,r=t.DecompressionStreamFallback||t.DecompressionStreamZlib;e&&(dt=e||G),self.initModule=async t=>{n&&await n(t),o&&(t.CompressionStreamFallback=o),r&&(t.DecompressionStreamFallback=r)}}({CompressionStreamFallback:xn,DecompressionStreamFallback:Pn,U:function(t,n){const e=Fn;let o=e?function(t,n,e){Un||(Un=t.malloc(Dn));const o=Un?t.aes_hmac_new():0;if(o){const r=Bn(t);if(r.set(n,Un),r.set(e,Un+n.length),t.aes_hmac_init(o,Un,n.length,Un+n.length,e.length))return t.aes_hmac_end(o,0),0}return o}(e,t,n):0;if(!o)return G(t,n);const r=Un;return{process(t,n){for(let c=0;c<t.length;c+=Dn){const s=t.subarray(c,c+Dn),a=Bn(e);a.set(s,r),e.aes_hmac_process(o,r,s.length,n?1:0),s.set(a.subarray(r,r+s.length))}},digest:()=>(e.aes_hmac_end(o,r),o=0,Bn(e).slice(r,r+20)),dispose(){o&&(e.aes_hmac_end(o,0),o=0)}}},init:t=>async function(t,{baseURI:n}){if(!Wn)try{await async function(t,n){let e,o;try{try{o=new URL(t,n)}catch{}const r=await fetch(o);e=await r.arrayBuffer()}catch(n){if(!t.startsWith("data:application/wasm;base64,"))throw n;e=function(t){const n=t.split(",")[1],e=atob(n),o=e.length,r=new c(o);for(let t=0;t<o;++t)r[t]=e.charCodeAt(t);return r.buffer}(t)}const s=await WebAssembly.instantiate(e);var a;(function(t){if(zn=t,({malloc:Cn,free:In,memory:Mn}=zn),"function"!=typeof Cn||"function"!=typeof In||!Mn)throw zn=Cn=In=Mn=null,new r("Invalid WASM module")})(s.instance.exports),typeof(a=s.instance.exports).aes_hmac_new==k&&(Fn=a,Un=0)}(t,n),Wn=!0}catch(t){throw function(t){An=t}(t),t}}(t.wasmURI,t)})});\n';
+    if ("string" == typeof r2 && (r2 = new TextEncoder().encode(r2)), t4) {
+      const t5 = new Blob([r2], { type: e3 });
+      return URL.createObjectURL(t5);
     }
-    async checkPermissions() {
-      throw this.unimplemented("Not implemented on web.");
-    }
-    async convertHeicToJpeg(_options) {
-      throw this.unimplemented("Not implemented on web.");
-    }
-    async copyFile(_options) {
-      throw this.unimplemented("Not implemented on web.");
-    }
-    async pickFiles(options) {
-      const pickedFiles = await this.openFilePicker(options);
-      if (!pickedFiles) {
-        throw new Error(this.ERROR_PICK_FILE_CANCELED);
+    return "data:" + e3 + ";base64," + (function(t5) {
+      let e4 = "";
+      const r3 = t5.length;
+      let o2 = 0;
+      for (; o2 + 2 < r3; o2 += 3) {
+        const r4 = t5[o2] << 16 | t5[o2 + 1] << 8 | t5[o2 + 2];
+        e4 += n[r4 >> 18 & 63] + n[r4 >> 12 & 63] + n[r4 >> 6 & 63] + n[63 & r4];
       }
-      const result = {
-        files: []
+      const s3 = r3 - o2;
+      if (1 === s3) {
+        const r4 = t5[o2] << 16;
+        e4 += n[r4 >> 18 & 63] + n[r4 >> 12 & 63] + "==";
+      } else if (2 === s3) {
+        const r4 = t5[o2] << 16 | t5[o2 + 1] << 8;
+        e4 += n[r4 >> 18 & 63] + n[r4 >> 12 & 63] + n[r4 >> 6 & 63] + "=";
+      }
+      return e4;
+    })(r2);
+  } });
+
+  // node_modules/@zip.js/zip.js/lib/zip-core-base.js
+  init_configuration();
+
+  // node_modules/@zip.js/zip.js/lib/core/codec-worker-web.js
+  init_constants();
+  init_array();
+  init_error();
+  init_codec_stream();
+  init_codec_worker();
+  var MODULE_WORKER_OPTIONS = { type: "module" };
+  var ERROR_EVENT_TYPE = "error";
+  var MESSAGE_ERROR_EVENT_TYPE = "messageerror";
+  var ABORT_EVENT_TYPE = "abort";
+  var webWorkerSource;
+  var webWorkerURI;
+  var webWorkerOptions;
+  setWebWorkerBackend(createWebWorkerInterface);
+  function createWebWorkerInterface(workerData, config2) {
+    const { baseURI, chunkSize, workerStartupTimeout } = config2;
+    let { wasmURI } = config2;
+    if (!workerData.interface) {
+      if (typeof wasmURI == FUNCTION_TYPE) {
+        wasmURI = wasmURI();
+      }
+      let worker;
+      try {
+        worker = getWebWorker(workerData.workerURI, baseURI, workerData);
+      } catch {
+        disableWebWorker(workerData);
+        return createWorkerInterface(workerData, config2);
+      }
+      Object.assign(workerData, {
+        worker,
+        workerAlive: false,
+        terminated: false,
+        startupError: null,
+        interface: {
+          run: async () => {
+            try {
+              return await runWebWorker(workerData, { chunkSize, wasmURI, baseURI, workerStartupTimeout });
+            } catch (error) {
+              if (error && error.workerStartupFailed) {
+                disableWebWorker(workerData);
+                releaseWorkerStreams(workerData);
+                return runWorker(workerData, config2);
+              }
+              if (error && error.codecImportFailed) {
+                if (workerData.reader) {
+                  releaseWorkerStreams(workerData);
+                  return runWorker(workerData, config2);
+                }
+                workerData.onTaskFinished();
+              }
+              throw error;
+            }
+          }
+        }
+      });
+    }
+    return workerData.interface;
+  }
+  async function runWebWorker(workerData, config2) {
+    if (!workerData.worker) {
+      const { startupError } = workerData;
+      workerData.startupError = null;
+      const error = startupError || new Error(ERR_WORKER_STARTUP_TIMEOUT);
+      error.workerStartupFailed = true;
+      throw error;
+    }
+    let resolveResult, rejectResult;
+    const result = new Promise((resolve2, reject) => {
+      resolveResult = resolve2;
+      rejectResult = (error) => {
+        const { outputSize, workerOptions } = workerData;
+        workerOptions.outputSize = outputSize;
+        if (isErrorObject(error)) {
+          try {
+            error.outputSize = outputSize;
+          } catch {
+          }
+        }
+        reject(error);
       };
-      for (const pickedFile of pickedFiles) {
-        const file = {
-          blob: pickedFile,
-          modifiedAt: pickedFile.lastModified,
-          mimeType: this.getMimeTypeFromUrl(pickedFile),
-          name: this.getNameFromUrl(pickedFile),
-          path: void 0,
-          size: this.getSizeFromUrl(pickedFile)
-        };
-        if (options === null || options === void 0 ? void 0 : options.readData) {
-          file.data = await this.getDataFromFile(pickedFile);
-        }
-        result.files.push(file);
+    });
+    Object.assign(workerData, {
+      reader: null,
+      writer: null,
+      outputSize: 0,
+      destinationFailed: false,
+      destinationError: null,
+      resolveResult,
+      rejectResult,
+      result
+    });
+    const { readable, options } = workerData;
+    const { writable, closed, abortPipe } = watchClosedStream(workerData.writable, workerData);
+    try {
+      sendMessage({
+        type: MESSAGE_START,
+        options,
+        config: config2
+      }, workerData);
+    } catch (error) {
+      abortPipe();
+      try {
+        await closed;
+      } catch {
       }
-      return result;
+      workerData.onTaskFinished();
+      throw error;
     }
-    async pickDirectory() {
-      throw this.unimplemented("Not implemented on web.");
+    Object.assign(workerData, {
+      reader: readable.getReader(),
+      writer: writable.getWriter()
+    });
+    const { workerStartupTimeout } = config2;
+    if (!workerData.workerAlive && Number.isFinite(workerStartupTimeout) && workerStartupTimeout >= 0) {
+      workerData.startupTimeout = setTimeout(() => onStartupTimeout(workerData), workerStartupTimeout);
     }
-    async pickImages(options) {
-      return this.pickFiles(Object.assign({ types: ["image/*"] }, options));
-    }
-    async pickMedia(options) {
-      return this.pickFiles(Object.assign({ types: ["image/*", "video/*"] }, options));
-    }
-    async pickVideos(options) {
-      return this.pickFiles(Object.assign({ types: ["video/*"] }, options));
-    }
-    async requestPermissions(_options) {
-      throw this.unimplemented("Not implemented on web.");
-    }
-    async openFilePicker(options) {
-      var _a;
-      const accept = ((_a = options === null || options === void 0 ? void 0 : options.types) === null || _a === void 0 ? void 0 : _a.join(",")) || "";
-      const limit = (options === null || options === void 0 ? void 0 : options.limit) === void 0 ? 0 : options.limit;
-      return new Promise((resolve2) => {
-        let onChangeFired = false;
-        const input = document.createElement("input");
-        input.type = "file";
-        input.accept = accept;
-        input.multiple = limit === 0;
-        const hasCancelEvent = "oncancel" in input;
-        const onChangeHandler = () => {
-          onChangeFired = true;
-          removeAllListeners();
-          const files = Array.from(input.files || []);
-          resolve2(files);
-        };
-        const onCancelHandler = () => {
-          removeAllListeners();
-          resolve2(void 0);
-        };
-        const onFocusHandler = async () => {
-          await this.wait(500);
-          if (onChangeFired) {
-            return;
-          }
-          removeAllListeners();
-          resolve2(void 0);
-        };
-        const removeAllListeners = () => {
-          input.removeEventListener("change", onChangeHandler);
-          if (hasCancelEvent) {
-            input.removeEventListener("cancel", onCancelHandler);
-          } else {
-            window.removeEventListener("focus", onFocusHandler);
-          }
-        };
-        input.addEventListener("change", onChangeHandler, { once: true });
-        if (hasCancelEvent) {
-          input.addEventListener("cancel", onCancelHandler, { once: true });
-        } else {
-          window.addEventListener("focus", onFocusHandler, { once: true });
+    try {
+      const resultValue = await result;
+      await closeWritable();
+      await closed;
+      return resultValue;
+    } catch (error) {
+      await closeWritable();
+      abortPipe();
+      try {
+        await closed;
+      } catch {
+      }
+      const { outputSize, workerOptions, destinationFailed, destinationError } = workerData;
+      workerOptions.outputSize = outputSize;
+      const workerFailed = isErrorObject(error) && (error.codecImportFailed || error.workerStartupFailed);
+      const reportedError = destinationFailed && !workerFailed ? destinationError : error;
+      if (isErrorObject(reportedError)) {
+        try {
+          reportedError.outputSize = outputSize;
+        } catch {
         }
-        input.click();
+      }
+      throw reportedError;
+    }
+    async function closeWritable() {
+      if (!writable.locked) {
+        try {
+          await writable.getWriter().close();
+        } catch {
+        }
+      }
+    }
+  }
+  function watchClosedStream(writableSource, workerData) {
+    const abortController = new AbortController();
+    let aborting;
+    const { writable, readable } = new TransformStream({
+      transform(chunk, controller) {
+        workerData.outputSize += chunk.length;
+        controller.enqueue(chunk);
+      }
+    });
+    const closed = readable.pipeTo(writableSource, { preventClose: true, preventAbort: true, signal: abortController.signal });
+    closed.catch((error) => {
+      if (!aborting) {
+        Object.assign(workerData, { destinationFailed: true, destinationError: error });
+      }
+    });
+    const { signal } = workerData.workerOptions.streamOptions;
+    if (signal) {
+      const onAbort = () => abortController.abort(signal.reason);
+      const removeAbortListener = () => signal.removeEventListener(ABORT_EVENT_TYPE, onAbort);
+      signal.addEventListener(ABORT_EVENT_TYPE, onAbort);
+      closed.then(removeAbortListener, removeAbortListener);
+    }
+    return {
+      writable,
+      closed,
+      abortPipe: () => {
+        aborting = true;
+        abortController.abort();
+      }
+    };
+  }
+  function releaseWorkerStreams(workerData) {
+    const { reader } = workerData;
+    if (reader) {
+      reader.releaseLock();
+    }
+    workerData.reader = null;
+    workerData.writer = null;
+  }
+  function terminateWorker(workerData) {
+    const { worker } = workerData;
+    if (worker) {
+      try {
+        worker.terminate();
+      } catch {
+      }
+    }
+    workerData.interface = null;
+  }
+  function getWebWorker(url, baseURI, workerData, isModuleType, useBlobURI = true) {
+    const { createWorker } = workerData;
+    let worker, resolvedURI, resolvedOptions;
+    if (createWorker) {
+      worker = createWorker();
+    } else if (webWorkerURI === UNDEFINED_VALUE || webWorkerSource !== url) {
+      const isFunctionURI = typeof url == FUNCTION_TYPE;
+      if (isFunctionURI) {
+        resolvedURI = url(useBlobURI);
+      } else {
+        resolvedURI = url;
+      }
+      const isDataURI = resolvedURI.startsWith("data:");
+      const isBlobURI = resolvedURI.startsWith("blob:");
+      if (isDataURI || isBlobURI) {
+        if (isModuleType === UNDEFINED_VALUE) {
+          isModuleType = false;
+        }
+        if (isModuleType) {
+          resolvedOptions = MODULE_WORKER_OPTIONS;
+        }
+        try {
+          worker = new Worker(resolvedURI, resolvedOptions);
+        } catch (error) {
+          if (isBlobURI) {
+            try {
+              URL.revokeObjectURL(resolvedURI);
+            } catch {
+            }
+          }
+          if (isFunctionURI && isBlobURI) {
+            return getWebWorker(url, baseURI, workerData, isModuleType, false);
+          } else if (!isModuleType) {
+            return getWebWorker(url, baseURI, workerData, true, false);
+          } else {
+            throw error;
+          }
+        }
+      } else {
+        if (isModuleType === UNDEFINED_VALUE) {
+          isModuleType = true;
+        }
+        if (isModuleType) {
+          resolvedOptions = MODULE_WORKER_OPTIONS;
+        }
+        try {
+          resolvedURI = new URL(resolvedURI, baseURI);
+        } catch {
+        }
+        try {
+          worker = new Worker(resolvedURI, resolvedOptions);
+        } catch (error) {
+          if (isModuleType) {
+            return getWebWorker(url, baseURI, workerData, false, useBlobURI);
+          } else {
+            throw error;
+          }
+        }
+      }
+      webWorkerSource = url;
+      webWorkerURI = resolvedURI;
+      webWorkerOptions = resolvedOptions;
+    } else {
+      worker = new Worker(webWorkerURI, webWorkerOptions);
+    }
+    worker.addEventListener(MESSAGE_EVENT_TYPE, (event) => {
+      workerData.workerAlive = true;
+      clearStartupTimeout(workerData);
+      onMessage(event, workerData);
+    });
+    worker.addEventListener(ERROR_EVENT_TYPE, (event) => onWorkerError(event, workerData));
+    worker.addEventListener(MESSAGE_ERROR_EVENT_TYPE, (event) => onWorkerError(event, workerData));
+    return worker;
+  }
+  function onStartupTimeout(workerData) {
+    workerData.startupTimeout = null;
+    if (workerData.workerAlive) {
+      return;
+    }
+    const { rejectResult, writer } = workerData;
+    terminateWorker(workerData);
+    workerData.worker = null;
+    if (rejectResult) {
+      const error = new Error(ERR_WORKER_STARTUP_TIMEOUT);
+      error.workerStartupFailed = true;
+      rejectResult(error);
+      if (writer) {
+        writer.releaseLock();
+      }
+    }
+  }
+  function clearStartupTimeout(workerData) {
+    const { startupTimeout } = workerData;
+    if (startupTimeout) {
+      clearTimeout(startupTimeout);
+      workerData.startupTimeout = null;
+    }
+  }
+  function onWorkerError(event, workerData) {
+    if (event.preventDefault) {
+      event.preventDefault();
+    }
+    clearStartupTimeout(workerData);
+    const { workerAlive, rejectResult, writer, onTaskFinished } = workerData;
+    terminateWorker(workerData);
+    if (!workerAlive) {
+      workerData.worker = null;
+    }
+    let error = event.error || new Error(event.message || ERROR_EVENT_TYPE);
+    if (!workerAlive) {
+      error = Object.assign(new Error(error.message || ERROR_EVENT_TYPE), { workerStartupFailed: true });
+      workerData.startupError = error;
+    }
+    if (rejectResult) {
+      rejectResult(error);
+      if (writer) {
+        writer.releaseLock();
+      }
+      if (workerAlive) {
+        onTaskFinished();
+      }
+    }
+  }
+  function sendMessage(message, { worker, writer }) {
+    try {
+      const { value } = message;
+      if (value) {
+        message.value = toExactUint8Array(value);
+        try {
+          worker.postMessage(message, [message.value.buffer]);
+        } catch {
+          worker.postMessage(message);
+        }
+      } else {
+        worker.postMessage(message);
+      }
+    } catch (error) {
+      if (writer) {
+        writer.releaseLock();
+      }
+      throw error;
+    }
+  }
+  async function onMessage({ data }, workerData) {
+    const { type, value, messageId, result, error, errorValue } = data;
+    const { reader, writer, resolveResult, rejectResult, onTaskFinished, generation } = workerData;
+    const stale = () => workerData.generation != generation;
+    try {
+      if (error) {
+        fail(getResponseError(error, errorValue));
+      } else {
+        if (type == MESSAGE_PULL) {
+          const { value: value2, done } = await reader.read();
+          if (!stale()) {
+            sendMessage({ type: MESSAGE_DATA, value: value2, done, messageId }, workerData);
+          }
+        }
+        if (type == MESSAGE_DATA) {
+          const chunk = new Uint8Array(value);
+          await writer.ready;
+          await writer.write(chunk);
+          if (!stale()) {
+            sendMessage({ type: MESSAGE_ACK_DATA, messageId }, workerData);
+          }
+        }
+        if (type == MESSAGE_CLOSE) {
+          succeed(result);
+        }
+      }
+    } catch (error2) {
+      if (!stale()) {
+        terminateWorker(workerData);
+        fail(error2);
+      }
+    }
+    function fail(error2) {
+      if (!stale()) {
+        rejectResult(error2);
+        releaseWriter();
+        if (!(isErrorObject(error2) && error2.codecImportFailed)) {
+          onTaskFinished();
+        }
+      }
+    }
+    function succeed(result2) {
+      if (!stale()) {
+        resolveResult(result2);
+        releaseWriter();
+        onTaskFinished();
+      }
+    }
+    function releaseWriter() {
+      if (writer) {
+        writer.releaseLock();
+      }
+    }
+  }
+  function getResponseError(errorData, errorValue) {
+    const { message, stack, code, name, outputSize, cause, codecImportFailed } = errorData;
+    let responseError;
+    if (errorValue) {
+      responseError = errorValue.value;
+    } else {
+      responseError = Object.assign(new Error(message), { stack, code, name });
+    }
+    if (isErrorObject(responseError)) {
+      try {
+        if (outputSize !== UNDEFINED_VALUE) {
+          responseError.outputSize = outputSize;
+        }
+        if (codecImportFailed) {
+          responseError.codecImportFailed = true;
+        }
+        if (cause) {
+          if (!isErrorObject(responseError.cause)) {
+            responseError.cause = Object.assign(new Error(cause.message), { name: cause.name });
+          }
+          if (cause.code !== UNDEFINED_VALUE && responseError.cause.code !== cause.code) {
+            responseError.cause.code = cause.code;
+          }
+        }
+        if (errorValue) {
+          if (responseError.name !== name) {
+            responseError.name = name;
+          }
+          if (responseError.code !== code) {
+            responseError.code = code;
+          }
+        }
+      } catch {
+      }
+    }
+    return responseError;
+  }
+
+  // node_modules/@zip.js/zip.js/lib/zip-core-reader.js
+  init_zip_reader();
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-writer.js
+  init_constants();
+  init_configuration();
+  init_codec_registry();
+  init_codec_worker();
+  init_codec_pool();
+  init_io();
+  init_encode_text();
+  init_array();
+  init_warnings();
+  init_compatible_streams();
+  init_error();
+  init_zip_entry();
+  init_options();
+  var ERR_DUPLICATED_NAME = "File already exists";
+  var ERR_INVALID_COMMENT = "Zip file comment exceeds 64KB";
+  var ERR_INVALID_COMMENT_TYPE = "Invalid zip file comment (must be a Uint8Array)";
+  var ERR_INVALID_ENTRY_COMMENT = "File entry comment exceeds 64KB";
+  var ERR_INVALID_ENTRY_COMMENT_TYPE = "Invalid file entry comment (must be a string)";
+  var ERR_INVALID_DATE = "Invalid date (must be a valid Date instance)";
+  var ERR_INVALID_ENTRY_NAME = "File entry name exceeds 64KB";
+  var ERR_INVALID_VERSION = "Version exceeds 65535";
+  var ERR_INVALID_ENCRYPTION_STRENGTH = "The strength must equal 1, 2, or 3";
+  var ERR_UNSUPPORTED_ENCRYPTION_USDZ = "Encryption is not supported in USDZ files";
+  var ERR_UNSUPPORTED_SPLIT_USDZ = "Split zip files are not supported in USDZ files";
+  var ERR_UNSUPPORTED_ENCRYPTION_PASS_THROUGH = "Encryption is not supported when the 'passThrough' option is set to true (use 'compressed' instead)";
+  var ERR_INVALID_EXTRAFIELD = "Invalid extra field (must be a Map)";
+  var ERR_INVALID_EXTRAFIELD_TYPE = "Invalid extra field type (must be integer 0..65535)";
+  var ERR_INVALID_EXTRAFIELD_DATA_TYPE = "Invalid extra field data (must be a Uint8Array)";
+  var ERR_INVALID_EXTRAFIELD_DATA = "Extra field data exceeds 64KB";
+  var MIN_UNIX_TIME = -2147483648;
+  var MAX_UNIX_TIME = 2147483647;
+  var MIN_NTFS_TIME = BigInt(0);
+  var MAX_NTFS_TIME = BigInt("0x7fffffffffffffff");
+  var ERR_UNSUPPORTED_FORMAT = "Zip64 is not supported (set the 'zip64' option to 'true')";
+  var ERR_UNDEFINED_UNCOMPRESSED_SIZE = "Undefined uncompressed size";
+  var ERR_UNDEFINED_COMPRESSION_METHOD = "Undefined compression method";
+  var ERR_UNDEFINED_CRC32 = "Undefined CRC32";
+  var ERR_UNDEFINED_READER = "Undefined reader";
+  var ERR_INVALID_READER = "Invalid reader (must be a Reader instance, a ReadableStream instance, or an object with a 'readable' property)";
+  var ERR_ZIP_NOT_EMPTY = "Zip file not empty";
+  var ERR_INVALID_UID = "Invalid uid (must be integer 0..2^32-1)";
+  var ERR_INVALID_GID = "Invalid gid (must be integer 0..2^32-1)";
+  var ERR_INVALID_UNIX_MODE = "Invalid UNIX mode (must be integer 0..65535)";
+  var ERR_INVALID_UNIX_EXTRA_FIELD_TYPE = "Invalid unixExtraFieldType (must be 'infozip' or 'unix')";
+  var ERR_INVALID_UNIX_ID_SIZE = "uid/gid must be 0..65535 for unixExtraFieldType 'unix' (use 'infozip' for larger ids)";
+  var ERR_INVALID_MSDOS_ATTRIBUTES = "Invalid msdosAttributesRaw (must be integer 0..255)";
+  var ERR_INVALID_MSDOS_DATA = "Invalid msdosAttributes (must be an object with boolean flags)";
+  var ERR_INVALID_LEVEL = "Invalid level (must be integer 0..9)";
+  var ERR_INVALID_UNCOMPRESSED_SIZE_OPTION = "Invalid uncompressedSize option (must be a non-negative integer)";
+  var ERR_INVALID_SIGNATURE_DATA = "Signature data exceeds 64KB";
+  var ERR_INVALID_ENTRY = "Invalid entry option (must be an entry returned by ZipReader#getEntries())";
+  var ERR_ZIP_CRYPTO_LAST_MOD_DATE = "The last modification date of an entry encrypted with ZipCrypto cannot be changed when passThrough is set";
+  var WARNING_COMPRESSION_UNAVAILABLE = "compression unavailable";
+  var WARNING_CLAMPED_LAST_MODIFICATION_DATE = "clamped last modification date";
+  var EXTRAFIELD_DATA_AES = new Uint8Array([7, 0, 2, 0, 65, 69, 3, 0, 0]);
+  var EXTRAFIELD_OFFSET_AES_VENDOR_VERSION = 4;
+  var EXTRAFIELD_OFFSET_AES_COMPRESSION_METHOD = 9;
+  var EXTRAFIELD_USDZ_MAX_LENGTH = 67;
+  var MIN_PRINTABLE_ASCII_CHARACTER_CODE = 32;
+  var MAX_PRINTABLE_ASCII_CHARACTER_CODE = 126;
+  var VENDOR_VERSION_AE_12 = 1;
+  var INFOZIP_EXTRA_FIELD_TYPE = "infozip";
+  var UNIX_EXTRA_FIELD_TYPE = "unix";
+  var LEVEL_BY_BITFLAG_LEVEL = [8, 9, 5, 3];
+  var MAX_LEVEL = 9;
+  var workers = 0;
+  var pendingEntries = [];
+  var ZipWriter = class {
+    constructor(writer, options = {}) {
+      writer = new GenericWriter(writer);
+      const { availableSize = INFINITY_VALUE, maxSize = INFINITY_VALUE } = writer;
+      const addSplitZipSignature = availableSize > 0 && availableSize !== INFINITY_VALUE && maxSize > 0 && maxSize !== INFINITY_VALUE;
+      if (addSplitZipSignature && options[OPTION_USDZ]) {
+        throw new Error(ERR_UNSUPPORTED_SPLIT_USDZ);
+      }
+      Object.assign(this, {
+        writer,
+        addSplitZipSignature,
+        options,
+        fileEntries: /* @__PURE__ */ new Map(),
+        filenames: /* @__PURE__ */ new Set(),
+        offset: options[OPTION_OFFSET] === UNDEFINED_VALUE ? writer.size || writer.writable.size || 0 : options[OPTION_OFFSET],
+        initialOffset: options[OPTION_OFFSET] === UNDEFINED_VALUE ? 0 : options[OPTION_OFFSET] - (writer.size || writer.writable.size || 0),
+        pendingAddFileCalls: /* @__PURE__ */ new Set(),
+        pendingErrors: [],
+        warnings: [],
+        bufferedWrites: 0,
+        directWrites: 0,
+        lastFileEntry: UNDEFINED_VALUE,
+        archiveClosed: false
       });
     }
-    async getDataFromFile(file) {
-      return new Promise((resolve2, reject) => {
-        const reader = new FileReader();
-        reader.readAsDataURL(file);
-        reader.onload = () => {
-          const result = typeof reader.result === "string" ? reader.result : "";
-          const splittedResult = result.split("base64,");
-          const base64 = splittedResult[1] || "";
-          resolve2(base64);
-        };
-        reader.onerror = (error) => {
-          reject(error);
-        };
-      });
+    prependZip(reader) {
+      return watchPromiseError(this, prependZipEntries(this, reader));
     }
-    getNameFromUrl(file) {
-      return file.name;
+    appendZip(reader, options = {}) {
+      return watchPromiseError(this, appendZipEntries(this, reader, options));
     }
-    getMimeTypeFromUrl(file) {
-      return file.type;
+    add(name = "", reader, options = {}) {
+      const zipWriter = this;
+      const { pendingAddFileCalls } = zipWriter;
+      const promiseAddFile = addFileEntry(zipWriter, name, reader, options);
+      pendingAddFileCalls.add(promiseAddFile);
+      const deletePendingAddFileCall = () => pendingAddFileCalls.delete(promiseAddFile);
+      Promise.prototype.then.call(promiseAddFile, deletePendingAddFileCall, deletePendingAddFileCall);
+      return watchPromiseError(zipWriter, promiseAddFile);
     }
-    getSizeFromUrl(file) {
-      return file.size;
+    remove(entry) {
+      const { filenames, fileEntries } = this;
+      if (typeof entry == STRING_TYPE) {
+        entry = fileEntries.get(entry);
+      }
+      if (entry && entry.filename !== UNDEFINED_VALUE) {
+        const { filename } = entry;
+        if (filenames.has(filename) && fileEntries.has(filename)) {
+          filenames.delete(filename);
+          fileEntries.delete(filename);
+          return true;
+        }
+      }
+      return false;
     }
-    async wait(delayMs) {
-      return new Promise((resolve2) => setTimeout(resolve2, delayMs));
+    close(comment = EMPTY_UINT8_ARRAY, options = {}) {
+      const zipWriter = this;
+      if (zipWriter.archiveClosed) {
+        return Promise.resolve(getWriterData(zipWriter.writer));
+      }
+      if (!zipWriter.pendingClose) {
+        zipWriter.pendingClose = closeArchive(zipWriter, comment, options).finally(() => zipWriter.pendingClose = UNDEFINED_VALUE);
+      }
+      return zipWriter.pendingClose;
+    }
+    [SYMBOL_ASYNC_DISPOSE]() {
+      return this.close();
     }
   };
+  async function closeArchive(zipWriter, comment, options) {
+    const { pendingAddFileCalls, writer } = zipWriter;
+    const { writable } = writer;
+    if (!(comment instanceof Uint8Array)) {
+      throw new Error(ERR_INVALID_COMMENT_TYPE);
+    }
+    if (getLength(comment) > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_COMMENT);
+    }
+    while (pendingAddFileCalls.size) {
+      await Promise.allSettled(Array.from(pendingAddFileCalls));
+    }
+    await Promise.allSettled(zipWriter.pendingErrors.map((watcher) => watcher.recorded));
+    const unobservedWatchers = zipWriter.pendingErrors.filter((watcher) => watcher.failed && !watcher.observed);
+    if (unobservedWatchers.length) {
+      const unobservedErrors = unobservedWatchers.map((watcher) => watcher.error);
+      unobservedWatchers.forEach((watcher) => watcher.observed = true);
+      const [error] = unobservedErrors;
+      try {
+        error.entryErrors = unobservedErrors;
+      } catch {
+      }
+      throw error;
+    }
+    await closeFile(zipWriter, comment, options);
+    zipWriter.archiveClosed = true;
+    const preventClose = !ownsWritable(writer) && getOptionValue2(zipWriter, options, OPTION_PREVENT_CLOSE);
+    if (!preventClose) {
+      await writable.getWriter().close();
+    }
+    return getWriterData(writer);
+  }
+  var WatchedPromise = class extends Promise {
+    then(onFulfilled, onRejected) {
+      const { watcher } = this;
+      if (watcher) {
+        watcher.observed = true;
+      }
+      return super.then(onFulfilled, onRejected);
+    }
+  };
+  function getWriterData(writer) {
+    return writer.getData ? writer.getData() : writer.writable;
+  }
+  function watchPromiseError(zipWriter, promise) {
+    const watchedPromise = new WatchedPromise((resolve2, reject) => Promise.prototype.then.call(promise, resolve2, reject));
+    const watcher = {};
+    watchedPromise.watcher = watcher;
+    watcher.recorded = Promise.prototype.then.call(
+      watchedPromise,
+      UNDEFINED_VALUE,
+      (error) => Object.assign(watcher, { failed: true, error })
+    );
+    zipWriter.pendingErrors.push(watcher);
+    return watchedPromise;
+  }
+  async function appendZipEntries(zipWriter, reader, options = {}) {
+    const { pendingAddFileCalls, filenames, fileEntries } = zipWriter;
+    const filter = checkFunctionOption(options.filter);
+    const readerOptions = checkReaderOptionsObject(options.readerOptions);
+    while (pendingAddFileCalls.size) {
+      await Promise.allSettled(Array.from(pendingAddFileCalls));
+    }
+    let resolveAppendZip;
+    const promiseAppendZip = new Promise((resolve2) => resolveAppendZip = resolve2);
+    pendingAddFileCalls.add(promiseAppendZip);
+    const appendedFilenames = [];
+    let releaseLockWriter;
+    try {
+      reader = new GenericReader(reader);
+      await initStream(reader);
+      if (reader.size === UNDEFINED_VALUE || !reader.readUint8Array) {
+        reader = new BlobReader(await streamToBlob(reader.readable));
+        await initStream(reader);
+      }
+      const { ZipReader: ZipReader2, getEntryDataDescriptorLength: getEntryDataDescriptorLength2 } = await Promise.resolve().then(() => (init_zip_reader(), zip_reader_exports));
+      const zipReader = new ZipReader2(reader, readerOptions);
+      const keptEntries = [];
+      let entries;
+      try {
+        entries = await zipReader.getEntries();
+        for (const entry of entries) {
+          if (!filter || await filter(entry, getExistingEntry(fileEntries, entry.filename))) {
+            keptEntries.push(entry);
+          }
+        }
+      } finally {
+        await zipReader.close();
+      }
+      await initStream(zipWriter.writer);
+      const { directoryOffset, entriesMissingZip64ExtraField } = zipReader;
+      keptEntries.forEach((entry) => {
+        const { filename } = entry;
+        if (entriesMissingZip64ExtraField.has(entry)) {
+          throw new Error(ERR_EXTRAFIELD_ZIP64_NOT_FOUND);
+        }
+        if (filenames.has(filename)) {
+          throw new Error(ERR_DUPLICATED_NAME);
+        }
+        filenames.add(filename);
+        appendedFilenames.push(filename);
+      });
+      zipWriter.writerLocked = true;
+      const { lockWriter } = zipWriter;
+      zipWriter.lockWriter = new Promise((resolve2) => releaseLockWriter = () => {
+        zipWriter.writerLocked = false;
+        resolve2();
+      });
+      await lockWriter;
+      if (zipWriter.addSplitZipSignature) {
+        delete zipWriter.addSplitZipSignature;
+        if (filter || !await startsWithSplitZipSignature2(reader)) {
+          await writeData(zipWriter.writer, getSplitZipSignatureArray());
+          zipWriter.offset += SPLIT_ZIP_FILE_SIGNATURE_LENGTH;
+        }
+      }
+      const entryPositions = await copyZipData(zipWriter, reader, entries, keptEntries, directoryOffset, Boolean(filter), getEntryDataDescriptorLength2);
+      keptEntries.forEach((entry) => {
+        const {
+          version,
+          rawLastModDate,
+          rawFilename,
+          rawBitFlag,
+          uncompressedSize,
+          compressedSize,
+          extraFieldZip64
+        } = entry;
+        let {
+          compressionMethod,
+          rawExtraField
+        } = entry;
+        rawExtraField = removeExtraFieldZip64(rawExtraField || EMPTY_UINT8_ARRAY);
+        if (entry.extraFieldAES) {
+          compressionMethod = COMPRESSION_METHOD_AES;
+        }
+        const extraFieldLength = getLength(rawExtraField);
+        const zip64UncompressedSize = Boolean(extraFieldZip64) && extraFieldZip64.uncompressedSize !== UNDEFINED_VALUE;
+        const zip64CompressedSize = Boolean(extraFieldZip64) && extraFieldZip64.compressedSize !== UNDEFINED_VALUE;
+        const {
+          headerArray,
+          headerView
+        } = getHeaderArrayData({
+          version,
+          bitFlag: rawBitFlag,
+          compressionMethod,
+          uncompressedSize,
+          compressedSize,
+          rawLastModDate,
+          rawFilename,
+          zip64CompressedSize,
+          zip64UncompressedSize,
+          extraFieldLength
+        });
+        const { crc32 } = entry;
+        if (crc32 !== UNDEFINED_VALUE) {
+          setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
+        }
+        const { offset, diskNumberStart } = entryPositions.get(entry);
+        fileEntries.set(entry.filename, Object.assign({}, entry, {
+          zip64Enabled: true,
+          zip64UncompressedSize,
+          zip64CompressedSize,
+          offset,
+          diskNumberStart,
+          zip64DiskNumberStart: false,
+          rawExtraFieldZip64: EMPTY_UINT8_ARRAY,
+          rawExtraFieldAES: EMPTY_UINT8_ARRAY,
+          rawExtraFieldExtendedTimestamp: EMPTY_UINT8_ARRAY,
+          rawExtraFieldNTFS: EMPTY_UINT8_ARRAY,
+          rawExtraFieldUnix: EMPTY_UINT8_ARRAY,
+          rawCentralExtraFieldUnix: EMPTY_UINT8_ARRAY,
+          rawExtraField,
+          rawCentralExtraField: EMPTY_UINT8_ARRAY,
+          headerArray,
+          headerView
+        }));
+      });
+    } catch (error) {
+      appendedFilenames.forEach((filename) => filenames.delete(filename));
+      throw error;
+    } finally {
+      resolveAppendZip();
+      pendingAddFileCalls.delete(promiseAppendZip);
+      if (releaseLockWriter) {
+        releaseLockWriter();
+      }
+    }
+  }
+  function getExistingEntry(fileEntries, filename) {
+    const fileEntry = fileEntries.get(filename);
+    return fileEntry ? new Entry(fileEntry) : UNDEFINED_VALUE;
+  }
+  async function prependZipEntries(zipWriter, reader) {
+    if (zipWriter.filenames.size) {
+      throw new Error(ERR_ZIP_NOT_EMPTY);
+    }
+    await appendZipEntries(zipWriter, reader);
+  }
+  async function addFileEntry(zipWriter, name, reader, options) {
+    options = Object.assign({}, options);
+    const entry = options[OPTION_ENTRY];
+    if (entry !== UNDEFINED_VALUE) {
+      const { entryOptions, passThroughOptions } = getSourceEntryOptions(
+        entry,
+        checkPassThroughOption(getOptionValue2(zipWriter, options, OPTION_PASS_THROUGH)),
+        getOptionValue2(zipWriter, options, PROPERTY_NAME_LAST_MODIFICATION_DATE)
+      );
+      delete options[OPTION_ENTRY];
+      options = Object.assign(entryOptions, passThroughOptions, options);
+    }
+    if (getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY) && !name.endsWith(DIRECTORY_SIGNATURE)) {
+      name += DIRECTORY_SIGNATURE;
+    }
+    if (zipWriter.filenames.has(name)) {
+      throw new Error(ERR_DUPLICATED_NAME);
+    }
+    zipWriter.filenames.add(name);
+    if (workers < getConfiguration().maxWorkers) {
+      workers++;
+    } else {
+      await new Promise((resolve2) => pendingEntries.push(resolve2));
+    }
+    try {
+      return await addFile(zipWriter, name, reader, options);
+    } catch (error) {
+      zipWriter.filenames.delete(name);
+      throw error;
+    } finally {
+      const pendingEntry = pendingEntries.shift();
+      if (pendingEntry) {
+        pendingEntry();
+      } else {
+        workers--;
+      }
+    }
+  }
+  async function addFile(zipWriter, name, reader, options) {
+    const attributesInfo = resolveAttributes(zipWriter, name, options);
+    ({ name } = attributesInfo);
+    const metadataInfo = resolveMetadata(zipWriter, name, options);
+    const { comment } = metadataInfo;
+    const extraField = options[PROPERTY_NAME_EXTRA_FIELD];
+    zipWriter.fileEntries.set(name, UNDEFINED_VALUE);
+    const previousFileEntry = zipWriter.lastFileEntry;
+    const pendingFileEntry = {};
+    let releaseLockFileEntry;
+    if (metadataInfo.resolvedOptions.keepOrder) {
+      pendingFileEntry.lockFileEntry = new Promise((resolve2) => releaseLockFileEntry = resolve2);
+    }
+    zipWriter.lastFileEntry = pendingFileEntry;
+    let fileEntry;
+    try {
+      const { resolvedOptions } = metadataInfo;
+      if (resolvedOptions.level != 0 && resolvedOptions.compressionMethod === UNDEFINED_VALUE && !resolvedOptions.passThroughCompression && !await supportsDeflate(getConfiguration())) {
+        resolvedOptions.level = 0;
+        addWarning(zipWriter.warnings, WARNING_COMPRESSION_UNAVAILABLE, name);
+      }
+      const sizesInfo = await resolveSizes(zipWriter, reader, metadataInfo, options);
+      ({ reader } = sizesInfo);
+      const diskOffset = getDiskOffset2(zipWriter.writer);
+      const diskNumber = getDiskNumber(zipWriter.writer);
+      let crc32 = options.crc32 === UNDEFINED_VALUE ? options[PROPERTY_NAME_SIGNATURE] : options.crc32;
+      const storesAE2 = sizesInfo.resolvedOptions.encrypted && !resolvedOptions.zipCrypto;
+      if (resolvedOptions.passThroughCompression && !resolvedOptions.passThroughEncryption && storesAE2) {
+        crc32 = UNDEFINED_VALUE;
+      }
+      if (resolvedOptions.passThroughCompression && reader && !storesAE2 && crc32 === UNDEFINED_VALUE) {
+        throw new Error(ERR_UNDEFINED_CRC32);
+      }
+      options = Object.assign({}, options, attributesInfo.resolvedOptions, metadataInfo.resolvedOptions, sizesInfo.resolvedOptions, {
+        signature: options[PROPERTY_NAME_SIGNATURE],
+        crc32,
+        offset: zipWriter.offset - diskOffset,
+        diskNumberStart: diskNumber,
+        [OPTION_USDZ]: zipWriter.options[OPTION_USDZ]
+      });
+      const headerInfo = getHeaderInfo(options);
+      if (headerInfo.lastModDateClamped) {
+        addWarning(zipWriter.warnings, WARNING_CLAMPED_LAST_MODIFICATION_DATE, name);
+      }
+      const dataDescriptorInfo = getDataDescriptorInfo(options);
+      const metadataSize = getLength(headerInfo.localHeaderArray, dataDescriptorInfo.dataDescriptorArray);
+      fileEntry = await getFileEntry(zipWriter, name, reader, {
+        headerInfo,
+        dataDescriptorInfo,
+        metadataSize,
+        fileEntry: pendingFileEntry,
+        previousFileEntry,
+        releaseLockFileEntry
+      }, options);
+    } catch (error) {
+      zipWriter.fileEntries.delete(name);
+      throw error;
+    } finally {
+      if (releaseLockFileEntry) {
+        releaseLockFileEntry(previousFileEntry && previousFileEntry.lockFileEntry);
+      }
+    }
+    Object.assign(fileEntry, {
+      name,
+      comment,
+      extraField
+    });
+    return new Entry(fileEntry);
+  }
+  function getSourceEntryOptions(entry, passThrough, lastModDateOverride) {
+    if (entry === null || typeof entry != OBJECT_TYPE || Array.isArray(entry)) {
+      throw new Error(ERR_INVALID_ENTRY);
+    }
+    const {
+      externalFileAttributes,
+      versionMadeBy,
+      comment,
+      lastModDate,
+      rawLastModDate,
+      creationDate,
+      lastAccessDate,
+      uncompressedSize,
+      encrypted,
+      zipCrypto,
+      crc32,
+      compressionMethod,
+      extraFieldAES,
+      extraFieldUnix,
+      internalFileAttributes,
+      extraField,
+      bitFlag,
+      directory,
+      uid,
+      gid
+    } = entry;
+    const entryOptions = {
+      externalFileAttributes,
+      versionMadeBy,
+      comment,
+      lastModDate,
+      creationDate,
+      lastAccessDate,
+      internalFileAttributes,
+      directory
+    };
+    if (bitFlag && bitFlag.languageEncodingFlag) {
+      entryOptions[OPTION_USE_UNICODE_FILE_NAMES] = true;
+    }
+    const userExtraField = getUserExtraField(extraField);
+    if (userExtraField) {
+      entryOptions[PROPERTY_NAME_EXTRA_FIELD] = userExtraField;
+    }
+    if (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE) {
+      Object.assign(entryOptions, {
+        uid,
+        gid,
+        unixExtraFieldType: extraFieldUnix ? UNIX_EXTRA_FIELD_TYPE : INFOZIP_EXTRA_FIELD_TYPE
+      });
+    }
+    const passThroughOptions = {};
+    if (passThrough && !directory) {
+      Object.assign(passThroughOptions, {
+        uncompressedSize,
+        crc32,
+        compressionMethod
+      });
+      if (passThrough !== PASS_THROUGH_COMPRESSED) {
+        Object.assign(passThroughOptions, {
+          encrypted,
+          zipCrypto,
+          encryptionStrength: extraFieldAES ? extraFieldAES.strength : UNDEFINED_VALUE
+        });
+      }
+      if (bitFlag) {
+        passThroughOptions.dataDescriptor = bitFlag.dataDescriptor;
+        passThroughOptions[OPTION_LEVEL] = LEVEL_BY_BITFLAG_LEVEL[bitFlag.level];
+      }
+      if (lastModDateOverride === UNDEFINED_VALUE) {
+        passThroughOptions.rawLastModDate = rawLastModDate;
+      } else if (passThrough !== PASS_THROUGH_COMPRESSED && zipCrypto && (!bitFlag || bitFlag.dataDescriptor) && lastModDateOverride instanceof Date && getDosTimeHighByte(lastModDateOverride) != (rawLastModDate >>> 8 & MAX_8_BITS)) {
+        throw new Error(ERR_ZIP_CRYPTO_LAST_MOD_DATE);
+      }
+    }
+    return { entryOptions, passThroughOptions };
+  }
+  function getDosTimeHighByte(lastModDate) {
+    let dosLastModDate = new Date(Math.ceil(Math.floor(lastModDate.getTime() / 1e3) / 2) * 2e3);
+    if (dosLastModDate < MIN_DATE) {
+      dosLastModDate = MIN_DATE;
+    } else if (dosLastModDate > MAX_DATE) {
+      dosLastModDate = MAX_DATE;
+    }
+    return (dosLastModDate.getHours() << 3 | dosLastModDate.getMinutes() >> 3) & MAX_8_BITS;
+  }
+  function resolveAttributes(zipWriter, name, options) {
+    let msDosCompatible = getOptionValue2(zipWriter, options, PROPERTY_NAME_MS_DOS_COMPATIBLE);
+    let versionMadeBy = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION_MADE_BY, msDosCompatible ? VERSION_MADE_BY_MSDOS : VERSION_MADE_BY_UNIX);
+    const executable = getOptionValue2(zipWriter, options, PROPERTY_NAME_EXECUTABLE);
+    const uid = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_UID);
+    const gid = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_GID);
+    let unixMode = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_UNIX_MODE);
+    let unixExtraFieldType = getOptionValue2(zipWriter, options, OPTION_UNIX_EXTRA_FIELD_TYPE);
+    let setuid = getOptionValue2(zipWriter, options, PROPERTY_NAME_SETUID);
+    let setgid = getOptionValue2(zipWriter, options, PROPERTY_NAME_SETGID);
+    let sticky = getOptionValue2(zipWriter, options, PROPERTY_NAME_STICKY);
+    checkIntegerOption(uid, MAX_32_BITS, ERR_INVALID_UID);
+    checkIntegerOption(gid, MAX_32_BITS, ERR_INVALID_GID);
+    checkIntegerOption(unixMode, MAX_16_BITS, ERR_INVALID_UNIX_MODE);
+    if (unixExtraFieldType !== UNDEFINED_VALUE && unixExtraFieldType !== INFOZIP_EXTRA_FIELD_TYPE && unixExtraFieldType !== UNIX_EXTRA_FIELD_TYPE) {
+      throw new Error(ERR_INVALID_UNIX_EXTRA_FIELD_TYPE);
+    }
+    if (unixExtraFieldType === UNIX_EXTRA_FIELD_TYPE && (uid !== UNDEFINED_VALUE && uid > MAX_16_BITS || gid !== UNDEFINED_VALUE && gid > MAX_16_BITS)) {
+      throw new Error(ERR_INVALID_UNIX_ID_SIZE);
+    }
+    if (unixExtraFieldType === UNDEFINED_VALUE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
+      unixExtraFieldType = INFOZIP_EXTRA_FIELD_TYPE;
+    }
+    let msdosAttributesRaw = getNumberOptionValue(zipWriter, options, PROPERTY_NAME_MSDOS_ATTRIBUTES_RAW);
+    let msdosAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_MSDOS_ATTRIBUTES);
+    const hasUnixMetadata = uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE || unixMode !== UNDEFINED_VALUE || unixExtraFieldType || executable;
+    const hasMsDosProvided = msdosAttributesRaw !== UNDEFINED_VALUE || msdosAttributes !== UNDEFINED_VALUE;
+    if (hasUnixMetadata) {
+      msDosCompatible = false;
+      versionMadeBy = versionMadeBy & MAX_8_BITS | VERSION_MADE_BY_UNIX;
+    } else if (hasMsDosProvided) {
+      msDosCompatible = true;
+      versionMadeBy = versionMadeBy & MAX_8_BITS;
+    }
+    checkIntegerOption(msdosAttributesRaw, MAX_8_BITS, ERR_INVALID_MSDOS_ATTRIBUTES);
+    if (msdosAttributes && (typeof msdosAttributes !== OBJECT_TYPE || Array.isArray(msdosAttributes))) {
+      throw new Error(ERR_INVALID_MSDOS_DATA);
+    }
+    if (versionMadeBy > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_VERSION);
+    }
+    let externalFileAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_EXTERNAL_FILE_ATTRIBUTES);
+    const externalFileAttributesProvided = externalFileAttributes !== UNDEFINED_VALUE;
+    if (!externalFileAttributesProvided) {
+      externalFileAttributes = 0;
+    }
+    if (!options[PROPERTY_NAME_DIRECTORY] && name.endsWith(DIRECTORY_SIGNATURE)) {
+      options[PROPERTY_NAME_DIRECTORY] = true;
+    }
+    const directory = getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY);
+    if (directory) {
+      if (!name.endsWith(DIRECTORY_SIGNATURE)) {
+        name += DIRECTORY_SIGNATURE;
+      }
+      if (!externalFileAttributesProvided) {
+        externalFileAttributes = FILE_ATTR_MSDOS_DIR_MASK;
+        if (!msDosCompatible) {
+          externalFileAttributes |= (FILE_ATTR_UNIX_TYPE_DIR | FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_DEFAULT_MASK) << 16;
+        }
+      }
+    } else if (!msDosCompatible && !externalFileAttributesProvided) {
+      if (executable) {
+        externalFileAttributes = (FILE_ATTR_UNIX_EXECUTABLE_MASK | FILE_ATTR_UNIX_DEFAULT_MASK) << 16;
+      } else {
+        externalFileAttributes = FILE_ATTR_UNIX_DEFAULT_MASK << 16;
+      }
+    }
+    if (!msDosCompatible) {
+      const unixModeProvided = unixMode !== UNDEFINED_VALUE || Boolean(setuid || setgid || sticky);
+      const defaultUnixMode = externalFileAttributes >> 16 & MAX_16_BITS;
+      unixMode = unixMode === UNDEFINED_VALUE ? defaultUnixMode : unixMode & MAX_16_BITS;
+      if (setuid) {
+        unixMode |= FILE_ATTR_UNIX_SETUID_MASK;
+      } else {
+        setuid = Boolean(unixMode & FILE_ATTR_UNIX_SETUID_MASK);
+      }
+      if (setgid) {
+        unixMode |= FILE_ATTR_UNIX_SETGID_MASK;
+      } else {
+        setgid = Boolean(unixMode & FILE_ATTR_UNIX_SETGID_MASK);
+      }
+      if (sticky) {
+        unixMode |= FILE_ATTR_UNIX_STICKY_MASK;
+      } else {
+        sticky = Boolean(unixMode & FILE_ATTR_UNIX_STICKY_MASK);
+      }
+      if (!externalFileAttributesProvided || unixModeProvided) {
+        if (directory) {
+          unixMode = unixMode & ~FILE_ATTR_UNIX_TYPE_MASK | FILE_ATTR_UNIX_TYPE_DIR;
+        } else if (!(unixMode & FILE_ATTR_UNIX_TYPE_MASK)) {
+          unixMode |= FILE_ATTR_UNIX_TYPE_FILE;
+        }
+        externalFileAttributes = (unixMode & MAX_16_BITS) << 16 | externalFileAttributes & MAX_16_BITS;
+      }
+    }
+    ({ msdosAttributesRaw, msdosAttributes } = normalizeMsdosAttributes(msdosAttributesRaw, msdosAttributes));
+    if (hasMsDosProvided) {
+      externalFileAttributes = externalFileAttributes & MAX_32_BITS | msdosAttributesRaw & MAX_8_BITS;
+    }
+    const unixExternalUpper = externalFileAttributes >> 16 & MAX_16_BITS;
+    const symlink = unixMode !== UNDEFINED_VALUE && (unixMode & FILE_ATTR_UNIX_TYPE_MASK) == FILE_ATTR_UNIX_TYPE_SYMLINK;
+    return {
+      name,
+      resolvedOptions: {
+        versionMadeBy,
+        msDosCompatible: Boolean(msDosCompatible),
+        externalFileAttributes,
+        unixExternalUpper,
+        uid,
+        gid,
+        unixMode,
+        unixExtraFieldType,
+        symlink,
+        setuid,
+        setgid,
+        sticky,
+        msdosAttributesRaw,
+        msdosAttributes
+      }
+    };
+  }
+  function resolveMetadata(zipWriter, name, options) {
+    const encode2 = getFunctionOptionValue2(zipWriter, options, OPTION_ENCODE_TEXT) || encodeText;
+    let rawFilename = encode2(name, TEXT_TYPE_FILENAME);
+    if (rawFilename === UNDEFINED_VALUE) {
+      rawFilename = encodeText(name);
+    }
+    if (getLength(rawFilename) > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_ENTRY_NAME);
+    }
+    const comment = options[PROPERTY_NAME_COMMENT] || "";
+    if (typeof comment != STRING_TYPE) {
+      throw new Error(ERR_INVALID_ENTRY_COMMENT_TYPE);
+    }
+    let rawComment = encode2(comment, TEXT_TYPE_COMMENT);
+    if (rawComment === UNDEFINED_VALUE) {
+      rawComment = encodeText(comment);
+    }
+    if (getLength(rawComment) > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_ENTRY_COMMENT);
+    }
+    const version = getOptionValue2(zipWriter, options, PROPERTY_NAME_VERSION);
+    if (version !== UNDEFINED_VALUE && version > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_VERSION);
+    }
+    const lastModDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_LAST_MODIFICATION_DATE, /* @__PURE__ */ new Date());
+    const rawLastModDate = getOptionValue2(zipWriter, options, PROPERTY_NAME_RAW_LAST_MODIFICATION_DATE);
+    const lastAccessDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_LAST_ACCESS_DATE);
+    const creationDate = getDateOptionValue(zipWriter, options, PROPERTY_NAME_CREATION_DATE);
+    const internalFileAttributes = getOptionValue2(zipWriter, options, PROPERTY_NAME_INTERNAL_FILE_ATTRIBUTES, 0);
+    const passThrough = checkPassThroughOption(getOptionValue2(zipWriter, options, OPTION_PASS_THROUGH));
+    const passThroughCompression = Boolean(passThrough);
+    const passThroughEncryption = passThrough === true;
+    let password = getOptionValue2(zipWriter, options, OPTION_PASSWORD);
+    let rawPassword = getOptionValue2(zipWriter, options, OPTION_RAW_PASSWORD);
+    checkPasswordOption(password, rawPassword);
+    password = password && password.length ? password : UNDEFINED_VALUE;
+    rawPassword = rawPassword && rawPassword.length ? rawPassword : UNDEFINED_VALUE;
+    const encryptionStrength = getNumberOptionValue(zipWriter, options, OPTION_ENCRYPTION_STRENGTH, 3);
+    const zipCrypto = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIPCRYPTO);
+    const extendedTimestamp = getOptionValue2(zipWriter, options, OPTION_EXTENDED_TIMESTAMP, true);
+    const ntfsTimestamp = getOptionValue2(zipWriter, options, OPTION_NTFS_TIMESTAMP);
+    const keepOrder = getOptionValue2(zipWriter, options, OPTION_KEEP_ORDER, true);
+    const useWebWorkers = getOptionValue2(zipWriter, options, OPTION_USE_WEB_WORKERS);
+    const bufferedWrite = getOptionValue2(zipWriter, options, OPTION_BUFFERED_WRITE);
+    const createTempStream = getFunctionOptionValue2(zipWriter, options, OPTION_CREATE_TEMP_STREAM);
+    const dataDescriptorSignature = getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR_SIGNATURE, true);
+    const signal = checkSignalOption(getOptionValue2(zipWriter, options, OPTION_SIGNAL));
+    throwIfAborted(signal);
+    const useUnicodeFileNames = getOptionValue2(
+      zipWriter,
+      options,
+      OPTION_USE_UNICODE_FILE_NAMES,
+      !isPrintableASCIIText(rawFilename) || !isPrintableASCIIText(rawComment)
+    );
+    const compressionMethod = getOptionValue2(zipWriter, options, PROPERTY_NAME_COMPRESSION_METHOD);
+    const registeredCodec = passThroughCompression || compressionMethod === UNDEFINED_VALUE ? UNDEFINED_VALUE : getRegisteredCodec(compressionMethod);
+    if (!passThroughCompression && compressionMethod !== UNDEFINED_VALUE && compressionMethod !== COMPRESSION_METHOD_STORE && compressionMethod !== COMPRESSION_METHOD_DEFLATE && !registeredCodec) {
+      throw new Error(ERR_UNSUPPORTED_COMPRESSION);
+    }
+    let level = getNumberOptionValue(zipWriter, options, OPTION_LEVEL);
+    checkIntegerOption(level, MAX_LEVEL, ERR_INVALID_LEVEL);
+    if (zipWriter.options[OPTION_USDZ]) {
+      if (password !== UNDEFINED_VALUE || rawPassword !== UNDEFINED_VALUE) {
+        throw new Error(ERR_UNSUPPORTED_ENCRYPTION_USDZ);
+      }
+      if (level === UNDEFINED_VALUE && compressionMethod === UNDEFINED_VALUE) {
+        level = 0;
+      }
+    }
+    if (passThroughCompression) {
+      level = toNumber(options[OPTION_LEVEL]);
+    }
+    let useCompressionStream = getOptionValue2(zipWriter, options, OPTION_USE_COMPRESSION_STREAM);
+    let dataDescriptor = getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR);
+    if (bufferedWrite && dataDescriptor === UNDEFINED_VALUE) {
+      dataDescriptor = false;
+    }
+    if (dataDescriptor === UNDEFINED_VALUE || zipCrypto && !passThroughEncryption) {
+      dataDescriptor = true;
+    }
+    if (level !== UNDEFINED_VALUE && level != 6) {
+      useCompressionStream = false;
+    }
+    const zip64 = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIP64);
+    if (!zipCrypto && (password !== UNDEFINED_VALUE || rawPassword !== UNDEFINED_VALUE) && !(Number.isInteger(encryptionStrength) && encryptionStrength >= 1 && encryptionStrength <= 3)) {
+      throw new Error(ERR_INVALID_ENCRYPTION_STRENGTH);
+    }
+    const rawExtraField = serializeExtraField(options[PROPERTY_NAME_EXTRA_FIELD]);
+    const rawLocalExtraField = serializeExtraField(options[OPTION_LOCAL_EXTRA_FIELD]);
+    const rawCentralExtraField = serializeExtraField(options[OPTION_CENTRAL_EXTRA_FIELD]);
+    return {
+      comment,
+      resolvedOptions: {
+        rawFilename,
+        rawComment,
+        version,
+        lastModDate,
+        rawLastModDate,
+        lastAccessDate,
+        creationDate,
+        internalFileAttributes,
+        passThroughCompression,
+        passThroughEncryption,
+        password,
+        rawPassword,
+        encryptionStrength,
+        zipCrypto,
+        extendedTimestamp,
+        ntfsTimestamp,
+        keepOrder,
+        useWebWorkers,
+        bufferedWrite,
+        createTempStream,
+        dataDescriptorSignature,
+        signal,
+        useUnicodeFileNames,
+        compressionMethod,
+        format: registeredCodec ? registeredCodec.format : UNDEFINED_VALUE,
+        codecURI: registeredCodec ? registeredCodec.codecURI : UNDEFINED_VALUE,
+        codecVersionNeeded: registeredCodec ? registeredCodec.versionNeeded : UNDEFINED_VALUE,
+        level,
+        useCompressionStream,
+        dataDescriptor,
+        zip64,
+        rawExtraField,
+        rawLocalExtraField,
+        rawCentralExtraField
+      }
+    };
+  }
+  function serializeExtraField(extraField) {
+    if (!extraField) {
+      return EMPTY_UINT8_ARRAY;
+    }
+    if (!(extraField instanceof Map)) {
+      throw new Error(ERR_INVALID_EXTRAFIELD);
+    }
+    let extraFieldSize = 0;
+    let offset = 0;
+    extraField.forEach((data, type) => {
+      checkInteger(type, MAX_16_BITS, ERR_INVALID_EXTRAFIELD_TYPE);
+      if (!(data instanceof Uint8Array)) {
+        throw new Error(ERR_INVALID_EXTRAFIELD_DATA_TYPE);
+      }
+      if (getLength(data) > MAX_16_BITS) {
+        throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
+      }
+      extraFieldSize += 4 + getLength(data);
+    });
+    const rawExtraField = new Uint8Array(extraFieldSize);
+    const rawExtraFieldView = getDataView(rawExtraField);
+    extraField.forEach((data, type) => {
+      setUint16(rawExtraFieldView, offset, type);
+      setUint16(rawExtraFieldView, offset + 2, getLength(data));
+      arraySet(rawExtraField, data, offset + 4);
+      offset += 4 + getLength(data);
+    });
+    return rawExtraField;
+  }
+  async function resolveSizes(zipWriter, reader, { resolvedOptions: metadata }, options) {
+    if (metadata.passThroughCompression && !reader && !getOptionValue2(zipWriter, options, PROPERTY_NAME_DIRECTORY)) {
+      throw new Error(ERR_UNDEFINED_READER);
+    }
+    let contentSize;
+    if (reader) {
+      reader = new GenericReader(reader);
+      await initStream(reader);
+      if (!reader.readUint8Array && !reader.readable) {
+        throw new Error(ERR_INVALID_READER);
+      }
+      ({ size: contentSize } = reader);
+    }
+    return Object.assign({ reader }, resolveEntrySizes(zipWriter, Boolean(reader), contentSize, metadata, options));
+  }
+  function resolveEntrySizes(zipWriter, hasContent, contentSize, metadata, options) {
+    const { passThroughCompression, passThroughEncryption, zipCrypto, password, rawPassword, encryptionStrength } = metadata;
+    let { dataDescriptor, zip64, level, compressionMethod } = metadata;
+    let maximumCompressedSize = 0;
+    let uncompressedSize = 0;
+    let unknownSize = false;
+    const uncompressedSizeOption = toNumber(options[PROPERTY_NAME_UNCOMPRESSED_SIZE]);
+    checkIntegerOption(uncompressedSizeOption, Number.MAX_SAFE_INTEGER, ERR_INVALID_UNCOMPRESSED_SIZE_OPTION);
+    if (passThroughCompression && hasContent) {
+      uncompressedSize = uncompressedSizeOption;
+      if (uncompressedSize === UNDEFINED_VALUE) {
+        throw new Error(ERR_UNDEFINED_UNCOMPRESSED_SIZE);
+      }
+      if (compressionMethod === UNDEFINED_VALUE) {
+        throw new Error(ERR_UNDEFINED_COMPRESSION_METHOD);
+      }
+    }
+    const zip64Enabled = zip64 === true;
+    const encrypted = getOptionValue2(zipWriter, options, PROPERTY_NAME_ENCRYPTED);
+    if (hasContent && passThroughEncryption && !encrypted && getLength(password, rawPassword)) {
+      throw new Error(ERR_UNSUPPORTED_ENCRYPTION_PASS_THROUGH);
+    }
+    const encryptedEntry = hasContent && (Boolean(password && getLength(password) || rawPassword && getLength(rawPassword)) || passThroughEncryption && encrypted);
+    if (!hasContent) {
+      level = 0;
+      compressionMethod = COMPRESSION_METHOD_STORE;
+    }
+    const encryptionOverhead = getEncryptionOverhead(encryptedEntry, zipCrypto, encryptionStrength);
+    if (hasContent) {
+      if (!passThroughCompression) {
+        const expectedSize = contentSize === UNDEFINED_VALUE ? uncompressedSizeOption : contentSize;
+        if (expectedSize === UNDEFINED_VALUE) {
+          if (zip64 || zip64 === UNDEFINED_VALUE) {
+            zip64 = unknownSize = true;
+            maximumCompressedSize = MAX_32_BITS + 1;
+          }
+        } else {
+          options.uncompressedSize = uncompressedSize = expectedSize;
+          maximumCompressedSize = (isCompressed(compressionMethod, level) ? getMaximumCompressedSize(uncompressedSize) : uncompressedSize) + encryptionOverhead;
+        }
+      } else {
+        options.uncompressedSize = uncompressedSize;
+        maximumCompressedSize = contentSize === UNDEFINED_VALUE ? getMaximumCompressedSize(uncompressedSize) + encryptionOverhead : contentSize + (passThroughEncryption ? 0 : encryptionOverhead);
+      }
+    }
+    const emptyEntry = !encryptedEntry && (!hasContent || contentSize === 0 && !passThroughCompression) && !isCompressed(compressionMethod, level);
+    const crc32Provided = options.crc32 !== UNDEFINED_VALUE || options[PROPERTY_NAME_SIGNATURE] !== UNDEFINED_VALUE;
+    const completeHeader = passThroughCompression && hasContent && contentSize !== UNDEFINED_VALUE && !(encryptedEntry && zipCrypto) && (crc32Provided || encryptedEntry && !zipCrypto);
+    if ((emptyEntry || completeHeader) && getOptionValue2(zipWriter, options, OPTION_DATA_DESCRIPTOR) === UNDEFINED_VALUE) {
+      dataDescriptor = false;
+    }
+    const zip64UncompressedSize = zip64Enabled || unknownSize || uncompressedSize >= MAX_32_BITS;
+    const zip64CompressedSize = zip64Enabled || maximumCompressedSize >= MAX_32_BITS;
+    if (zip64UncompressedSize || zip64CompressedSize) {
+      if (zip64 === false) {
+        throw new Error(ERR_UNSUPPORTED_FORMAT);
+      } else {
+        zip64 = true;
+      }
+    }
+    zip64 = zip64 || false;
+    return {
+      maximumCompressedSize,
+      resolvedOptions: {
+        dataDescriptor,
+        emptyEntry,
+        completeHeader,
+        knownCompressedSize: completeHeader ? maximumCompressedSize : UNDEFINED_VALUE,
+        zip64,
+        zip64Enabled,
+        unknownSize,
+        zip64UncompressedSize,
+        zip64CompressedSize,
+        uncompressedSize,
+        level,
+        compressionMethod,
+        encrypted: encryptedEntry
+      }
+    };
+  }
+  async function getFileEntry(zipWriter, name, reader, entryInfo, options) {
+    const {
+      fileEntries,
+      writer
+    } = zipWriter;
+    const {
+      keepOrder,
+      dataDescriptor,
+      emptyEntry,
+      completeHeader,
+      signal
+    } = options;
+    const {
+      headerInfo,
+      fileEntry: pendingFileEntry,
+      previousFileEntry,
+      releaseLockFileEntry
+    } = entryInfo;
+    const usdz = zipWriter.options[OPTION_USDZ];
+    let fileEntry = pendingFileEntry;
+    let bufferedWrite;
+    let directWrite;
+    let releaseLockWriter;
+    let writingBufferedEntryData;
+    let writingEntryData;
+    let writerSizeBeforeEntry;
+    let flushedBufferedSize = 0;
+    let fileWriter;
+    const lockPreviousFileEntry = keepOrder && previousFileEntry ? previousFileEntry.lockFileEntry : UNDEFINED_VALUE;
+    fileEntries.set(name, fileEntry);
+    try {
+      if (options.bufferedWrite || !keepOrder || zipWriter.writerLocked || zipWriter.bufferedWrites || zipWriter.directWrites || !dataDescriptor && !emptyEntry && !completeHeader) {
+        bufferedWrite = true;
+        zipWriter.bufferedWrites++;
+        if (options.createTempStream) {
+          fileWriter = await options.createTempStream();
+        } else {
+          fileWriter = new TransformStream(UNDEFINED_VALUE, UNDEFINED_VALUE, { highWaterMark: INFINITY_VALUE });
+        }
+        fileWriter.size = 0;
+        await initStream(writer);
+      } else {
+        directWrite = true;
+        zipWriter.directWrites++;
+        fileWriter = writer;
+        await lockPreviousFileEntry;
+        await requestLockWriter();
+      }
+      await initStream(fileWriter);
+      const diskOffset = getDiskOffset2(writer);
+      if (zipWriter.addSplitZipSignature && !bufferedWrite) {
+        await writeSplitZipSignature(zipWriter, writer);
+      }
+      if (usdz && !bufferedWrite) {
+        appendExtraFieldUSDZ(entryInfo, zipWriter.offset - diskOffset);
+      }
+      const { localHeaderArray } = headerInfo;
+      if (!bufferedWrite) {
+        await skipDiskIfNeeded();
+      }
+      const diskNumberStart = getDiskNumber(writer);
+      const entryOffset = getSegmentOffset(zipWriter, writer);
+      fileEntry.diskNumberStart = diskNumberStart;
+      if (!bufferedWrite) {
+        writingEntryData = true;
+        writerSizeBeforeEntry = writer.size;
+        await writeData(fileWriter, localHeaderArray);
+      }
+      fileEntry = await createFileEntry(reader, fileWriter, fileEntry, entryInfo, getConfiguration(), options);
+      if (!bufferedWrite) {
+        writingEntryData = false;
+      }
+      fileEntries.set(name, fileEntry);
+      fileEntry.filename = name;
+      if (bufferedWrite) {
+        await Promise.all([fileWriter.writable.getWriter().close(), lockPreviousFileEntry]);
+        await requestLockWriter();
+        if (zipWriter.addSplitZipSignature) {
+          await writeSplitZipSignature(zipWriter, writer);
+        }
+        writingBufferedEntryData = true;
+        writerSizeBeforeEntry = writer.size;
+        await skipDiskIfNeeded();
+        fileEntry.diskNumberStart = getDiskNumber(writer);
+        fileEntry.offset = getSegmentOffset(zipWriter, writer);
+        if (usdz) {
+          const previousMetadataSize = entryInfo.metadataSize;
+          appendExtraFieldUSDZ(entryInfo, zipWriter.offset - getDiskOffset2(writer));
+          fileEntry.size += entryInfo.metadataSize - previousMetadataSize;
+        }
+        updateLocalHeader(fileEntry, headerInfo.localHeaderView, options);
+        await writeData(writer, headerInfo.localHeaderArray);
+        await flushBufferedData(fileWriter.readable, writer, signal, (chunkLength) => flushedBufferedSize += chunkLength);
+        writer.size += fileWriter.size;
+        writingBufferedEntryData = false;
+      } else {
+        fileEntry.diskNumberStart = diskNumberStart;
+        fileEntry.offset = entryOffset;
+      }
+      zipWriter.offset += fileEntry.size;
+      return fileEntry;
+    } catch (error) {
+      if (writingBufferedEntryData || writingEntryData) {
+        zipWriter.hasCorruptedEntries = true;
+        if (error) {
+          try {
+            error.corruptedEntry = true;
+          } catch {
+          }
+        }
+        zipWriter.offset += writer.size - writerSizeBeforeEntry;
+        if (bufferedWrite) {
+          zipWriter.offset += flushedBufferedSize;
+        }
+      }
+      fileEntries.delete(name);
+      throw error;
+    } finally {
+      if (bufferedWrite) {
+        zipWriter.bufferedWrites--;
+      }
+      if (directWrite) {
+        zipWriter.directWrites--;
+      }
+      if (releaseLockFileEntry) {
+        releaseLockFileEntry(lockPreviousFileEntry);
+      }
+      if (releaseLockWriter) {
+        releaseLockWriter();
+      }
+      if (bufferedWrite && fileWriter && fileWriter.dispose) {
+        try {
+          await fileWriter.dispose();
+        } catch {
+        }
+      }
+    }
+    async function requestLockWriter() {
+      zipWriter.writerLocked = true;
+      const { lockWriter } = zipWriter;
+      zipWriter.lockWriter = new Promise((resolve2) => releaseLockWriter = () => {
+        zipWriter.writerLocked = false;
+        resolve2();
+      });
+      await lockWriter;
+    }
+    async function skipDiskIfNeeded() {
+      if (exceedsAvailableSize(writer, getLength(headerInfo.localHeaderArray))) {
+        await writer.closeDisk();
+      }
+    }
+  }
+  async function createFileEntry(reader, writer, { diskNumberStart, lockFileEntry }, entryInfo, config2, options) {
+    const {
+      headerInfo,
+      dataDescriptorInfo,
+      metadataSize
+    } = entryInfo;
+    const {
+      headerArray,
+      headerView,
+      lastModDate,
+      rawLastModDate,
+      encrypted,
+      compressed,
+      version,
+      compressionMethod,
+      rawExtraFieldZip64,
+      localExtraFieldZip64Length,
+      rawExtraFieldExtendedTimestamp,
+      extraFieldExtendedTimestampFlag,
+      extraFieldExtendedTimestampTime,
+      rawExtraFieldNTFS,
+      rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
+      rawExtraFieldAES
+    } = headerInfo;
+    const { dataDescriptorArray } = dataDescriptorInfo;
+    const {
+      rawFilename,
+      lastAccessDate,
+      creationDate,
+      password,
+      rawPassword,
+      level,
+      useUnicodeFileNames,
+      zip64,
+      zip64Enabled,
+      zip64UncompressedSize,
+      zip64CompressedSize,
+      zipCrypto,
+      dataDescriptor,
+      directory,
+      executable,
+      versionMadeBy,
+      rawComment,
+      rawExtraField,
+      rawCentralExtraField,
+      useWebWorkers,
+      onstart,
+      onprogress,
+      onend,
+      signal,
+      encryptionStrength,
+      extendedTimestamp,
+      msDosCompatible,
+      internalFileAttributes,
+      externalFileAttributes,
+      uid,
+      gid,
+      unixMode,
+      symlink,
+      setuid,
+      setgid,
+      sticky,
+      unixExternalUpper,
+      msdosAttributesRaw,
+      msdosAttributes,
+      useCompressionStream,
+      passThroughCompression,
+      passThroughEncryption,
+      format,
+      codecURI
+    } = options;
+    const fileEntry = {
+      lockFileEntry,
+      versionMadeBy,
+      zip64,
+      zip64Enabled,
+      directory: Boolean(directory),
+      executable: Boolean(executable),
+      filenameUTF8: Boolean(useUnicodeFileNames),
+      rawFilename,
+      commentUTF8: Boolean(useUnicodeFileNames),
+      rawComment,
+      rawExtraFieldZip64,
+      localExtraFieldZip64Length,
+      rawExtraFieldExtendedTimestamp,
+      rawExtraFieldNTFS,
+      rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
+      rawExtraFieldAES,
+      rawExtraField,
+      rawCentralExtraField,
+      extendedTimestamp,
+      msDosCompatible,
+      internalFileAttributes,
+      externalFileAttributes,
+      diskNumberStart,
+      uid,
+      gid,
+      unixMode,
+      symlink: Boolean(symlink),
+      setuid,
+      setgid,
+      sticky,
+      unixExternalUpper,
+      msdosAttributesRaw,
+      msdosAttributes
+    };
+    let {
+      crc32,
+      uncompressedSize
+    } = options;
+    let compressedSize = 0;
+    if (!passThroughCompression) {
+      uncompressedSize = 0;
+    }
+    const { writable } = writer;
+    if (reader) {
+      const size = reader.size;
+      const readable = toCompatibleReadable(createReadable(reader, { size }));
+      const workerOptions = {
+        options: {
+          codecType: CODEC_DEFLATE,
+          inputSize: size,
+          level,
+          rawPassword,
+          password,
+          encryptionStrength,
+          zipCrypto: encrypted && zipCrypto,
+          passwordVerification: encrypted && zipCrypto && rawLastModDate >> 8 & MAX_8_BITS,
+          computeCrc32: !passThroughCompression,
+          compressed: compressed && !passThroughCompression,
+          encrypted: encrypted && !passThroughEncryption,
+          useWebWorkers,
+          useCompressionStream,
+          format,
+          codecURI,
+          compressionMethod
+        },
+        config: config2,
+        streamOptions: { signal, size, onstart, onprogress, onend }
+      };
+      try {
+        const result = await runWorker2({ readable, writable }, workerOptions);
+        compressedSize = result.outputSize;
+        writer.size += compressedSize;
+        throwIfAborted(signal);
+        if (!passThroughCompression) {
+          uncompressedSize = result.inputSize;
+          if (!encrypted || zipCrypto) {
+            crc32 = result.crc32;
+          }
+        }
+        if (!zip64CompressedSize && compressedSize >= MAX_32_BITS || !zip64UncompressedSize && uncompressedSize >= MAX_32_BITS) {
+          throw new Error(ERR_UNSUPPORTED_FORMAT);
+        }
+      } catch (error) {
+        const { outputSize: failedOutputSize } = workerOptions;
+        if (failedOutputSize !== UNDEFINED_VALUE) {
+          writer.size += failedOutputSize;
+        } else if (isErrorObject(error) && error.outputSize !== UNDEFINED_VALUE) {
+          writer.size += error.outputSize;
+        }
+        throw error;
+      }
+    }
+    setEntryInfo({
+      crc32,
+      compressedSize,
+      uncompressedSize,
+      headerInfo,
+      dataDescriptorInfo
+    }, options);
+    if (dataDescriptor) {
+      await writeData(writer, dataDescriptorArray);
+    }
+    Object.assign(fileEntry, {
+      uncompressedSize,
+      compressedSize,
+      lastModDate,
+      rawLastModDate,
+      creationDate,
+      lastAccessDate,
+      encrypted: Boolean(encrypted),
+      zipCrypto: Boolean(zipCrypto),
+      size: metadataSize + compressedSize,
+      compressionMethod,
+      version,
+      headerArray,
+      headerView,
+      signature: crc32,
+      crc32: encrypted && !zipCrypto && !passThroughCompression ? UNDEFINED_VALUE : crc32,
+      extraFieldExtendedTimestampFlag,
+      extraFieldExtendedTimestampTime,
+      zip64UncompressedSize,
+      zip64CompressedSize
+    });
+    return fileEntry;
+  }
+  function getHeaderInfo(options) {
+    const {
+      rawFilename,
+      lastModDate,
+      rawLastModDate: rawLastModDateOption,
+      lastAccessDate,
+      creationDate,
+      level,
+      zip64,
+      zipCrypto,
+      useUnicodeFileNames,
+      dataDescriptor,
+      directory,
+      rawExtraField,
+      rawLocalExtraField,
+      encryptionStrength,
+      extendedTimestamp,
+      ntfsTimestamp,
+      passThroughCompression,
+      encrypted,
+      zip64UncompressedSize,
+      zip64CompressedSize,
+      uncompressedSize,
+      knownCompressedSize,
+      unknownSize,
+      crc32
+    } = options;
+    let { version, compressionMethod } = options;
+    const compressedSize = dataDescriptor ? UNDEFINED_VALUE : knownCompressedSize;
+    const compressed = !directory && isCompressed(compressionMethod, level);
+    let rawLocalExtraFieldZip64;
+    const uncompressedFile = passThroughCompression || !compressed;
+    const zip64ExtraFieldComplete = zip64 && (options.bufferedWrite || !dataDescriptor || (!zip64UncompressedSize && !zip64CompressedSize || uncompressedFile && !unknownSize));
+    const writeLocalExtraFieldZip64 = zip64ExtraFieldComplete || zip64 && dataDescriptor && (zip64UncompressedSize || zip64CompressedSize);
+    if (zip64 && (zip64UncompressedSize || zip64CompressedSize)) {
+      const length = 4 + 16;
+      const extraFieldZip64 = createRecordWriter(length);
+      extraFieldZip64.writeUint16(EXTRAFIELD_TYPE_ZIP64);
+      extraFieldZip64.writeUint16(length - 4);
+      rawLocalExtraFieldZip64 = extraFieldZip64.array;
+      if (zip64ExtraFieldComplete) {
+        extraFieldZip64.writeUint64(uncompressedSize);
+        if (uncompressedFile) {
+          const encryptionOverhead = getEncryptionOverhead(encrypted, zipCrypto, encryptionStrength);
+          extraFieldZip64.writeUint64(passThroughCompression ? compressedSize === UNDEFINED_VALUE ? 0 : compressedSize : uncompressedSize + encryptionOverhead);
+        }
+      }
+    } else {
+      rawLocalExtraFieldZip64 = EMPTY_UINT8_ARRAY;
+    }
+    let rawExtraFieldAES;
+    if (encrypted && !zipCrypto) {
+      const extraFieldAES = createRecordWriter(getLength(EXTRAFIELD_DATA_AES) + 2);
+      extraFieldAES.writeUint16(EXTRAFIELD_TYPE_AES);
+      extraFieldAES.writeBytes(EXTRAFIELD_DATA_AES);
+      rawExtraFieldAES = extraFieldAES.array;
+      rawExtraFieldAES[8] = encryptionStrength;
+    } else {
+      rawExtraFieldAES = EMPTY_UINT8_ARRAY;
+    }
+    let rawExtraFieldNTFS;
+    let rawExtraFieldExtendedTimestamp;
+    let extraFieldExtendedTimestampFlag;
+    let extraFieldExtendedTimestampTime;
+    if (extendedTimestamp) {
+      const lastModTimeUnix = getTimeUnix(lastModDate);
+      const lastModTimeUnixInRange = inUnixTimeRange(lastModTimeUnix);
+      if (lastModTimeUnixInRange) {
+        const extraFieldTimestampLength = 9 + (lastAccessDate ? 4 : 0) + (creationDate ? 4 : 0);
+        const extraFieldTimestamp = createRecordWriter(extraFieldTimestampLength);
+        extraFieldExtendedTimestampFlag = 1 + (lastAccessDate ? 2 : 0) + (creationDate ? 4 : 0);
+        extraFieldExtendedTimestampTime = lastModTimeUnix;
+        extraFieldTimestamp.writeUint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+        extraFieldTimestamp.writeUint16(extraFieldTimestampLength - 4);
+        extraFieldTimestamp.writeUint8(extraFieldExtendedTimestampFlag);
+        extraFieldTimestamp.writeUint32(lastModTimeUnix);
+        if (lastAccessDate) {
+          extraFieldTimestamp.writeUint32(clampUnixTime(getTimeUnix(lastAccessDate)));
+        }
+        if (creationDate) {
+          extraFieldTimestamp.writeUint32(clampUnixTime(getTimeUnix(creationDate)));
+        }
+        rawExtraFieldExtendedTimestamp = extraFieldTimestamp.array;
+      } else {
+        rawExtraFieldExtendedTimestamp = EMPTY_UINT8_ARRAY;
+      }
+      const writeExtraFieldNTFS = ntfsTimestamp === UNDEFINED_VALUE ? !lastModTimeUnixInRange || Boolean(lastAccessDate || creationDate) : ntfsTimestamp;
+      if (writeExtraFieldNTFS) {
+        try {
+          const lastModTimeNTFS = getTimeNTFS(lastModDate);
+          const extraFieldNTFS = createRecordWriter(36);
+          extraFieldNTFS.writeUint16(EXTRAFIELD_TYPE_NTFS);
+          extraFieldNTFS.writeUint16(32);
+          extraFieldNTFS.skip(4);
+          extraFieldNTFS.writeUint16(EXTRAFIELD_TYPE_NTFS_TAG1);
+          extraFieldNTFS.writeUint16(24);
+          extraFieldNTFS.writeUint64(lastModTimeNTFS);
+          extraFieldNTFS.writeUint64(lastAccessDate ? getTimeNTFS(lastAccessDate) : lastModTimeNTFS);
+          extraFieldNTFS.writeUint64(creationDate ? getTimeNTFS(creationDate) : lastModTimeNTFS);
+          rawExtraFieldNTFS = extraFieldNTFS.array;
+        } catch {
+          rawExtraFieldNTFS = EMPTY_UINT8_ARRAY;
+        }
+      } else {
+        rawExtraFieldNTFS = EMPTY_UINT8_ARRAY;
+      }
+    } else {
+      rawExtraFieldNTFS = rawExtraFieldExtendedTimestamp = EMPTY_UINT8_ARRAY;
+    }
+    let rawExtraFieldUnix;
+    let rawCentralExtraFieldUnix;
+    try {
+      const { uid, gid, unixExtraFieldType } = options;
+      if (unixExtraFieldType == INFOZIP_EXTRA_FIELD_TYPE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
+        const uidBytes = packUnixId(uid === UNDEFINED_VALUE ? 0 : uid);
+        const gidBytes = packUnixId(gid === UNDEFINED_VALUE ? 0 : gid);
+        const payloadLength = 3 + uidBytes.length + gidBytes.length;
+        const extraFieldUnix = createRecordWriter(4 + payloadLength);
+        extraFieldUnix.writeUint16(EXTRAFIELD_TYPE_INFOZIP);
+        extraFieldUnix.writeUint16(payloadLength);
+        extraFieldUnix.writeUint8(1);
+        extraFieldUnix.writeUint8(uidBytes.length);
+        extraFieldUnix.writeBytes(uidBytes);
+        extraFieldUnix.writeUint8(gidBytes.length);
+        extraFieldUnix.writeBytes(gidBytes);
+        rawExtraFieldUnix = rawCentralExtraFieldUnix = extraFieldUnix.array;
+      } else if (unixExtraFieldType == UNIX_EXTRA_FIELD_TYPE && (uid !== UNDEFINED_VALUE || gid !== UNDEFINED_VALUE)) {
+        const extraFieldUnix = createRecordWriter(8);
+        extraFieldUnix.writeUint16(EXTRAFIELD_TYPE_UNIX);
+        extraFieldUnix.writeUint16(4);
+        extraFieldUnix.writeUint16((uid === UNDEFINED_VALUE ? 0 : uid) & MAX_16_BITS);
+        extraFieldUnix.writeUint16((gid === UNDEFINED_VALUE ? 0 : gid) & MAX_16_BITS);
+        rawExtraFieldUnix = extraFieldUnix.array;
+        const centralExtraFieldUnix = createRecordWriter(4);
+        centralExtraFieldUnix.writeUint16(EXTRAFIELD_TYPE_UNIX);
+        centralExtraFieldUnix.writeUint16(0);
+        rawCentralExtraFieldUnix = centralExtraFieldUnix.array;
+      } else {
+        rawExtraFieldUnix = rawCentralExtraFieldUnix = EMPTY_UINT8_ARRAY;
+      }
+    } catch {
+      rawExtraFieldUnix = rawCentralExtraFieldUnix = EMPTY_UINT8_ARRAY;
+    }
+    if (compressionMethod === UNDEFINED_VALUE) {
+      compressionMethod = compressed ? COMPRESSION_METHOD_DEFLATE : COMPRESSION_METHOD_STORE;
+    }
+    if (version === UNDEFINED_VALUE) {
+      version = compressionMethod == COMPRESSION_METHOD_STORE && !directory && !encrypted ? VERSION_STORE : VERSION_DEFLATE;
+    }
+    const { codecVersionNeeded } = options;
+    if (compressed && codecVersionNeeded !== UNDEFINED_VALUE) {
+      version = version > codecVersionNeeded ? version : codecVersionNeeded;
+    }
+    if (zip64) {
+      version = version > VERSION_ZIP64 ? version : VERSION_ZIP64;
+    }
+    if (encrypted && !zipCrypto) {
+      version = version > VERSION_AES ? version : VERSION_AES;
+      if (passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+        rawExtraFieldAES[EXTRAFIELD_OFFSET_AES_VENDOR_VERSION] = VENDOR_VERSION_AE_12;
+      }
+      setUint16(getDataView(rawExtraFieldAES), EXTRAFIELD_OFFSET_AES_COMPRESSION_METHOD, compressionMethod);
+      compressionMethod = COMPRESSION_METHOD_AES;
+    }
+    const localExtraFieldZip64Length = writeLocalExtraFieldZip64 ? getLength(rawLocalExtraFieldZip64) : 0;
+    const extraFieldLength = localExtraFieldZip64Length + getLength(rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawExtraFieldUnix, rawExtraField, rawLocalExtraField);
+    const maximumUsdzExtraFieldLength = options[OPTION_USDZ] ? EXTRAFIELD_USDZ_MAX_LENGTH : 0;
+    if (extraFieldLength + maximumUsdzExtraFieldLength > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
+    }
+    const dosLastModDate = new Date(Math.ceil(Math.floor(lastModDate.getTime() / 1e3) / 2) * 2e3);
+    const clampedLastModDate = dosLastModDate < MIN_DATE ? MIN_DATE : dosLastModDate > MAX_DATE ? MAX_DATE : dosLastModDate;
+    const storedLastModDate = getLength(rawExtraFieldExtendedTimestamp) ? new Date(getTimeUnix(lastModDate) * 1e3) : getLength(rawExtraFieldNTFS) ? lastModDate : clampedLastModDate;
+    const {
+      headerArray,
+      headerView,
+      rawLastModDate
+    } = getHeaderArrayData({
+      version,
+      bitFlag: getBitFlag(level, useUnicodeFileNames, dataDescriptor, encrypted, compressionMethod),
+      compressionMethod,
+      uncompressedSize,
+      compressedSize,
+      lastModDate: clampedLastModDate,
+      rawLastModDate: rawLastModDateOption,
+      rawFilename,
+      zip64CompressedSize,
+      zip64UncompressedSize,
+      extraFieldLength
+    });
+    if (compressedSize !== UNDEFINED_VALUE && passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+      setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
+    }
+    const localHeader = createRecordWriter(HEADER_SIZE + getLength(rawFilename) + extraFieldLength);
+    const localHeaderArray = localHeader.array;
+    const localHeaderView = getDataView(localHeaderArray);
+    localHeader.writeUint32(LOCAL_FILE_HEADER_SIGNATURE);
+    localHeader.writeBytes(headerArray);
+    localHeader.writeBytes(rawFilename);
+    if (writeLocalExtraFieldZip64) {
+      localHeader.writeBytes(rawLocalExtraFieldZip64);
+    }
+    localHeader.writeBytes(rawExtraFieldAES);
+    localHeader.writeBytes(rawExtraFieldExtendedTimestamp);
+    localHeader.writeBytes(rawExtraFieldNTFS);
+    localHeader.writeBytes(rawExtraFieldUnix);
+    localHeader.writeBytes(rawExtraField);
+    localHeader.writeBytes(rawLocalExtraField);
+    if (dataDescriptor) {
+      if (!zip64CompressedSize) {
+        setUint32(localHeaderView, HEADER_OFFSET_COMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, 0);
+      }
+      if (!zip64UncompressedSize) {
+        setUint32(localHeaderView, HEADER_OFFSET_UNCOMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, 0);
+      }
+    }
+    return {
+      localHeaderArray,
+      localHeaderView,
+      headerArray,
+      headerView,
+      lastModDate: storedLastModDate,
+      lastModDateClamped: storedLastModDate === clampedLastModDate && dosLastModDate.getTime() != clampedLastModDate.getTime(),
+      rawLastModDate,
+      encrypted,
+      compressed,
+      version,
+      compressionMethod,
+      extraFieldExtendedTimestampFlag,
+      extraFieldExtendedTimestampTime,
+      rawExtraFieldZip64: EMPTY_UINT8_ARRAY,
+      localExtraFieldZip64Length,
+      rawExtraFieldExtendedTimestamp,
+      rawExtraFieldNTFS,
+      rawExtraFieldUnix,
+      rawCentralExtraFieldUnix,
+      rawExtraFieldAES,
+      extraFieldLength
+    };
+  }
+  function appendExtraFieldUSDZ(entryInfo, zipWriterOffset) {
+    const { headerInfo } = entryInfo;
+    let { localHeaderArray, extraFieldLength } = headerInfo;
+    let extraBytesLength = 64 - (zipWriterOffset + getLength(localHeaderArray)) % 64;
+    if (extraBytesLength < 4) {
+      extraBytesLength += 64;
+    }
+    const rawExtraFieldUSDZ = new Uint8Array(extraBytesLength);
+    const extraFieldUSDZView = getDataView(rawExtraFieldUSDZ);
+    setUint16(extraFieldUSDZView, 0, EXTRAFIELD_TYPE_USDZ);
+    setUint16(extraFieldUSDZView, 2, extraBytesLength - 4);
+    const previousLocalHeaderArray = localHeaderArray;
+    headerInfo.localHeaderArray = localHeaderArray = new Uint8Array(getLength(previousLocalHeaderArray) + extraBytesLength);
+    arraySet(localHeaderArray, previousLocalHeaderArray);
+    arraySet(localHeaderArray, rawExtraFieldUSDZ, getLength(previousLocalHeaderArray));
+    const localHeaderArrayView = getDataView(localHeaderArray);
+    setUint16(localHeaderArrayView, 28, extraFieldLength + extraBytesLength);
+    headerInfo.localHeaderView = localHeaderArrayView;
+    entryInfo.metadataSize += extraBytesLength;
+  }
+  function packUnixId(id) {
+    const dataArray = new Uint8Array(4);
+    const dataView = getDataView(dataArray);
+    dataView.setUint32(0, id, true);
+    let length = 4;
+    while (length > 1 && dataArray[length - 1] === 0) {
+      length--;
+    }
+    return dataArray.subarray(0, length);
+  }
+  function normalizeMsdosAttributes(msdosAttributesRaw, msdosAttributes) {
+    if (msdosAttributesRaw !== UNDEFINED_VALUE) {
+      msdosAttributesRaw = msdosAttributesRaw & MAX_8_BITS;
+    } else if (msdosAttributes !== UNDEFINED_VALUE) {
+      const { readOnly, hidden, system, directory: msdDir, archive } = msdosAttributes;
+      let raw = 0;
+      if (readOnly) raw |= FILE_ATTR_MSDOS_READONLY_MASK;
+      if (hidden) raw |= FILE_ATTR_MSDOS_HIDDEN_MASK;
+      if (system) raw |= FILE_ATTR_MSDOS_SYSTEM_MASK;
+      if (msdDir) raw |= FILE_ATTR_MSDOS_DIR_MASK;
+      if (archive) raw |= FILE_ATTR_MSDOS_ARCHIVE_MASK;
+      msdosAttributesRaw = raw & MAX_8_BITS;
+    }
+    if (msdosAttributes === UNDEFINED_VALUE) {
+      msdosAttributes = {
+        readOnly: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_READONLY_MASK),
+        hidden: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_HIDDEN_MASK),
+        system: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_SYSTEM_MASK),
+        directory: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_DIR_MASK),
+        archive: Boolean(msdosAttributesRaw & FILE_ATTR_MSDOS_ARCHIVE_MASK)
+      };
+    }
+    return { msdosAttributesRaw, msdosAttributes };
+  }
+  function getDataDescriptorInfo({
+    zip64,
+    dataDescriptor,
+    dataDescriptorSignature
+  }) {
+    let dataDescriptorArray = EMPTY_UINT8_ARRAY;
+    let dataDescriptorView, dataDescriptorOffset = 0;
+    let dataDescriptorLength = zip64 ? DATA_DESCRIPTOR_RECORD_ZIP_64_LENGTH : DATA_DESCRIPTOR_RECORD_LENGTH;
+    if (dataDescriptorSignature) {
+      dataDescriptorLength += DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
+    }
+    if (dataDescriptor) {
+      dataDescriptorArray = new Uint8Array(dataDescriptorLength);
+      dataDescriptorView = getDataView(dataDescriptorArray);
+      if (dataDescriptorSignature) {
+        dataDescriptorOffset = DATA_DESCRIPTOR_RECORD_SIGNATURE_LENGTH;
+        setUint32(dataDescriptorView, 0, DATA_DESCRIPTOR_RECORD_SIGNATURE);
+      }
+    }
+    return {
+      dataDescriptorArray,
+      dataDescriptorView,
+      dataDescriptorOffset
+    };
+  }
+  function setEntryInfo({
+    crc32,
+    compressedSize,
+    uncompressedSize,
+    headerInfo,
+    dataDescriptorInfo
+  }, {
+    zip64,
+    zipCrypto,
+    passThroughCompression,
+    dataDescriptor
+  }) {
+    const {
+      headerView,
+      encrypted
+    } = headerInfo;
+    const {
+      dataDescriptorView,
+      dataDescriptorOffset
+    } = dataDescriptorInfo;
+    if ((!encrypted || zipCrypto || passThroughCompression) && crc32 !== UNDEFINED_VALUE) {
+      setUint32(headerView, HEADER_OFFSET_SIGNATURE, crc32);
+      if (dataDescriptor) {
+        setUint32(dataDescriptorView, dataDescriptorOffset, crc32);
+      }
+    }
+    if (zip64) {
+      if (dataDescriptor) {
+        setBigUint64(dataDescriptorView, dataDescriptorOffset + 4, BigInt(compressedSize));
+        setBigUint64(dataDescriptorView, dataDescriptorOffset + 12, BigInt(uncompressedSize));
+      }
+    } else {
+      setUint32(headerView, HEADER_OFFSET_COMPRESSED_SIZE, compressedSize);
+      setUint32(headerView, HEADER_OFFSET_UNCOMPRESSED_SIZE, uncompressedSize);
+      if (dataDescriptor) {
+        setUint32(dataDescriptorView, dataDescriptorOffset + 4, compressedSize);
+        setUint32(dataDescriptorView, dataDescriptorOffset + 8, uncompressedSize);
+      }
+    }
+  }
+  function updateLocalHeader({
+    rawFilename,
+    encrypted,
+    zip64,
+    localExtraFieldZip64Length,
+    crc32,
+    compressedSize,
+    uncompressedSize,
+    zip64UncompressedSize,
+    zip64CompressedSize
+  }, localHeaderView, { dataDescriptor, passThroughCompression }) {
+    if (!dataDescriptor) {
+      if (!encrypted || passThroughCompression && crc32 !== UNDEFINED_VALUE) {
+        setUint32(localHeaderView, HEADER_OFFSET_SIGNATURE + LOCAL_HEADER_COMMON_OFFSET, crc32);
+      }
+      if (!zip64CompressedSize) {
+        setUint32(localHeaderView, HEADER_OFFSET_COMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, compressedSize);
+      }
+      if (!zip64UncompressedSize) {
+        setUint32(localHeaderView, HEADER_OFFSET_UNCOMPRESSED_SIZE + LOCAL_HEADER_COMMON_OFFSET, uncompressedSize);
+      }
+    }
+    if (zip64 && localExtraFieldZip64Length) {
+      const localHeaderOffset = HEADER_SIZE + getLength(rawFilename) + 4;
+      setBigUint64(localHeaderView, localHeaderOffset, BigInt(uncompressedSize));
+      setBigUint64(localHeaderView, localHeaderOffset + 8, BigInt(compressedSize));
+    }
+  }
+  async function closeFile(zipWriter, comment, options) {
+    const { directoryDataLength, zip64Entries } = createDirectoryRecords(zipWriter.fileEntries);
+    const { directoryStart, directoryEnd, directoryArray } = await writeDirectoryRecords(zipWriter, directoryDataLength, options);
+    const signatureLength = await writeDigitalSignatureRecord(zipWriter, directoryArray, options);
+    await writeEndOfDirectoryRecord(zipWriter, comment, options, { directoryStart, directoryEnd, directoryDataLength, signatureLength, zip64Entries });
+  }
+  function createDirectoryRecords(files) {
+    let directoryDataLength = 0;
+    let zip64Entries = false;
+    for (const [, fileEntry] of files) {
+      const {
+        rawFilename,
+        rawExtraFieldAES,
+        rawComment,
+        rawExtraFieldNTFS,
+        rawCentralExtraFieldUnix,
+        rawExtraField,
+        rawCentralExtraField,
+        extraFieldExtendedTimestampFlag,
+        extraFieldExtendedTimestampTime,
+        zip64Enabled,
+        uncompressedSize,
+        compressedSize
+      } = fileEntry;
+      let { zip64UncompressedSize, zip64CompressedSize } = fileEntry;
+      if (!zip64Enabled) {
+        if (zip64UncompressedSize && uncompressedSize < MAX_32_BITS) {
+          zip64UncompressedSize = fileEntry.zip64UncompressedSize = false;
+        }
+        if (zip64CompressedSize && compressedSize < MAX_32_BITS) {
+          zip64CompressedSize = fileEntry.zip64CompressedSize = false;
+        }
+      }
+      zip64Entries = zip64Entries || zip64UncompressedSize || zip64CompressedSize;
+      const zip64Offset = fileEntry.offset >= MAX_32_BITS;
+      const zip64DiskNumberStart = fileEntry.diskNumberStart >= MAX_16_BITS;
+      let rawExtraFieldZip64;
+      if (zip64Offset || zip64DiskNumberStart || zip64UncompressedSize || zip64CompressedSize) {
+        const length = 4 + (zip64UncompressedSize ? 8 : 0) + (zip64CompressedSize ? 8 : 0) + (zip64Offset ? 8 : 0) + (zip64DiskNumberStart ? 4 : 0);
+        const extraFieldZip64 = createRecordWriter(length);
+        extraFieldZip64.writeUint16(EXTRAFIELD_TYPE_ZIP64);
+        extraFieldZip64.writeUint16(length - 4);
+        if (zip64UncompressedSize) {
+          extraFieldZip64.writeUint64(uncompressedSize);
+        }
+        if (zip64CompressedSize) {
+          extraFieldZip64.writeUint64(compressedSize);
+        }
+        if (zip64Offset) {
+          extraFieldZip64.writeUint64(fileEntry.offset);
+        }
+        if (zip64DiskNumberStart) {
+          extraFieldZip64.writeUint32(fileEntry.diskNumberStart);
+        }
+        rawExtraFieldZip64 = extraFieldZip64.array;
+      } else {
+        rawExtraFieldZip64 = EMPTY_UINT8_ARRAY;
+      }
+      fileEntry.rawExtraFieldZip64 = rawExtraFieldZip64;
+      fileEntry.zip64Offset = zip64Offset;
+      fileEntry.zip64DiskNumberStart = zip64DiskNumberStart;
+      let rawExtraFieldTimestamp;
+      if (extraFieldExtendedTimestampTime === UNDEFINED_VALUE) {
+        rawExtraFieldTimestamp = EMPTY_UINT8_ARRAY;
+      } else {
+        const extraFieldTimestamp = createRecordWriter(9);
+        extraFieldTimestamp.writeUint16(EXTRAFIELD_TYPE_EXTENDED_TIMESTAMP);
+        extraFieldTimestamp.writeUint16(5);
+        extraFieldTimestamp.writeUint8(extraFieldExtendedTimestampFlag);
+        extraFieldTimestamp.writeUint32(extraFieldExtendedTimestampTime);
+        rawExtraFieldTimestamp = extraFieldTimestamp.array;
+      }
+      fileEntry.rawExtraFieldExtendedTimestamp = rawExtraFieldTimestamp;
+      const extraFieldLength = getLength(
+        rawExtraFieldZip64,
+        rawExtraFieldAES,
+        rawExtraFieldNTFS,
+        rawCentralExtraFieldUnix,
+        rawExtraFieldTimestamp,
+        rawExtraField,
+        rawCentralExtraField
+      );
+      if (extraFieldLength > MAX_16_BITS) {
+        throw new Error(ERR_INVALID_EXTRAFIELD_DATA);
+      }
+      directoryDataLength += CENTRAL_FILE_HEADER_LENGTH + getLength(rawFilename, rawComment) + extraFieldLength;
+    }
+    return { directoryDataLength, zip64Entries };
+  }
+  async function writeDirectoryRecords(zipWriter, directoryDataLength, options) {
+    const { fileEntries, writer } = zipWriter;
+    const directoryArray = new Uint8Array(directoryDataLength);
+    await initStream(writer);
+    let offset = 0;
+    let directoryDiskOffset = 0;
+    let directoryStartDiskNumber = getDiskNumber(writer);
+    let directoryStartDiskOffset = getDiskOffset2(writer);
+    let directoryEndDiskEntriesLength = 0;
+    for (const [indexFileEntry, fileEntry] of Array.from(fileEntries.values()).entries()) {
+      const {
+        offset: fileEntryOffset,
+        rawFilename,
+        rawExtraFieldZip64,
+        rawExtraFieldAES,
+        rawExtraFieldExtendedTimestamp,
+        rawExtraFieldNTFS,
+        rawCentralExtraFieldUnix,
+        rawExtraField,
+        rawCentralExtraField,
+        rawComment,
+        versionMadeBy,
+        headerArray,
+        headerView,
+        zip64UncompressedSize,
+        zip64CompressedSize,
+        zip64DiskNumberStart,
+        zip64Offset,
+        internalFileAttributes,
+        externalFileAttributes,
+        diskNumberStart,
+        uncompressedSize,
+        compressedSize
+      } = fileEntry;
+      const extraFieldLength = getLength(rawExtraFieldZip64, rawExtraFieldAES, rawExtraFieldExtendedTimestamp, rawExtraFieldNTFS, rawCentralExtraFieldUnix, rawExtraField, rawCentralExtraField);
+      const directoryRecordLength = CENTRAL_FILE_HEADER_LENGTH + getLength(rawFilename, rawComment) + extraFieldLength;
+      if (exceedsAvailableSize(writer, offset + directoryRecordLength - directoryDiskOffset)) {
+        await writeData(writer, directoryArray.slice(directoryDiskOffset, offset));
+        directoryDiskOffset = offset;
+        directoryEndDiskEntriesLength = 0;
+        await writer.closeDisk();
+      }
+      if (indexFileEntry == 0) {
+        directoryStartDiskNumber = getDiskNumber(writer);
+        directoryStartDiskOffset = getDiskOffset2(writer);
+      }
+      if (!zip64UncompressedSize) {
+        setUint32(headerView, HEADER_OFFSET_UNCOMPRESSED_SIZE, uncompressedSize);
+      }
+      if (!zip64CompressedSize) {
+        setUint32(headerView, HEADER_OFFSET_COMPRESSED_SIZE, compressedSize);
+      }
+      if ((zip64Offset || zip64DiskNumberStart) && fileEntry.version < VERSION_ZIP64) {
+        setUint16(headerView, HEADER_OFFSET_VERSION, VERSION_ZIP64);
+      }
+      const directoryRecord = createRecordWriter(directoryRecordLength);
+      directoryRecord.writeUint32(CENTRAL_FILE_HEADER_SIGNATURE);
+      directoryRecord.writeUint16(versionMadeBy);
+      directoryRecord.writeBytes(headerArray.subarray(0, HEADER_SIZE - 4 - 2));
+      directoryRecord.writeUint16(extraFieldLength);
+      directoryRecord.writeUint16(getLength(rawComment));
+      directoryRecord.writeUint16(zip64DiskNumberStart ? MAX_16_BITS : diskNumberStart);
+      directoryRecord.writeUint16(internalFileAttributes);
+      directoryRecord.writeUint32(externalFileAttributes);
+      directoryRecord.writeUint32(zip64Offset ? MAX_32_BITS : fileEntryOffset);
+      directoryRecord.writeBytes(rawFilename);
+      directoryRecord.writeBytes(rawExtraFieldZip64);
+      directoryRecord.writeBytes(rawExtraFieldAES);
+      directoryRecord.writeBytes(rawExtraFieldExtendedTimestamp);
+      directoryRecord.writeBytes(rawExtraFieldNTFS);
+      directoryRecord.writeBytes(rawCentralExtraFieldUnix);
+      directoryRecord.writeBytes(rawExtraField);
+      directoryRecord.writeBytes(rawCentralExtraField);
+      directoryRecord.writeBytes(rawComment);
+      arraySet(directoryArray, directoryRecord.array, offset);
+      offset += directoryRecordLength;
+      directoryEndDiskEntriesLength++;
+      if (options.onprogress) {
+        try {
+          await options.onprogress(indexFileEntry + 1, fileEntries.size, new Entry(fileEntry));
+        } catch {
+        }
+      }
+    }
+    await writeData(writer, directoryDiskOffset ? directoryArray.slice(directoryDiskOffset) : directoryArray);
+    return {
+      directoryStart: { diskNumber: directoryStartDiskNumber, diskOffset: directoryStartDiskOffset },
+      directoryEnd: { diskNumber: getDiskNumber(writer), entriesLength: directoryEndDiskEntriesLength },
+      directoryArray
+    };
+  }
+  async function writeDigitalSignatureRecord(zipWriter, directoryArray, options) {
+    const signCentralDirectory = getFunctionOptionValue2(zipWriter, options, OPTION_SIGN_CENTRAL_DIRECTORY);
+    if (signCentralDirectory) {
+      const signatureData = await signCentralDirectory(directoryArray);
+      const signatureDataLength = getLength(signatureData);
+      if (signatureDataLength > MAX_16_BITS) {
+        throw new Error(ERR_INVALID_SIGNATURE_DATA);
+      }
+      const signatureRecord = createRecordWriter(6 + signatureDataLength);
+      signatureRecord.writeUint32(DIGITAL_SIGNATURE_RECORD_SIGNATURE);
+      signatureRecord.writeUint16(signatureDataLength);
+      signatureRecord.writeBytes(signatureData);
+      const { writer } = zipWriter;
+      if (exceedsAvailableSize(writer, getLength(signatureRecord.array))) {
+        await writer.closeDisk();
+      }
+      await writeData(writer, signatureRecord.array);
+      return 6 + signatureDataLength;
+    }
+    return 0;
+  }
+  async function writeEndOfDirectoryRecord(zipWriter, comment, options, cdInfo) {
+    const { writer } = zipWriter;
+    const { directoryStart, directoryEnd, signatureLength, zip64Entries } = cdInfo;
+    let { directoryDataLength } = cdInfo;
+    let fileEntriesLength = zipWriter.fileEntries.size;
+    let diskNumber = directoryStart.diskNumber;
+    let directoryOffset = getSegmentOffset(zipWriter, directoryStart);
+    const commentLength = getLength(comment);
+    if (commentLength > MAX_16_BITS) {
+      throw new Error(ERR_INVALID_COMMENT);
+    }
+    let zip64 = getOptionValue2(zipWriter, options, PROPERTY_NAME_ZIP64);
+    let lastDiskNumber = getDiskNumber(writer);
+    if (exceedsAvailableSize(writer, (zip64 ? ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH : END_OF_CENTRAL_DIR_LENGTH) + commentLength)) {
+      lastDiskNumber++;
+    }
+    if (directoryOffset >= MAX_32_BITS || directoryDataLength >= MAX_32_BITS || fileEntriesLength >= MAX_16_BITS || lastDiskNumber >= MAX_16_BITS) {
+      if (zip64 === false) {
+        throw new Error(ERR_UNSUPPORTED_FORMAT);
+      } else {
+        zip64 = true;
+      }
+    } else if (zip64 === UNDEFINED_VALUE && zip64Entries) {
+      zip64 = true;
+    }
+    const endOfdirectoryRecord = createRecordWriter(zip64 ? ZIP64_END_OF_CENTRAL_DIR_TOTAL_LENGTH : END_OF_CENTRAL_DIR_LENGTH);
+    if (exceedsAvailableSize(writer, getLength(endOfdirectoryRecord.array) + commentLength)) {
+      await writer.closeDisk();
+    }
+    lastDiskNumber = getDiskNumber(writer);
+    let diskFileEntriesLength = lastDiskNumber == directoryEnd.diskNumber ? directoryEnd.entriesLength : 0;
+    if (zip64) {
+      endOfdirectoryRecord.writeUint32(ZIP64_END_OF_CENTRAL_DIR_SIGNATURE);
+      endOfdirectoryRecord.writeUint64(44);
+      endOfdirectoryRecord.writeUint16(45);
+      endOfdirectoryRecord.writeUint16(45);
+      endOfdirectoryRecord.writeUint32(lastDiskNumber);
+      endOfdirectoryRecord.writeUint32(diskNumber);
+      endOfdirectoryRecord.writeUint64(diskFileEntriesLength);
+      endOfdirectoryRecord.writeUint64(fileEntriesLength);
+      endOfdirectoryRecord.writeUint64(directoryDataLength);
+      endOfdirectoryRecord.writeUint64(directoryOffset);
+      endOfdirectoryRecord.writeUint32(ZIP64_END_OF_CENTRAL_DIR_LOCATOR_SIGNATURE);
+      endOfdirectoryRecord.writeUint32(lastDiskNumber);
+      endOfdirectoryRecord.writeUint64(BigInt(getSegmentOffset(zipWriter, writer)) + BigInt(directoryDataLength) + BigInt(signatureLength));
+      endOfdirectoryRecord.writeUint32(lastDiskNumber + 1);
+      const supportZip64SplitFile = getOptionValue2(zipWriter, options, OPTION_SUPPORT_ZIP64_SPLIT_FILE, true);
+      if (supportZip64SplitFile) {
+        lastDiskNumber = MAX_16_BITS;
+        diskNumber = MAX_16_BITS;
+      }
+      diskFileEntriesLength = MAX_16_BITS;
+      fileEntriesLength = MAX_16_BITS;
+      directoryOffset = MAX_32_BITS;
+      directoryDataLength = MAX_32_BITS;
+    }
+    endOfdirectoryRecord.writeUint32(END_OF_CENTRAL_DIR_SIGNATURE);
+    endOfdirectoryRecord.writeUint16(lastDiskNumber);
+    endOfdirectoryRecord.writeUint16(diskNumber);
+    endOfdirectoryRecord.writeUint16(diskFileEntriesLength);
+    endOfdirectoryRecord.writeUint16(fileEntriesLength);
+    endOfdirectoryRecord.writeUint32(directoryDataLength);
+    endOfdirectoryRecord.writeUint32(directoryOffset);
+    endOfdirectoryRecord.writeUint16(commentLength);
+    await writeData(writer, endOfdirectoryRecord.array);
+    if (commentLength) {
+      await writeData(writer, comment);
+    }
+  }
+  function createRecordWriter(length) {
+    const array = new Uint8Array(length);
+    const view = getDataView(array);
+    let offset = 0;
+    return {
+      array,
+      writeUint8: (value) => {
+        setUint8(view, offset, value);
+        offset += 1;
+      },
+      writeUint16: (value) => {
+        setUint16(view, offset, value);
+        offset += 2;
+      },
+      writeUint32: (value) => {
+        setUint32(view, offset, value);
+        offset += 4;
+      },
+      writeUint64: (value) => {
+        setBigUint64(view, offset, BigInt(value));
+        offset += 8;
+      },
+      writeBytes: (value) => {
+        arraySet(array, value, offset);
+        offset += getLength(value);
+      },
+      skip: (count) => offset += count
+    };
+  }
+  function getDiskNumber(writer) {
+    const { diskNumber = 0 } = writer;
+    return diskNumber;
+  }
+  function getDiskOffset2(writer) {
+    const { diskOffset = 0 } = writer;
+    return diskOffset;
+  }
+  function exceedsAvailableSize(writer, length) {
+    const { availableSize = INFINITY_VALUE } = writer;
+    return length > availableSize;
+  }
+  function getSegmentOffset(zipWriter, { diskNumber = 0, diskOffset = 0 }) {
+    return zipWriter.offset - diskOffset - (diskNumber ? zipWriter.initialOffset : 0);
+  }
+  async function startsWithSplitZipSignature2(reader) {
+    const signatureArray = await readUint8Array(reader, 0, SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    return getUint322(getDataView(signatureArray), 0) == SPLIT_ZIP_FILE_SIGNATURE;
+  }
+  function removeExtraFieldZip64(rawExtraField) {
+    const rawExtraFieldView = getDataView(rawExtraField);
+    let offsetExtraField = 0;
+    while (offsetExtraField + 4 <= getLength(rawExtraField)) {
+      const size = 4 + getUint162(rawExtraFieldView, offsetExtraField + 2);
+      if (getUint162(rawExtraFieldView, offsetExtraField) == EXTRAFIELD_TYPE_ZIP64) {
+        return removeExtraFieldZip64(concat(
+          rawExtraField.subarray(0, offsetExtraField),
+          rawExtraField.subarray(Math.min(offsetExtraField + size, getLength(rawExtraField)))
+        ));
+      }
+      offsetExtraField += size;
+    }
+    return rawExtraField;
+  }
+  async function copyZipData(zipWriter, reader, entries, keptEntries, directoryOffset, compact, getEntryDataDescriptorLength2) {
+    const { writer } = zipWriter;
+    const entryPositions = /* @__PURE__ */ new Map();
+    if (writer.closeDisk || compact) {
+      const sortedEntries = Array.from(entries).sort((firstEntry, secondEntry) => getSourceOffset(reader, firstEntry) - getSourceOffset(reader, secondEntry));
+      const regionEnds = getRegionEnds(reader, sortedEntries, directoryOffset);
+      const keptEntrySet = new Set(keptEntries);
+      const localHeaderLengths = /* @__PURE__ */ new Map();
+      for (let indexEntry = 0; indexEntry < sortedEntries.length; indexEntry++) {
+        const entry = sortedEntries[indexEntry];
+        if (keptEntrySet.has(entry)) {
+          const sourceOffset = getSourceOffset(reader, entry);
+          const localHeaderLength = await getLocalHeaderLength(reader, sourceOffset);
+          if (localHeaderLength === UNDEFINED_VALUE) {
+            throw new Error(ERR_LOCAL_FILE_HEADER_NOT_FOUND);
+          }
+          let entryEnd = sourceOffset + localHeaderLength + entry.compressedSize;
+          if (entry.bitFlag.dataDescriptor) {
+            const dataDescriptorLength = await getEntryDataDescriptorLength2(reader, entryEnd, entry);
+            entryEnd = dataDescriptorLength === UNDEFINED_VALUE ? Math.max(entryEnd, regionEnds[indexEntry]) : entryEnd + dataDescriptorLength;
+          }
+          if (entryEnd > regionEnds[indexEntry]) {
+            throw new Error(ERR_OVERLAPPING_ENTRY);
+          }
+          regionEnds[indexEntry] = entryEnd;
+          localHeaderLengths.set(entry, localHeaderLength);
+        }
+      }
+      let copiedOffset = 0;
+      let lastPosition;
+      for (let indexEntry = 0; indexEntry < sortedEntries.length; indexEntry++) {
+        const entry = sortedEntries[indexEntry];
+        if (keptEntrySet.has(entry)) {
+          const sourceOffset = getSourceOffset(reader, entry);
+          if (sourceOffset < copiedOffset) {
+            entryPositions.set(entry, lastPosition);
+          } else {
+            if (!compact) {
+              await copyData(zipWriter, reader, copiedOffset, sourceOffset - copiedOffset);
+            }
+            if (writer.closeDisk && exceedsAvailableSize(writer, localHeaderLengths.get(entry))) {
+              await writer.closeDisk();
+            }
+            lastPosition = {
+              offset: getSegmentOffset(zipWriter, writer),
+              diskNumberStart: getDiskNumber(writer)
+            };
+            entryPositions.set(entry, lastPosition);
+            await copyData(zipWriter, reader, sourceOffset, regionEnds[indexEntry] - sourceOffset);
+            copiedOffset = regionEnds[indexEntry];
+          }
+        }
+      }
+      if (!compact) {
+        await copyData(zipWriter, reader, copiedOffset, directoryOffset - copiedOffset);
+      }
+    } else {
+      const baseOffset = zipWriter.offset;
+      await copyData(zipWriter, reader, 0, directoryOffset);
+      entries.forEach((entry) => entryPositions.set(entry, {
+        offset: baseOffset + getSourceOffset(reader, entry),
+        diskNumberStart: 0
+      }));
+    }
+    return entryPositions;
+  }
+  function getRegionEnds(reader, sortedEntries, directoryOffset) {
+    const regionEnds = new Array(sortedEntries.length);
+    let regionEnd = directoryOffset;
+    for (let indexEntry = sortedEntries.length - 1; indexEntry >= 0; indexEntry--) {
+      const sourceOffset = getSourceOffset(reader, sortedEntries[indexEntry]);
+      const nextEntry = sortedEntries[indexEntry + 1];
+      if (nextEntry && getSourceOffset(reader, nextEntry) > sourceOffset) {
+        regionEnd = Math.min(getSourceOffset(reader, nextEntry), directoryOffset);
+      }
+      regionEnds[indexEntry] = regionEnd;
+    }
+    return regionEnds;
+  }
+  async function copyData(zipWriter, reader, offset, size) {
+    if (size > 0) {
+      const { writer } = zipWriter;
+      let copiedLength = 0;
+      try {
+        await flushBufferedData(createReadable(reader, { offset, size }), writer, UNDEFINED_VALUE, (chunkLength) => copiedLength += chunkLength);
+      } catch (error) {
+        if (copiedLength) {
+          zipWriter.hasCorruptedEntries = true;
+          try {
+            error.corruptedEntry = true;
+          } catch {
+          }
+        }
+        throw error;
+      } finally {
+        writer.size += copiedLength;
+        zipWriter.offset += copiedLength;
+      }
+    }
+  }
+  async function getLocalHeaderLength(reader, offset) {
+    const headerArray = offset >= 0 && offset + HEADER_SIZE <= reader.size ? await readUint8Array(reader, offset, HEADER_SIZE) : EMPTY_UINT8_ARRAY;
+    if (getLength(headerArray) < HEADER_SIZE) {
+      return UNDEFINED_VALUE;
+    }
+    const headerView = getDataView(headerArray);
+    if (getUint322(headerView, 0) != LOCAL_FILE_HEADER_SIGNATURE) {
+      return UNDEFINED_VALUE;
+    }
+    return HEADER_SIZE + getUint162(headerView, HEADER_OFFSET_FILENAME_LENGTH + LOCAL_HEADER_COMMON_OFFSET) + getUint162(headerView, HEADER_OFFSET_EXTRAFIELD_LENGTH + LOCAL_HEADER_COMMON_OFFSET);
+  }
+  function getSourceOffset(reader, { offset, diskNumberStart }) {
+    return offset + (reader.getDiskOffset ? reader.getDiskOffset(diskNumberStart) : 0);
+  }
+  function getSplitZipSignatureArray() {
+    const signatureArray = new Uint8Array(SPLIT_ZIP_FILE_SIGNATURE_LENGTH);
+    setUint32(getDataView(signatureArray), 0, SPLIT_ZIP_FILE_SIGNATURE);
+    return signatureArray;
+  }
+  async function writeSplitZipSignature(zipWriter, writer) {
+    delete zipWriter.addSplitZipSignature;
+    await writeData(writer, getSplitZipSignatureArray());
+    zipWriter.offset += SPLIT_ZIP_FILE_SIGNATURE_LENGTH;
+  }
+  async function writeData(writer, array) {
+    const { writable } = writer;
+    const streamWriter = writable.getWriter();
+    try {
+      await streamWriter.ready;
+      writer.size += getLength(array);
+      await streamWriter.write(array);
+    } finally {
+      streamWriter.releaseLock();
+    }
+  }
+  async function flushBufferedData(readable, writer, signal, onChunkWritten) {
+    const streamWriter = writer.writable.getWriter();
+    try {
+      await readable.pipeTo(new WritableStream({
+        async write(chunk) {
+          await streamWriter.ready;
+          await streamWriter.write(chunk);
+          onChunkWritten(getLength(chunk));
+        }
+      }), { preventClose: true, preventAbort: true, signal });
+    } finally {
+      streamWriter.releaseLock();
+    }
+  }
+  function getTimeNTFS(date) {
+    if (date) {
+      const timeNTFS = (BigInt(date.getTime()) + BigInt(116444736e5)) * BigInt(1e4);
+      return timeNTFS < MIN_NTFS_TIME ? MIN_NTFS_TIME : timeNTFS > MAX_NTFS_TIME ? MAX_NTFS_TIME : timeNTFS;
+    }
+  }
+  function getTimeUnix(date) {
+    return Math.floor(date.getTime() / 1e3);
+  }
+  function inUnixTimeRange(timeUnix) {
+    return timeUnix >= MIN_UNIX_TIME && timeUnix <= MAX_UNIX_TIME;
+  }
+  function clampUnixTime(timeUnix) {
+    return Math.min(MAX_UNIX_TIME, Math.max(MIN_UNIX_TIME, timeUnix));
+  }
+  function getOptionValue2(zipWriter, options, name, defaultValue) {
+    const result = options[name] === UNDEFINED_VALUE ? zipWriter.options[name] : options[name];
+    return result === UNDEFINED_VALUE ? defaultValue : result;
+  }
+  function getDateOptionValue(zipWriter, options, name, defaultValue) {
+    const date = getOptionValue2(zipWriter, options, name, defaultValue);
+    if (date === null) {
+      return defaultValue;
+    }
+    if (date !== UNDEFINED_VALUE && (typeof date.getTime != FUNCTION_TYPE || Number.isNaN(date.getTime()))) {
+      throw new Error(ERR_INVALID_DATE);
+    }
+    return date;
+  }
+  function getFunctionOptionValue2(zipWriter, options, name) {
+    return checkFunctionOption(getOptionValue2(zipWriter, options, name));
+  }
+  function getNumberOptionValue(zipWriter, options, name, defaultValue) {
+    return toNumber(getOptionValue2(zipWriter, options, name, defaultValue));
+  }
+  function getMaximumCompressedSize(uncompressedSize) {
+    return uncompressedSize + 5 * (Math.floor(uncompressedSize / 16383) + 1);
+  }
+  function isCompressed(compressionMethod, level) {
+    return compressionMethod === UNDEFINED_VALUE ? level === UNDEFINED_VALUE || level > 0 : compressionMethod !== COMPRESSION_METHOD_STORE;
+  }
+  function getUint162(view, offset) {
+    return view.getUint16(offset, true);
+  }
+  function getUint322(view, offset) {
+    return view.getUint32(offset, true);
+  }
+  function setUint8(view, offset, value) {
+    view.setUint8(offset, value);
+  }
+  function setUint16(view, offset, value) {
+    view.setUint16(offset, value, true);
+  }
+  function setUint32(view, offset, value) {
+    view.setUint32(offset, value, true);
+  }
+  function setBigUint64(view, offset, value) {
+    view.setBigUint64(offset, value, true);
+  }
+  function arraySet(array, typedArray, offset) {
+    array.set(typedArray, offset);
+  }
+  function getLength(...arrayLikes) {
+    let result = 0;
+    arrayLikes.forEach((arrayLike) => arrayLike && (result += arrayLike.length));
+    return result;
+  }
+  function getHeaderArrayData({
+    version,
+    bitFlag,
+    compressionMethod,
+    uncompressedSize,
+    compressedSize,
+    lastModDate,
+    rawLastModDate,
+    rawFilename,
+    zip64CompressedSize,
+    zip64UncompressedSize,
+    extraFieldLength
+  }) {
+    const headerRecord = createRecordWriter(HEADER_SIZE - 4);
+    const headerArray = headerRecord.array;
+    const headerView = getDataView(headerArray);
+    headerRecord.writeUint16(version);
+    headerRecord.writeUint16(bitFlag);
+    headerRecord.writeUint16(compressionMethod);
+    if (rawLastModDate === UNDEFINED_VALUE) {
+      const dateArray = new Uint32Array(1);
+      const dateView = getDataView(dateArray);
+      setUint16(dateView, 0, (lastModDate.getHours() << 6 | lastModDate.getMinutes()) << 5 | lastModDate.getSeconds() / 2);
+      setUint16(dateView, 2, (lastModDate.getFullYear() - 1980 << 4 | lastModDate.getMonth() + 1) << 5 | lastModDate.getDate());
+      rawLastModDate = dateArray[0];
+    }
+    headerRecord.writeUint32(rawLastModDate);
+    headerRecord.skip(4);
+    if (zip64CompressedSize || compressedSize !== UNDEFINED_VALUE) {
+      headerRecord.writeUint32(zip64CompressedSize ? MAX_32_BITS : compressedSize);
+    } else {
+      headerRecord.skip(4);
+    }
+    if (zip64UncompressedSize || uncompressedSize !== UNDEFINED_VALUE) {
+      headerRecord.writeUint32(zip64UncompressedSize ? MAX_32_BITS : uncompressedSize);
+    } else {
+      headerRecord.skip(4);
+    }
+    headerRecord.writeUint16(getLength(rawFilename));
+    headerRecord.writeUint16(extraFieldLength);
+    return {
+      headerArray,
+      headerView,
+      rawLastModDate
+    };
+  }
+  function isPrintableASCIIText(rawText) {
+    return rawText.every((characterCode) => characterCode >= MIN_PRINTABLE_ASCII_CHARACTER_CODE && characterCode <= MAX_PRINTABLE_ASCII_CHARACTER_CODE);
+  }
+  function getBitFlag(level, useUnicodeFileNames, dataDescriptor, encrypted, compressionMethod) {
+    let bitFlag = 0;
+    if (useUnicodeFileNames) {
+      bitFlag = bitFlag | BITFLAG_LANG_ENCODING_FLAG;
+    }
+    if (dataDescriptor) {
+      bitFlag = bitFlag | BITFLAG_DATA_DESCRIPTOR;
+    }
+    if (compressionMethod == COMPRESSION_METHOD_DEFLATE || compressionMethod == COMPRESSION_METHOD_DEFLATE_64) {
+      if (level >= 0 && level <= 3) {
+        bitFlag = bitFlag | BITFLAG_LEVEL_SUPER_FAST_MASK;
+      }
+      if (level > 3 && level <= 5) {
+        bitFlag = bitFlag | BITFLAG_LEVEL_FAST_MASK;
+      }
+      if (level == 9) {
+        bitFlag = bitFlag | BITFLAG_LEVEL_MAX_MASK;
+      }
+    }
+    if (encrypted) {
+      bitFlag = bitFlag | BITFLAG_ENCRYPTED;
+    }
+    return bitFlag;
+  }
 
-  // node_modules/@capawesome/capacitor-file-picker/dist/esm/index.js
-  var FilePicker = registerPlugin("FilePicker", {
-    web: () => new FilePickerWeb()
+  // node_modules/@zip.js/zip.js/lib/zip-core-base.js
+  init_io();
+  init_options();
+  init_configuration();
+  init_codec_registry();
+
+  // node_modules/@zip.js/zip.js/lib/core/compression-methods.js
+  init_constants();
+  init_configuration();
+  init_codec_registry();
+  init_zip_entry_stream();
+
+  // node_modules/@zip.js/zip.js/lib/core/util/opfs-temp-stream.js
+  var DEFAULT_THRESHOLD = 1024 * 1024;
+
+  // node_modules/@zip.js/zip.js/lib/core/util/blob-temp-stream.js
+  init_compatible_streams();
+  var DEFAULT_THRESHOLD2 = 1024 * 1024;
+
+  // node_modules/@zip.js/zip.js/lib/core/util/sync-access-handle-temp-stream.js
+  var DEFAULT_THRESHOLD3 = 1024 * 1024;
+  var READ_CHUNK_SIZE = 512 * 1024;
+
+  // node_modules/@zip.js/zip.js/lib/zip-core-base.js
+  var import_meta = {};
+  try {
+    setDefaultConfiguration({ baseURI: import_meta.url });
+  } catch {
+  }
+
+  // node_modules/@zip.js/zip.js/lib/zip-module-wasm.js
+  init_configuration();
+
+  // node_modules/@zip.js/zip.js/lib/core/zlib-streams-inline.js
+  var n2 = [3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 15, 17, 19, 23, 27, 31, 35, 43, 51, 59, 67, 83, 99, 115, 131, 163, 195, 227, 258];
+  var t2 = [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 0];
+  var r = [1, 2, 3, 4, 5, 7, 9, 13, 17, 25, 33, 49, 65, 97, 129, 193, 257, 385, 513, 769, 1025, 1537, 2049, 3073, 4097, 6145, 8193, 12289, 16385, 24577];
+  var e2 = [0, 0, 0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11, 12, 12, 13, 13];
+  var o = [16, 17, 18, 0, 8, 7, 9, 6, 10, 5, 11, 4, 12, 3, 13, 2, 14, 1, 15];
+  var f2 = new Uint8Array(288);
+  f2.fill(8, 0, 144), f2.fill(9, 144, 256), f2.fill(7, 256, 280), f2.fill(8, 280, 288);
+  var b = new Uint8Array(30).fill(5);
+  function l(n3) {
+    const t3 = new Uint16Array(16);
+    for (const r3 of n3) t3[r3]++;
+    t3[0] = 0;
+    const r2 = new Uint16Array(17);
+    for (let n4 = 1; n4 <= 15; n4++) r2[n4 + 1] = r2[n4] + t3[n4];
+    const e3 = new Uint16Array(n3.length);
+    for (let t4 = 0; t4 < n3.length; t4++) n3[t4] && (e3[r2[n3[t4]]++] = t4);
+    return { lengthCounts: t3, symbols: e3 };
+  }
+  var p = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+  function s2(s3) {
+    let X;
+    s3({ wasmURI: () => (X || (X = "data:application/wasm;base64," + (function(n3) {
+      let t3 = "";
+      const r2 = n3.length;
+      let e3 = 0;
+      for (; e3 + 2 < r2; e3 += 3) {
+        const r3 = n3[e3] << 16 | n3[e3 + 1] << 8 | n3[e3 + 2];
+        t3 += p[r3 >> 18 & 63] + p[r3 >> 12 & 63] + p[r3 >> 6 & 63] + p[63 & r3];
+      }
+      const o2 = r2 - e3;
+      if (1 === o2) {
+        const r3 = n3[e3] << 16;
+        t3 += p[r3 >> 18 & 63] + p[r3 >> 12 & 63] + "==";
+      } else if (2 === o2) {
+        const r3 = n3[e3] << 16 | n3[e3 + 1] << 8;
+        t3 += p[r3 >> 18 & 63] + p[r3 >> 12 & 63] + p[r3 >> 6 & 63] + "=";
+      }
+      return t3;
+    })((function(p2) {
+      let s4 = 0, X2 = 0, x = 0, Y = new Uint8Array(1024), a = 0, w = 0;
+      for (; !w; ) {
+        w = U(1);
+        const n3 = U(2);
+        if (0 == n3) h();
+        else if (1 == n3) P(l(f2), l(b));
+        else {
+          if (2 != n3) throw new Error("invalid deflate block type");
+          P(...B());
+        }
+      }
+      return Y.subarray(0, a);
+      function c() {
+        if (s4 >= p2.length) throw new Error("unexpected end of deflate data");
+        return p2[s4++];
+      }
+      function U(n3) {
+        for (; x < n3; ) X2 |= c() << x, x += 8;
+        const t3 = X2 & (1 << n3) - 1;
+        return X2 >>>= n3, x -= n3, t3;
+      }
+      function h() {
+        X2 = 0, x = 0;
+        const n3 = c() | c() << 8;
+        s4 += 2, R(a + n3);
+        for (let t3 = 0; t3 < n3; t3++) Y[a++] = c();
+      }
+      function P(o2, f3) {
+        let b2 = i(o2);
+        for (; 256 != b2; ) {
+          if (b2 < 256) R(a + 1), Y[a++] = b2;
+          else {
+            const o3 = b2 - 257, l2 = n2[o3] + U(t2[o3]), p3 = i(f3), s5 = r[p3] + U(e2[p3]);
+            R(a + l2);
+            const X3 = a - s5;
+            for (let n3 = 0; n3 < l2; n3++) Y[a++] = Y[X3 + n3];
+          }
+          b2 = i(o2);
+        }
+      }
+      function B() {
+        const n3 = U(5) + 257, t3 = U(5) + 1, r2 = U(4) + 4, e3 = new Uint8Array(19);
+        for (let n4 = 0; n4 < r2; n4++) e3[o[n4]] = U(3);
+        const f3 = l(e3), b2 = new Uint8Array(n3 + t3);
+        let p3 = 0;
+        for (; p3 < b2.length; ) {
+          const n4 = i(f3);
+          if (n4 < 16) b2[p3++] = n4;
+          else if (16 == n4) {
+            const n5 = b2[p3 - 1];
+            let t4 = U(2) + 3;
+            for (; t4--; ) b2[p3++] = n5;
+          } else p3 += 17 == n4 ? U(3) + 3 : U(7) + 11;
+        }
+        return [l(b2.subarray(0, n3)), l(b2.subarray(n3))];
+      }
+      function i(n3) {
+        const { lengthCounts: t3, symbols: r2 } = n3;
+        let e3 = 0, o2 = 0, f3 = 0;
+        for (let n4 = 1; n4 <= 15; n4++) {
+          e3 |= U(1);
+          const b2 = t3[n4];
+          if (e3 - o2 < b2) return r2[f3 + (e3 - o2)];
+          f3 += b2, o2 = o2 + b2 << 1, e3 <<= 1;
+        }
+        throw new Error("invalid huffman code");
+      }
+      function R(n3) {
+        if (Y.length < n3) {
+          let t3 = 2 * Y.length;
+          for (; t3 < n3; ) t3 *= 2;
+          const r2 = new Uint8Array(t3);
+          r2.set(Y.subarray(0, a)), Y = r2;
+        }
+      }
+    })((function(n3) {
+      const t3 = (n3 = String(n3).replace(/[^A-Za-z0-9+/=]/g, "")).length, r2 = [];
+      for (let e3 = 0; e3 < t3; e3 += 4) {
+        const t4 = p.indexOf(n3[e3]) << 18 | p.indexOf(n3[e3 + 1]) << 12 | (63 & p.indexOf(n3[e3 + 2])) << 6 | 63 & p.indexOf(n3[e3 + 3]);
+        r2.push(t4 >> 16 & 255), "=" !== n3[e3 + 2] && r2.push(t4 >> 8 & 255), "=" !== n3[e3 + 3] && r2.push(255 & t4);
+      }
+      return new Uint8Array(r2);
+    })("zb19kF3HdSfW3bfvx3v3vXl3gAEwwIDAuRcQNZQ4AClRA4qkpWmIg+EQhKh19Ier4ioSAkcS7gMBvvdGIOWlOUPxw5BNaRGHUdEOa43YSqRykRUmy93IDncFr+m1dq3d0BttLROpUqpYZWsTpYrKslysFEOGv3P6vo/5AEAStsMp8N17++v06dOnT58+57Q63rtfK6X0fzp2r1lZUffqFb2CJ71yb7DCP3pF8aO6V+mVe+2KPKp7oxX+T6/cG6/0H63/1Y/olXtD/zX49LFEW6W1jSJtdM3UNf4zxtSM1irQQVAP0yAIlDKN0NjY2liFYRhqYwNjjTEqaupQaaViZZPAhvoBXa+HkdZfMV8xUaJXtHvhO2Ea/5ml6P6l+890v2xU4+Tpz586vrz08XtOLz2okvH+68nTJ5fv6R5/UNWaI99UmvXfH+ieObHU66nGoJal0/ep1vb+66njveV7Tpw53fvS/Uv3qSz1CdJYVUrqHc+GX7npLeMjn77wKycfUFtb1bd+6/1aufFt1dvatu9bGm67euO2J7LhV2572/jIJ257e6v6VrW9o18r2t5pP99dWlJmW/VxDQjR/cdPnTpzQunG8aXePV+8//gJBmau2X9laFzWf6/auWNQAg0tppzz5PFTJ39lSamd99xz8vR9J7tLJ5bv+fyXTp9YPnnm9D3Lxz93akmrnfcs3d870T35wPLS6Xt6y8dPtO/pLvWWz3SXVLR7XdIXlpbvOfGlbnfp9LKKi3vuOfHQ8XtOnj7RXbp/6fTyPUsPnVh6gCvvLn3+xJkvnV5Wd9ZaWjmd1tTU7ubk0UO3fKL+0rPBMaPS735Qpyv7lMvaRX2/MnPr/0i51/UxO+ce3zZtVBG4jJRLS/dG0MHD4lQRueBsoc4W2gUdixLarfSc7pAqC+OC5UK757aVhSI9bV7cVuhpkxThEa6RAvcImQc7s0Y1dEohqVnTIEXhrElS0i4pc0WauBbjgu6ssXgtC43KrNP40khTitxTDF5yrKlJAwpnSKGQItPukia13PkiQFwuFINjSDE4ai04+sFOEfQBMgDIeIAURR4IRVFZWOL6NEXtIhRYSJEukVtRYucocQ910Fqu3TOALzdmhQKnKXHB2eUi7sz7dinuooxGo0BQmgfo6KxJKKhg0PITCCiMG/fMNrKzRrmntnGjjTR15xgR6XxTU/pFZ5anzYs7CgNsPdShqJ1bMrkOeJymTVaoectPE4Wab+oUWPE5C03Atl0s9FSOnhnSU7khlQPMlMy0mcxrZPDQKNSCncNTUuhqFPWsSRp1zjhRaLtCxk2UIV6zQs83AzIuK9M8DOYozGPShXITZR4ChIlCNxUpl/n3DO8pxU6hl7XUreQRKffdlaOcLS0L7R7q5JHvfTzfVG5vnjglPVbu9bffjo/ZOYrctaCrs18oVPssE6nTy233iTJPUk/wSYU0jdFROSgBPxS5nZQ4fbbtFCVu78LUcm4qRFY4C8je3VSk85CCwjaVU7klnatGAPJhPAfEY+uuOetsp+S+HZkiRcFUrsg4vZwbQm9RIOwKDKEzlIB0Fal2l+IORisgVQ1wrlLi8QvmhkfQkF3MNRkMpIxhiIcKpXaFtKA7LRS3GM43FVmZTBS10ZUQw5xQiAc/zOH6YU5SfJVhDnmYw/4whzzMJpgjA7KWYTZrhtkMDXMgwxwP5nUIDiRTSJk5Cpk8XXa3nZOpaEj3J2BYAiQ1mK2YVIrC/tQNR/mHU7lxKtcpZhFKYlYZroEnWaMGOM4zHGbRzrnz28gwAMj77Db3LCcJHCg2DEyfYVRVeUo6WBbWrLgfTU4bZefcT/ALOvvp5OGVQ0a5H08eXr2wurq6avH2o0mqu0bpHui4V3//3/1+2EPLr00ymtxF/7tKaaHLInCKdLuIO2BMx5qJe2mSMWjn3Iv8lJAuixolxyik2mK3WUvNnLs4OaOUs2BIFef3/ULBlydzJZSF4hgMCilhSisXmwFzjURIyKksLIxbOdIMSOeB+zG3qZxuFyGZDpgNmTZYasnE3CnzIKUAoAYeVNUHNaSgLGIKj5GieLHbtCkFWVgoMgtN3QhRzrQxG/CVKUgJUEeamgxPCkCiKXI3lBQAbpWbhk0F4ZgfFLRLXiQ6hclCyW0oKPOAswYpGbey0DQp8HwRpZwFr05J+45yj9FOFzzyWLcZ4hesIHLT5bFmmLoXJ6VD6A6P1Xf4TYGavjOJiaTSPsLtAOHSJUy1aWOLsDzSNANUoxtPC+kBk2SOTYFZPC3Ey4TmvjeJ9UK5lyf5o/vmNreC329vE9LD8ytCPxhfWc5kvQ5nzYvbSGNd+c42sMmyUI4WmirFBAjcdLtQ7iEybQdSayM/ZoNfn3k1o8GqaEo3jbl2YZv7mW+4YVNwpmNYY452pWcNl3TwRAGFJfI/u42se4gst6KkYnd+m0xHoNOQajNOscb75gzZDZoLGCWNSH4q5JE5OoQ0GfqQ8W/msDD5EQDb85jXDQPePKMA7HwzSP1omblqtCwIDWsn02IRLvqFNeG1ZBP8xRvgL74U/shS6D5IISoo3cF2ASKwLisXpwrtplhWct+fvM6oQyYj7V6Wx8R9f5JFK7S3lj48LZB2k6VMeRdX7IuUs5DHwkXwaE32CBY6YaSPdJCLxYV2YTzULMAog3X/bYiQZCpxSJkVL09qx+Ld2eXCVMKQJsPCEEtgioUhjZ5BGNL4abhGblwCdrmXl8y3/eJu3LVkNlzcVUoW02w32cOMDuXMsntxR5lrZnUiNoQOcmIRMCTnIJaFIpaxkAVwjNuJSlkEUCIC8KquRIopKknA8Ex115zFWoslXWaD7ZRFgGUu5GUO1WaATM+aSZfkhmyhc+UalRhYcLcbAkAiXUh4Yk/mxjVSsn6tA8ULG/ELlQJDxUzBGvSeliqbutVt7gYUVJX8IqsikzUFJU+1ioTLIunXoN1DpOVjQBElZWHbeVwxOAogbT/rJdf+XI6FNaKTXq7XqSz5UmAg6nrxZF0BEIlgAfgLwDKVCzpOH8HkhXxYw9dGbnhbIzQZiCxjZAcgVOkeASs8K/sSkwohexE88XVP5pEBgw4WqkpUlUtJLsPfJwplIfNDJApE4G5qClgk0sEcS4qqgGScaxGJVFOxZAzBjQuAVkLn+wVpJaVovqmk/t0FSBmE9+IORhRp0LUMlWlqd26bUDc6VfUIRSmaNhnyR8iboVv8NJGS4Z2AoWjWTHqg7Zx0LBMqmEx93yAvcsJEPyGmWpnHFFCNid3mTOqqzyMqpmYpLglcj2I/FvHG/CF+t/xBJkpDJpbnEwateD4Ru2sp3pBPGMxGM8QnTMUn1BCfYKa1XIQVn9CeT6g+n4jdTojyzCeM3yrw6iBjXlQyegw+ga0ABltEfzBf8ImwLw6HfT6hMCC26qP11KiEhK2I48IpnM86hIeUEpnZPP6JUFAICtKgIMMUhJ0wGaYgnlyKKYhivzGO+/QTUuLpJ2G6ACD8NOF3IqQoAQzSDxbUNeiH9w2T1XYB9MMJE1WCmSPrWiJiWjAqNSy4C/PpMwjsBHxyiLwB+TQw15KHg6ynLrsxddkroq5AqCsAOgPBajBEXdyKpy7rriW72SoUyCoUbLQKYWaw0qKiK1OpBXiRlgYnAZfddBkS8qq2+7a/DOlqGTKevOLBphq1Z6JnwLyuOhl48jLC3IKB+kE2aJOVaoL7hA2gkBdzvpqQl+mTV8jkBTZL4TrySoW8+sRlqOaJq9Ynrtoa4qoBArMJcZnLEpdZS1xmPXGZPnEZ5A37xGWxybTrtDzKb1G1WRnoeChYq+UZIq3A759lbBvkN9VatDxY80Kv3rEinjKKU6q7rNyvSKX/W6qTFSxn3FeXYNuhnG0LdT8EmTkPWSenOxDXnOnw+gP2rSB2BiIGLzY1665yrwSsVl6/ujWgk6ikOFnu7ELTDK+Yur9ihtUCObI8ji6i1i8genRxZH2BLI42mCPLaiFeHK0f02pxtH7sh9RCATMVy4pIFyw0A+CNySwk7ZefoC8ssLJRtTzDB2DMT80GKywTsB2ssHbTFVa/5xVWM2Y9EQ+tsFpWWE/E1RQNvWYGndUdBtVrr3iEbSVqhV7UCkZELeUlpwEyAhnvhSYULqJOeEZ+W14Iw77fi2HBiBi2vjLsyyrkggZJ8bZhlIpYh2TXyV0jVDQ6MjYVXRTIKhxSQw2TVbCpGsp4NdS7JyuTbkg//V7KxnJAMuEakgmvnGTCKyWZcBOSCTcnmXVwU0DJQlNVk6SV9mVi1Vdb91dKi6WJGZqq2Jkiu1Zp7ZeqhFS1iOjBAtESMUz1F0rlrgXLOvuFQstCqYfEsEDEsGCNGGbNipkzK6OCWDwQxITDWqHRSb9NJLWROGbBqpkc+ts21RfHbF8TS3awXtrBeonKSefWcbeDoo+FwkrfBRNuMlfY2TmV5jFrF2Td8JjhwYi9ZuabTBEaeoEVUlNg+OlTqY5XhDOHxqsYLHbYHaZY4eZKdFnayxHIBQWUX4686qKRB/2NeCAy41oWboYnn5K55tcAzm+qUTV+PvJ+xdoVUjzXWINrWTE9pPKNyRaBqHyZo9mmYhYv7xVSR1m4GWbhWli48VNQ9fesIScxC/eADVh40J+PCvPRDOajGsxHEatG56MZmo9qaD4G/fkY8HwMeD4GMh+554Yxi3krctKkR5DBfOSEiSqhz659bzfi2WqEZ2uvFBr0Xr0bnq1GePYGleHcymMTahomJuHZA7LxPDtYw7PNKM8eHooBzw6GePYoHVU8247ybDvg2e+ejphnryeYfi+FZwejPNtsyLMvRyPhldJIuAmNhJvQyEZwY1PlebauFlgZG13xbNPn2Tho1Myz9WB3EzCDNJVgn/LxkJLdjT/QMYNzHebZARrxPFv3z8+M8GxT8WxWEAXg2Up4dlDxbDO0dcY6EgxxbOs5tvH7AV6umJW6nTgpZZYdCMsOALESasA4McvWYNkBWDZ+NHKBd/dZthGW7VUX1iPW91SWJawE/fMs0bGRkh2OqnbVvIFOb9Cahe1CZ7rwIrdt4+QkgBBGvBPB+cubKZ/fpYtYQX824ZX4Li4hkhuWssmw1l6z1p7UJ5XLlo819UDrttJK3c8mBC86jRSp/Sq1ap9Kc61X3Msqs6xbUs7Mmv1YnWcNkQqdStNxRTjYdY/wqv5AVk//y0BHK+5XsIq4byQA+UYQ0iNQP0lHlGdkVAT8Ydrs97/TTrsfHaJgPFCFQbUPt7w2cDd6MWtursbPOC0fX3xLzRoLXGXXiHRK2qk7RGJxDxwpolnz6iE5qtIucy2Kpo7msehYFdKwTz3rwjLHAR1IsNWBZMOkkWC7ovOAYpGJglkzLWJiQxqUSm4iA1K8fvgbSU8TodIJsrx5tE53Zs0NqRS4TbLuf+cNR3APsARy+MW31CFsBQ8/Kt++fwhn3+7FOgvAD7xTZnXVutVVQ9EU702Bks/Kz2ccy1fTDCYwO648ynenFPLgZrV0CxME+sO6fZuNpX9wh8lXzCP7lKN2MbYfAzZZYZVX9aLmB0kV0bws1NYfN+xmPUARuO++pUStc5FHBT+YrtqF7XwvGfcjVeZExr0elvk2Mu5VVeZTZNxrqsx3SRfz7UhXZT6OSTgHWWba3CYnybbYnSeyBDbzLcPGIzgUcb+a240MS/4m/igA4bXH9oZRnNQOHLzhxnraaI61svHATGzThdo/tct+/JZbb2Pmd1eeNor+0xQ/ncobjUyeihZ+7uXz+tbiVJ42xjihkdvGjDwVwfwQXhsHcPwei34hmW9+BNYC7TyhaEYpipcphDVD5HSZR9A/lkzvOO42nXkK3e98wyx058WMYloqbs2aaaxUWMwU/rI9BfPYMeS+VWNDMuZs6Uy2hxfqf8yQyJTY7VQeNw4wqPtxrEgWp383sKZm2a2+FXTwdLZ0ex+YB/PsdJiC3O/VmX7dn1fdotC1Oi5hQdD9PF2fas8WASZoHb2yVHfxMe5FkdoVSkOZm9NkU7J3d5pbKXY4EYAIM1IZBXnYmBnF4o1XiEU20pmg0L2tNwN1BqCuXoSZEin3vyZrExlPAa/QwAvzBMVrvFu1zOANTv3kccwltyhLY5z1FhWKIczu/nDw1Dbun8iUgwmHymPp2l7ftRuutGtDcM0ayxqyGbWNpf9RmDh9BBLbh+R/2ACSCskH3wMkLjkrUhyjHOvjpeACrW6Moe+MwiUb8sCtJhimkHdoFaCsbBuB04LcRuE0qCchm4eNG3kZZuK7XWCv2zmq431CplUgI7tvAO0+GiO7MbSNfRUGkI2VoFlj3+iYzlw5ubrJZVDWW0HHJctdITk/KSfPdrsy0VmmuoGM+2fr0ZTxdKWmyDY1kVQSf5onUlU8y+rUcNbc5kw+2bgx7XOSvWsa+C43kNJeZxabHxLxsJkA5m5epygPKPGDYVjNPd+EIlrDvioY7muAvgZUH+ook4f7o7dUngwx69Dps3w+1x4LlDZBKgrjVw8VdUjikXttoizSacMmapF7c7KE+IdjxtflMZLzsCiYc+c1J5zng/px4Hu5dMmtWnnUA5Rgzq2aPKLErRrJlnC2GrIlyJb4bM8Yru0ZM1xbvLY2StyFkYqS0YpojOpudfyUO7+zhLyzm9AvAC+jM+ZqQIumcXfB0JjbXYKplLSN6hntAhFzGzTcRLimCa7xzcmSxrDeJ1ItrBWdeadaWlcrpbxB8oqkz5A5/NXV1dVX1CHzS2RAO58l4/5UmLF20UIzwPEbeHXoApxmB3lENk8aM6l7GeMp6pXnwGjBSfMklXpsuknBD6R8zpdj+x67uHOWj86tn0BrZrgdnT+Wl5fBDI8bH+YZHrq33w46BVjRSs9lZ4X7/2ltZG1B9g+A/P/50Bp5ezWhpLeqMY0cf+yngpk2t3t2BxV9sjhVBNSkgJp4mm9+kGrY62W5MIvbKWiD0+DoM68hYztH7giwJ3hLmIX4qdYohHU0Peu49l2wjr2dd7Z3j5py1tzH7+FZfLJOl7Pmi/ylfhZrti2LdNbcS7Ebk7EYO8vnAYG75pj1042s27PYZaHR/d4Izlg8cn9ScZ6WyMWnUjZ2SakFRcBWSil1W49NiS6NUtahUQqDoWDWnKJxPC8f1OcbTMEKFBzkaUOlvF/flLskV8ZdWmgokoZaQw1R6OIO2holwyhv9UlRKtguUvp2keHjWZ4J21lmzxtO0bjbSrtoirYJtjIqdjB5/dGo/JADVf/Ckxajyal8B9PQfUWGny+WeSuYowa1YPe1gk+/tOxWevlWPH4mn6Aor1OCbQ2jYoJC2tpxZrksds4oXaRkj4IWgZoAqAmoPjxJ6kBNvZokOgU/3XlQmyKpjrwaQ7gSJDHLspQyhigVDMH+xKywplUMYrP2mFHaYKBNCX6Lw7NFgYWuDJaRRiw1RNL86ugUrUNR5NfuD4I4DIpYZwCXZZ1gmScMOo2XzrQPatYZpvg+CtbedwGWJxBKz7IxO0+6GG2BuaUuXlv3nndTdzxUdyx1v606Li1T2CeneUQtSqhRLl4CISJkJLwOyLhFGDcMZ97wXMNTcwPzs1+Ovx3Ur1tB91ujs5tAsrUBwftZgBWJsg1p/r9O1lcQzZpfFv73wKz5LNYdpnkGE1RPu4jWVfQfN6joTys+s8MzYxhPN65F0vcGDPnVQ8VWSlxrsUtN97hZ7DajK5eBqEbNssjcY6ad78QLbWmXec5GSuCQ10DzjpW0MZibjWlzE28CG9Pm+mIPfm4oCtqzOAWTbf78y3kLP5/N6/j5TN7EzxzI/GPmtnwf3m7m1dy6m7sgAbY6aJs5alJ0HWjo+Sdp3+PFvm9VEz6eUUrEXzn7jmeUuUVBDR6DFbBVe5P2UfT8ufWlaqCL2nBBTTXM3Br0bZuXz2Mhdp71DbNCyqww4XOZEGX2Ufj8uXwfvqginOcT+go23yx0vi6D8B4f1CaXzWMRs0lkzHV8y61QDOx2KC3zlN6pDpWm1Mpjqos8QOFwPu5dCCikBilAIaCIuTGzgl1Cp5jw1pd5TJGYStzcxfMAy/m+Cv8uLjH/xig8qI00N8HNsfXrboppQlqb4NZqlLdhjbzIXi4hxXgrjjUVxvf7h+Bz8Jf1RiRnv/HdbBoTUNwu81CsY/bg7Khd8BeKKb2bt0YpKkqhkqqhUsqyAoZqeUxJHkJ3mS4ymn2aL4H8feEu25fXIAEmecyCYB5SRrW2O3gXvAcobDNO4/lmneuplTNKDUYMdiftPJYFmdvJ9uc1mPTjJRWAYI3Pr5wWpe6H4M8XVacZ7KI6Y5BJKJRqQiSBPJpMBUgSBIf98ZQVHLIQhY46Tb3LfTet5MjUm2BEdA2wVKOdMKJNB1PcD2ERidp4J7r7mCkLzwiuoajtxsqCOUGDLIxsA/CBhoARMBjgCKPqLLac+e5baqF5DQy/Z80rhxrXgAP9G2HIfZlVhNi4sTtl5pFHjT3VE8Ww/eAOXpOybMnywAQ0hIbqy8L5Nt6E/dO3lMfI6kXVmfI7vsZOvzdqFFYcQoCckX3nnisUHhVtoSZbiUybiVKOG8y0IbbnJD7sLOrzYIxHujK9g3bOjHd33hIgJuwctQim+HtEJ98oUCyvY8AkYS/0i4aG+oYO1FktgE11eNndLzc0dYQ1038+oo+iZr6lsSvtC+7NfAsG6H+SlWRHSs35Zo1qLJCDyKvVg5pAULNiUzu8pvmVQ8OiWCaiWGuNKNaikDLhQo1RUcxeoSzQAC/MQIDgWQ2n26yoGkM1ad5yKk8FfRnPjQm3Qik1SgaqwQwR4mCjQ+lZBiMDGC1Ky8V3BweLYbaS9bIZpfIGZQwcRixjTQlk+xKoIUstkV9ayN4AzKJnNu5fC8LH4B1DHf703Ur8lYnDSReVqNu+O6qLgy7V/csq/17Xoq1TFHXACO+qxJeUUhwCDg0F2+Rb4YjBPJ/8XEmnmcRfOUSpdMpv1kLg2PP7Fvo9KgdXMpTdYF5PbvBtxwbftsseMudT1X9V7Ttbs+YHh1Ihu1+WEcbjZzcku0ZnMN7vegcgI9swczzSRSYuU4wMOWxpUYPpbSvTWyb0ljGStzLNV/TWWENvyXuit2oY8pjnQZ7JvGhQK+dhiqshGh2KrE9FP0w3lI/Hgd8/q/CbQRBgQmJ5+I4BPQ2hl1I7SkzR+yCmO4aJCS2Owo89TT2PAOT3vSTbbLLuqtkY96z9jsJ61nyU5Qt4JhVsjnTDMWGbLGIQhIyRmdRKDVMShFS7KMN7M/53va+jXfrT3ptxsNQuUzkjhW6jTpbqi1MFhEELrUZep6Zr3QUtqWMFbI2C65Q6xMJCAmEhwE8AzZP16dNKzXK6lXTr041PP6jUrZxuJN34dBiuGWQYkUZwdl+jgOrZB0SGFSVMpXZhAL1cY3m0RO/gq1on24gOQYQS61pH0eG7eWWrgwe3OqxPGNJKosBYorQ11trAApia0+0blTr86FceP3f+wsVV/Uix75CCvLYPiKljibRe6yOwRJLWz2Jdhiw1mCvUBBjIbQU+mfZBpbJraey6IGEpc+y6IBsq67VJAdWPNGF6OijhG0b+fJ+U3x/MDZreL8OWCR6yNptIgJ/127btaaWyD15R2wENl3hvbQeCzqR9nVIjOBxuyFSV+4z5vuGK921YMRONhaRSz4MAArg9xuPNQ51yLVTDQzLSKpOQlcYtzAdkjte4NgoqGvTvTJOeA4Am66zua1Jd9Hz1hWajL240GhusB2MbfGtu8K0x2MInKSs766yziuHhLep/9weDPfFEUffnJQyYJfgKsbaSWQmfWaRgHikOaRv+aRL8fBpn4O3CgsdYapQEfQS6Lhb0raNT0G5Om4m8ziLcBidh/qAEilB/plMpQws+eBHNp9eDpmSbQKH7wyFV2e39oyN0gn2mk/lmIkoXTGjMUH+Agxbr2KK3vDR5e5HiA93NoKSsAr2dJRgKblHiToyxBcUni1NNtfk5Vb8n1amZrXS3lnsw39TwBq7OgJScAfEp1v+4YXeyoe7El+rO/rXdmf5b6k6yrjv70Z2XhonLYtB5tRycGMZXtt8Q2CqAQiijdotQ//ioPBikI0db/pQR5iQ3gBJdTY5jr0/XnoSvOb/iPf98k0WNiflmOLJJCq9wk2QZXk1cC8ElWLk/HFl1GUibB7yF9YCL4WGS0g6cUQDQVySv0zmMJa9USeUXIqzgTcU7sSa7gtkiQo1HYfvi7EITp1H/mt+9uUcwbW4W6TzwZjuwjJtedlnp2EqUYMETwV4nmm8atjC/vki4AOxebuDYFFwEG+frMXosktQpuZsN3GqUtCnJcqGUm8SP4PpZc4O3eoMUEpdUo3qbEug1IqpTRPXFIpkqoixnHSbARBY4JkZtwmc2kVtTHb/cBMcLxHFIBNj6whRnhA4uofrdbDUH9sl2DbBByZtsk5JzvA6YrdJuStqlWCVzb6J1e9+I974VoQ42vzCwQQSJQPa/dTIiak3wKXJAUbYHkMrj3lQO+XhIb2ADqWl41sMgDGepU6Vb1fIMx0QY5eATlALsxvPP8QHHVpwwC/HN/X2yU+LXy0BNga3T7iNTIIAjU/mkkNm/9WT2cD6JtZ3gGjKZ/nZNN1bEDAwGS2J/dHM+hp/bCJEMzAqN8V4u02J4NXc3Mlden3wK4GB8nZbs1IpwLzlLD+2ihl60oANpmjlqOfZyodStGthmpc6WxOdaNezQoQdnj3unl4/Bl17Jgt0seW+SSlZkKxKXoYIaOJ7Tna4zbAFZoxSRABLvj9OAyq3yxokpyTARvf1s4wjHaMBjsyyalB5j0XCD+hJp0jskwlm2csJOvLPlM4Man6pqTChdbMKFNJHCvKXasP5m39cxgTNkIt6OCTznvMu0yBYoSElVlPPGFA8HqIixVWB/oKb3B4q9pyHwUCTOdJqaHZEA4TgghBI/bedbkKOR1/kcR0xFGzB3jKm+xow3GXZ5jakOLlVHO4lvZ5L1F3VqLAxVMpLL8PeJIrYr1GBT3gYEjhi8tMGmvM1gjpp5QnFRhylvE92cKGIsghDpmlj6MrzDW3Hg8lpPKRNL3Qafc8M+IGZLXYwNxWypWwd266OWusmQpW6DMm+pmyEvW+ry00QK1RRP5AxMXoDmOR6DZXM3J1PfN16xkTDRT9giy6IfyfEBEYyPjqQM94aUuMVT9roylNCWDHIzVsY4ZbiwVDFiMHXZAnCXe9g9BFsV9vyKXdCZYg0l6sJxbHx0ikvWaIziN+uQI8YyQ7W0GPMM4t7KpvM2UjQ2a25OCcbKYzBIlAJsDJtVvh2c1wqPvVmUsCFF43B/41hBYMLtWd7Igi232YQYPh6Ty930Po3TBbviHkHu7BrPbHfDE+NmNpJeaysJ/qu9CaVeY0LJ0VsYjsyQygzp0D2Sppk3gvWml3NrrGJbWX3Nl866L3uzeloXO/lWdlf12Bk87s3uWmu2GWZj6X/4gG6Ko8ojpLJZmFoe7TbVrsqFo+GNNneLW7BFlBU24vQGrvaILBPW/Xa44I/mf47DO4ELpj8iE0xjbYJ18nR/A+vXJ5XdzBllU2ArkWRl1kxXLk32SJd9btyDjr2Oj06VbEPN74Gzd06Vd3abMOu/hMmldR9aYNPC3w4XxBcFlkGNLRIgSlSFP2fJTEJBrWrXWHarr+k2S03WG/1op+8UAfgHugicuaOp3EVIzoGLFpsKS+dF+M1HR6ZyCRxCYbcIHHWJV+eX9FQRuL0PUNB1e3vZJ+WbuK0f1B/BBzzckH0SuPTKdxEcGTrGF1DnZS00Yt3HwSO9uOntz724WZmpaZYjOCkp3V5WOG+c9hv6EonJLarvLytGpRvnU5eo428qzRlxi+OBqS28s2pYZ0WQ4WGbgk7nDj8sG9VC9hItBKKjHx0Epm6h1RaLqftz9hDdnbOQCbU/xMGcpcKM5wBXXpPKGeKabzx2asFBxEqmugx3MNV1HBpsqusyHI9NdRmGabObZfqqstBDGvqKgivLxeagkvGgjq6guhkVXz7X+0U+g924Amg4QAm8crHnvxJcTFwZLkIK0mlzPVssqmlMIcjmKIbN6Q1saDTYQhNHXpJ5yEzmT1R7LDS1Wi1gRd4PFSuk3F+phSar6IVamNcPejFHwUE9wTJ+G36jAFbOEMR6mzfEd8uMT6DukB7xIRCVrB4q+tZdjYINjCXL9fNgQKJIHO6PLRG2oF11afhorU/b4irUziN/jtdny410E0CiCoYJDnIwAgY0XRuBEQyBwRjlA5f+3nX3tNktS8NEHgtCdnsUidaZBavI9zRe30Rc8nm+b6LPPUNfkxdacXgCHYRgwhMIUShaELBxTzJ9sEEvgddq+D7KuoDIefGxploLRTCAYtDRH6rKUJrr2F/V8Tff1/3voa/vpad/NTyU18tQNip9jRFzogpQK9Chss0B6adecipXa2cFxlq+HVTEHPfJOuo/hf0ngYY9Vcy0eRn+1+ykzefvvx0eaepK5lipuJ+sijo71KjSPBM0lXWacT+Bn2zQT+R6TXbrcBuRUMnjB0SJoqXDz4G9qk9bbu2cpqCEH5UIERS0nc78mv+SnjXPMcNQ2c0ucPwRctaU9E7Nmhe0r4Sz90ffTJvXZryJ5mszcgLz05nh5fc9JMvQhexsh/AnwUFEei1hHWak1063Z83LuoKeFYez6BXXiP+/PnM5NOAcyakNUVB1n+PxpVIpq9+uBKuXrnK+GQhOX90KMzcZXbY9FdNE6V8RuccMn2oOcP+SFrspDL2eH8q32GnGFK3PTJEzR5t+3FiTN0wlRyp57GpQSdxHUu3qICn2KmkATkPmIRxgqcApF45+Ez7WhNKQn3T/ySzw5vsrpsybzgwfhYkHF841xPaKEgn3E3IhI09w0pYnu9C08hQuQNOKp2ihGclTvACVMVRlOHsKy6LG4OAY+f/RixTmASujYTnEp4ARnnBgCBIIYd/pLctwyMg+w/AN5NPC0EXe3C2E+Rof0NSo2UafOABZQBHOQqoBf20GgSVdsNjUu8Q9QeYUzyjEpdTDU66fHG44I9clo+Z2Iawd5hIz6sJ5RIOgtHSPJ2vmaMNd+E0NZ8z1s3favKDZpcsTqlAxW5i/LJtNYS8ym5liAZAc7sbMdTALg9HeBWvA7ycHG/ZuXTKFSOaxeZf8Jh1lOOp9Mxw59UOEhsA1Trk3tsInZNyotAjcIx1nxOXxt9ljigL3qx0+cec9cTPaNSwwBk4v9Bcc7IjbY6FCWHfN1rPnDsj8fepAESx3Oe5b4MY+zUwhulWfO7CZ5B1tvu2BsvmrB7xsjIpds51bZ1xGQfsse5iAkEq/1501Tx1wv/uUPqhlLYncBX5BTKLlbuGhYG1t0CZ7x2ADWS31dgOY1qYNYIIFp4csbJ/l2hGR02Vt0czbMgVIZLKD3mWXhYIZ+JsviBDzLGsWOA7qO409rYuwsv3nEFCKAjhJC30/e2CwWnu2y78YdPyCeip9BudhGUI0JbATZtqYBCXdBXNElmRAFqa/sK0fAN2XeTbPUsk8B/VH8stUNKM+ml+2reT9ZRmAU788OOmls/BhVYvnj8vOjqpHZJJNIq7sndY7qrf7cbXmU1aN/YTVUX8/3a31ypDKLNs1pIhL/5nWwQo0YFD1hX0VH7bPHCvlEpo+zURz6QznL5fhnH73ysRfZeXXz9WRqRSO2TozaY31e6cync5zbC/EWfFu89OG1njL75ZgDqwrUn4yWPeDt1Tb3bvIcKXP1ky8Ej9C2qsnzZx7+jHEb0PIzsd4QTj/mOZ1yGkcIUuqBBmdB+eD9ScfLIdwlYQXGluXs98rwiYUNXfhyf/9/3qkB6MYpzswVMd09xtOsG8oss7fKuttyOeYHG86D9yFx7Q846xBi32NoyPcRno4+UU7d/hVQ+nh4Mlfzeuc86E8cBJMp/4Ztq05rB/jB+v2djhG+YXHNAXZNCx/BA7kOcc2oyml33L15YJjXJ7/1Du85/wfI2xZv2lx14MHCMyILSxHg2xaYvv1u5Qe1g+zDWUKbOHgWEkJHCRm01j+AcOgBAeH7slRvDu42OSAy/OkXdyZFzdsnBUbwnBQ0GNzTfTk/K28GepxUAKESRk6AwZvmj5d1AC4tyVix2t9XUAUPf9E0fzWoJ5P5RESJkk9/0QxNpKgkJBR/PwTRWskIUbCOwLV808U2UhCiARFwfNPFOlIQnBY53UMzOHk78G0BqhmBPPxV/1w8GTROFeVKDnue49tBMZozXfVyyEzttZ+j3uwVads7fewl0MMTNd+D4C6OoarLqZQDDn6lY9xv/MW4yXPGG852Pw0wtHU3C+dIsMBX55/IrvueVjuP/8EP7WAK37KgE5+SoHxJ7Lr8oCDuHId3GCAkMTJooVzA9jDZUfYk4L31l/phZsWKRDQCqma1HDqIMFslhBslmA3Swg3S4g2S4jXJHAPE+lh4nuY/tOQmTb7VOYcy8nHwzrClgXoOgIn/vztoA0NhXvt7eAoTqktbmHIcOnG6uptJa8snESqi0A1fAEEzsk81v30qioMxJd7MKXIookHXLYMdozGEBqQa+y2wP5+aDguwgsfxu5Pc7jqACufr0xe4IXoH83gMRg82sFjOHiMBo/x4DEZPNYGj/XBYzp4bAwem4PHscFjC498OUXG8fE4RH5TVf3mow9+wBi98GEZpBc+XNGhsStMx9mAjq8Qo/2aw8FocuRkptuyUP7RDB6DwaMdPIaDx2jwGA8ek8FjbfBYHzymg8fG4LE5eBwbPFb40j42MkwqGRXQLMMUcLkbOp2m/7Kmt+NOmzk2LvCb2Njh4FdUv8SrZMNRSVrcqnkTs8znroP9zJCXNYeKi10Lx+hgpVXxui8Mvgrcy2oWwZRYAmwiZLrcJHHRzEL23fCz0/kYNrcxzpVhj5vHTrMpaY1P6akuG11us1a1qSuDWbC0UBLjgYttjEQxZ4rhpEW1o1P5mNNct3iWZwvibr2cp763XAFJS2gE9g3q003dsKgGXquI2jGP3i50m2LvRA00aFCzWIitQfQAx3wC3RAgPa5hfMHYDuUzO6SmQ7h3E/k4hcXWfKIKbTdmjEKYpJZbbVI0lU+4i2PuYgOPW92jJh/Hyfhq5lbHfGrLXWxKqsrHYYyFwCP6iPufI/eDiKKpYtJpGlsuWoudJqajOeL+3LpXLJJ2knxtYXh3ydnTFhpjna9xK1BHOU3Rcr49wGmvonEKaVvV36bT5dGm2kVNGl9kxUzT/ZjNNrbiU9vp5SJCzrxJEU1g057msVuhGmXtYsdyPkVbYM/OJvj5btrOA7ebEpoq2QiiLCJq3qoNRbQDXn4RxRD/E9zSwPTRXpZRKSKnz3IEwqgDHjMgpT7Rt4sqwkGbTIeiko/IcoPuIC5QzAuC+ASxObAe6qr/EeXLrg6MZI7A2OBYt8lOZXA8qx+doozGKJsqMhzHbKHt3K8tABUdjpdhH8I2JjFlZZEeZasghjX1LbSL1Kk7m5riPBoaS4wBtcqiRZNHOzyG1KKdRzvdZixTLiXBV0xjQFQsG+GYtsA2yZwFDpOcNQpoKW9W8weTC9MrlmnC1FsWQquDecK+Oge1Ail77gzTOfZ7wzYK1SsZIhxrix0nA0Yt5OGQDBZmF0pMIONW6lbSDytUFMwJA1Sif9d8KdZALuEQZ2n6n2tctRCQaov9vhH7fQhWYr/vF3rlQwgbsd9H3Gix39dQrWl/y0PKwSUl3dvva6jjkG44nYN9wUpy1xro2I5Ek8k+kKb3m2BFPyI3H6kCRt2BhGlqHZV4d9NGwYbPwkAbfrzWG2grig5VigpfOmxLLGwtdmR8SRcHBZdbNUil37Em6AfLCnCfGew2jgIYOanjqJu7fahrRp53ABiKUCX6n2EHAO7WWgeAaARK2+bI7UAg7yKaEWniLNpn4dXKr10i9YoiFPj05vwBJGCOuOmN8H31Ui9agQMADDeqEr5h5MfBOMpjtvebjmXc++slkwrHXq7arsz5r6TtQIxGfIn31nYg6BQHgGiThkxVufYOANFwxdGGFRsOPwiH2MBNltk+tpqExUCbg1FnH2ARiNhUpw3izFnDxraSOv2ywTWPPFUkJnefDAMZPezjnD3rA8Iy0RQyXQC3qjYSm5T30HpJb2gzodJCaxbfIMdx3NaS9K3cJDY6LI9vlGWWs9gqy906WPEbcbmSTFV3LfFmCy2S6njjIn22sJV2gMXDzpSwkrPVFie9UZrUPpBWtX37GPY56nBy7ok+C5JufCt9Tmu7IjPP7mfw27yDNwL5EY54oTkI4BRrHJyP5ChxQZXnlRHiVWi5PodXJ1ExswqLVyfM4ezDLCQY1GO8YIuBDEnC9hYRRGxcCACWzLyCFdT9/OlNOliR+5VgiVcEPtav00c5rr70rp3728jeZtO19Pc1W63xMZRh7PxDI1eL4ICK7xDjr3vk4/e3DX/cuuBjH5pKQBvGn9O36p/URAO1ekBiE74xI++vzYSbFdw0If1vDcMKnR7rbhXrcqErDlmbi7XCihJb+TC+fWWwYiUhK/o3SVOVopgjsPrKg0pR7Jpt8bwPvJZYZQeqmgaqSKnJDLWyLq3Sd26W/PbbQU9OWjaBs29/4iMYi+E3L065Nw+fIATRmUi/pX1sT+6LdrUh1GhfrR50/9yBoWY3SGf0iIZa3dVUl6uJbdJkYNA+8woluGNKRDgSlDx/IP1vKkDNSh9YNmp9n8BWEDgPdnIHXwlw2TpRfAC5S9o85mn6Vl3HUJXGg5tEcY4vKmWOV1mfNtdDRR/4OVVzb6++/TsrrPSLJOyVZfUnoiyByrHrYbM8fbYf9Y33CBpL10F9zjRZi/2U/33GNI2jvhIRCwsrBL0CsoYK56tzJA41Km4oESyBI3Y2AVp+ur3MbuSn1/tPP9ElOvGz7dlH+P3Vrfz+RvW+uoNzun+zDaxuC1Ywg14F2AYYOd8J4YbyytaqZyJ6S48E8W/MoMSpsgjdeDnLDGHavDnj6iWuXIWt6RQ/hcdE8/wqzqo5bEqMyCEwf8HpN2zx7VFv1MJHh9kMr4XgDXLr0FMHcov9HWcInOn6gyWzCbNYSxDmigiMT5U8zXpmodczC3fhce0ufE1nH2VChCGqB4cvbuoD4mF7PwD56dNkD2WXkW7LEsjgiM+OFaAw1EUNAQr8jaRvbMfWgxHT8PDQCM7eB1wSzmwYV7w4pW25lMTjgqwLyxSBvJ+SIdIDSGLSVwWS+NKQcDP8ZQBJ5P7ftwVJDFJzgJyrA9JG6CkST0yNtgh5VXPVd1umhfXgsT93NTNFtoyoLkJIsmZS4obIfjWXnwbJlXXAbAj70EQYhrXPD8BzCkO17KaK4xSaYn6DWdRHcfh2PZ+uquxAmv6rmh5fkUuBEn/YxjETJYRt8I6MAXnxlT9Vh8yF69ipMHDqTr4l1n37Oh5A99wOcOWVvN4X1qycAqlpc+E6XENwl5fdNF8od+E6WN3yKU2dJWQH0xJzRxFPyX1zCacWjRICj/K3gPaR9sYMGw+8AfOmOsXw9Y7mq1XozRmKeJNt2rPmzRkWf9gJRwRH6DCqgblwHRqve3jqDI+/7q5qz0i0kpi35iOipIZPh/XiMAuv6i7re8wfRIDnytW0eWEHb5t8t/lmxhd2EGsPs48JON+8jrcPs+abVQnYp8hhVtS/UW84V5XqccbGXf2eWugbElkRudssGON4nkVeGPvwFSn8hK1UtAiJG722FEATEcsPm7IPAetD6/XH9s6mSodhMx42GWDuiSgxn9oB/0k+120IxcV9isvkGrsk9+a8mQRxbyKoNxT2ooTk2Av94IAMhz9Vs6y9FBgEwZW8a9xLVhLQS/eSvWsqH+dl1khHDI3D1TTmI1ApW+Dgs9hSFnBriWnMhybCpgOFsDreVZipogX8GNGfBzm4SQM6p4gjDI7avXB08pDST7NfUcjqJG5LIuLLMj4mthoBtcpTspI3hwkb0Q22AIqSQqQLeRsOJYA9D2+FoGsk2VBFZAo+LzAMThO1j0GSoSaNOd2WnVLIiQYmLFDa3MpqqlR0fRz2z5k78b92Dhd6VD7PfdSVMs/Itpb10IiNUQzQCHxwYH0xBEL4J9yHvlBNwTdmEBKKr85s+x6HpKu5Vm1/ZZMl6hDYhkXZh0Lmwib72FC+9J8YXVshjVAhfK0ok8Dbbwe36shZF5CFxjx2v67xlPi9lzCuFQ7S7jedqedjlo+rQ7nhlS8USo/wrVjas7KKKOwRLAn4FB6F3tSsQFEt8bgCr3+N0M9QJiFbx7CiiReUKlPIyBB6SWVX9tR2fn1qOxdi2bB2TLB3UJ+XxPPbvcrioH5avjy9PUXMwLqLHG5YtEeKYKrqtgucpWDKo4Px9oNE1/ym5rUZlv9Y5Au9yBc0qgvDfzoDLzQ7owxHB+WV7qDyIeV1Ze0l+O9vKkF1UbX5q3aWLuPoAXcMFsm1+7bwEnu6oUUyGt5Y+l0rTrRgg2TEBknkw5At7IoaZnbCUD6ZjIL5eFLUfV3xchfKAFnNBdZ4CNbYwxNXG8grg7XehzVun/X1wwjP20vhsVrTa25325262/obFC98HX5QHphk2qyOF4k34GKezuKHHRaa1oJhr2SfvkZksu2zbCaYDCy6RKiUjxWsirgrchGebhcJJS4+61ZN+c77o2ZxakZd+E2P+ViYgOgQmdwRXGZY3+Ayivpdez8qh/pwP3z9cOToYzsqU2iHGdsWnrAJ/Ckv/ANEgnEZnle3wPPcUynURsGALqT9gf37u6IEuw7R6wEctFhRdR9gCWVapDJjcdFyCrb3lYTVyyGeV3FVSTCgCnHRvvSUs1eGWN2HW/ntGV88nXlp3+/Q0n+U6vqKsFuw5CKeyi2z4XiKzQU88x1lvCscplthC8e3+YRUF6arRVSsVyw3ofiI6PHKwgjT5TsHhenGfGIUeEZmPSODXVRQUZ8VztSgcA2SojaFQ0haO8LDSFqbNoSkRh9JYfusrz8cDG7IgxmKdWR1OoPDqsGOO6h23IhZyQFaIorZWlUCRfpesi40l8vQI+G1tqJSMyeDfqnZdEUUayoeW0qEosgboAYy5HZ4F8y3yGHlEkhgOQVcHNRf314MYBmZRVcBJrMBTMa7Kj91gMJqu2lc69N9rmnWbjUj31i0wVbTVN4wl91qGj8tDGLFGor9qYM06FPYPinm2AkUypoeyJq+Fm2/+XeKtrcqtI39LaKt2d4IZRJoORA5Zy2WvvF3iqW/rrBU/1vEUs0vE6NYQrBaIxGjPXwpi4ExJUcKw2JgAk4MMdBADEymOKq6iIJva52uyNYeQhu29kXY37QWNShFOErwsvexkZOUajto75TrUMl+usl32WND0C1sVT6uFCaJT/TfG9X3psTDbS7wFoP9E3g/P6MkgI3Fdilli5DRGmy/5kXezLETioTok90uLs0i3xV/uaLfXlQfazhef0yL6a65pOku352pK9NdKFAlWssPFe6p2n7MwdhcL7tHL6yazpTcLyi+qdoYw9K9+9ARUvBh63Kco48vNKtb2036Zo1HYdo0XNgumCYehoE8BYtTOW9zOXYNn7MuiLWRKLf5+JzvM/N69g+x5jfmWCmgI3x+SYvk8JwuGpDWcPs6wkQZROLh/SyiQIhS7+6pwhyFerhO8XwHaQvdbocjHSmJBnCE1T2dIspmhg5PnG17+h58CtqDs5rBV4OvK9UBzeC7bg+cCcWjI5WQItL7Bn7PaekHaz1gSHR0ih1xGQ8W9lgN9qrla9DhJwu3mExeJjhlQibgc5rfnmO1d5sHoTp+YPuLBpns47tGP5T+/mv2v23L3djB4KSI7wxM5Tb3gE8L5J5gWxi5N5BHgkmQw0QbhHHkgWY3Nb6ubfWA7yWbgABT6JzPxf4PPMVf0lIJhlz7EYZ/x1E+UQpQdcC+fFwZ5jO0QB5RqwfAfI71FXRoNa0qwe/jB+6WetBgWgFU+nFAeEWyFVgvaZh3GmlMOO7DUkcRtKGdpxDx0EtfFYB/jhnqO2P+9IGjAsSsefoAb3Wt+O/psVArpbTHJvxBYQsXSLHncLXfoPfGBy1GtrubfnCLUHBm7+CewGygDyT8sHnkK+Twrd3mMsh5mAKvBHtJy2Sr0GSkb4EnQo7aARYtYfYEJ3D6xACApDzaggHagmG02XZVnKxH2wbYqlBRRO0irOZ5Y5gHAC2Bn9G2YigBprpYnAWY5H46Rwvd+W7T9LEtN6UKqOc0Rey8DjwdnSoMm7OJg80u8ZuSEdrFnu9pocEX/BwzZYVpzGfokZwJXcAXnLuEzy0pSH9DvEHYRSI76EOVFFqujoPyJVic8re2e1/mjHRFgQ3Spdz0LN9LiUXDR7h6MOFxiCO3a3Llil+Rpvs+Z+/Ak6Xp1zQ7rvANecxjYMRs/CKPac/I3I2wR4Eo8eFKnLP1kjkycBDHYfIeH7LMF3Dc1lD6Xh8QTCop+zrfhF8Qgi/9rYQv+mVTgtgfiEZyg151ePqydk/w5SgKbq3ypTDuSTFuEm8eccCGa6NXHL2ks9vEIQWk4Z40bU+Xpr0oQJLJfgEk+oL2XXhB5yYVB1sX3F31dNQbUIk3oFSlps1F3R46iR/1VFaVX+TQcf6GOQw8J43EAxn2nIzEc9JrMsUQJGaNpNz7g42m10sgmtriFLwqy8qtcqSYErRJNwvTxk5NXl+fkWn/2gwfBgaLMvVe0dXJqWj9X9DBXDW3/akHz222Ruhkt/mJ/4L2GnO4bvb16MNFArILzZANoryLZ8UxTL/WafPMgUpNzKyl4BsPklnzjP/6TdZ/QcOhps239TJi2j/jK+eIP/3F1Huim81Hc+gk5j0ki1QQ+UOKjZBeeYauxx47hipxDA28h+HCCHd6TuMwCX6i0iHrnaTJip+or3OYC6m+Y7phExvTZ+rGmbunhp27qyb0cBO6akKLY/f6Jtix2zcz1fJKG890L1vlpaGGqRaWQrDNP450fUU4e4wJLILiy3IU4BdH3zdbQpvI6Q+XchOGrH4cA6yEvr5dMdSLmq+RuDggvLjtQwNUbD2WBdTKkiXWZ7YvLTzNQD+r5RRCZs/DbO4UiN+n1xBDcwhbYkrunvJ2WF4touDC5083An+2ccVl4eL1LHQvcZmHXk5QfOXpvBcG+lOdCaakMPu4fGPCkyQIMPAp0lLBMwf4kmPWGvr1uy1dQnQKxTchD03zxw/wsYinJTbJ9WwZntaQU1KxpgkWqxXhnBdauOpCs9adg3IOpnSRkJ1ha26e1EW03OtgZJ7R4hMfCjyarTX4nA97oeUeJVU2QSwA1KQ7bKwsA2b5TKh+UPNJW520zM9gXTe4A+YoayCNe8IcbQ5EADmbYsoTmezpA4VhGxSxSXq5YjiFJnPUzrmvsFMK70HcVwy2HvNY7ftBNnlqIKgRuwSD0QnW4MCvyRxjNaFpQ/EpcqAXFeyKXLnsuWN187KAFBK8vqCzfPpAmt7Dq71nmVWT7I017RHG3BOEcSn8yYGbYtMAQZ0cZKc/NKa1Yh5Btu97HnMWL9/zKPqRhluHn6Yitbbdk2D1js+lj/n934+91ImAFXJ2m9c92aQU8tGUBMPQ7aJJQXlQKbl893EtoT3Pa9zThs+ZD4SCLXlaCklqWA6zJHRQKcr4iUmKj1oDf99Po4R57jhLzHja8ot89dSWJ37lWy44i0MYU2Jxse4Nvehj48Pl4CsmLcynmdI1cxZDrDcx4oJnqOnhNTlHAm+RprFO5S2hIWfH7IjAd730Qzek/64+EI6SgXDkxaOV9cLR/JB0tNhBOJL5JiNaoj4MyUZpbqsVG2P/PV0xx1nzokY8DNmwvaBxUzRrolkouHu9QGX7ApXNfsFHmwhceLRvm6XFOTdYaGoXVHsMLzy5Rwky23CDqZAP71lFHAkWB5GJhpdgmXKjQlnBtPaidiu9clQyG4pYsYlktj7Hu5HMkvchmX2PY/+1h0fiZYmsUjLDjqFsELX/6zMynV6bGRXIgv5myx7DwiubI2HZaABswctm36tkMz/CLIh9Z0RAkfUwXgD1VLLTIGaF2jBmxSVkEcPy3rT5zoBtCaeUKC1/N9LZQPoaloXMcBeNdLHaOWzSzWEpdyBHDAl+fSzYUNbvEWRvUKRh+H7P/79hTOhkWKjEHvxdCJXBexEqzeWrvCKhEgylBTuCT/bXxPV6aj1qfL0uGUbLsXLfDjKb/vtIx7D9/7FqF/X9Ck6ClZKVHTRClx1lzU7kNC4Ae/QrHA6ew6Zd+AZ8h7B/rbwSJ5fd3i+5qQ7HK+6AGS33KOwV8lrj23gp6rEpD76HzvpfKVnryI3URdgrOG/o4rNdtpdCqKCz3R6sapf50lR+RnFn+bnn/kL1blEvfIOd5xawpqk8ci98Q7u/ALmwZbKEI0B9RUrR9chd8ME4w6yXe0UNIQoq8DO53Wq5i8jO7H3dxa7zhWc0x9GZfHDWvHBBnjM8f1ueEzy/oIfNnC98Q2JCiPOVvb9A5KNZ85rmeCohm+8lwYooyVf4ki2z7HZDhtIU3jGVY/Q1heISSOkChxI2y4RgABI6mKPbxBSeKWpy63LyYHaYg/YiKIC+6LsJkb0nHjU1ZxfIuN13QN0dZYdhPQ3HF2w1BhEFoPIY8kiFg0PwhpbfVZiy/pES5ehrf/xn//DhWfOMIXX4rT/4P//kP3z9v/it7FBwHu+P/oun//AbP/8//vLMoeCckbIX5HzUZp+CYUB2u5tAZAk2vXI/hVgPImO31ItqgWdRBHMMvkXJR0mCtTf7zsKqYbYHotfy8iPVEyPYAdzvCT5U7y6q7FMOLvuM8qIGY7Namc2PYga+f3X3YwW3pDj9JHgNr7egSDji99/gFq/c5Fl5mVzuQtE2lJwsd7vp7+jK/05dF1wwkCifPxw8+TDDFUGWc5/s8P7HXfT4/zYLgxcV394hF70DUutDQLtzHFMrzI7A+Zys+2R5zK6gXxDKbZkdIevm2hJhQy6Bg0pW1GolaudsPqR0+m915bGXsceewMk2ueHh5O9B4nKrycDsMvuU++kEGCGyHX4jeOzwxeAXRb0ClzaXgA4AY24rk1U3IVYGpmSrgoc7TJE4mXDBsniHiPGn+HmG3+KaSooO30whQpycuw0GNAhXEXpfo4lsQTCFQV3oD3TgsnK/SqfBMhWcvCcxRP0b7lT/hjvFN9yl/0uuP70iDpg3FQFHNRnkDvq5A38bPPJRYZDPDPKZfj4j+WrIl1w+31Z2/Lx8voler+f0g4VB/usLjr5iB/ltP7+V/C3km7h8vjryNS6fr+Hbt8h/c3G5ewOLEPn2FxHyRYN8UT9fJPmaBFtVZS+fc9JDECGYjp5Wk0WMIvGgSNwvEkuRbVixyHIx3H/QwtrCb2M9VDFdJLJE9KtI+lUkUkVKtR4Zzn3b5XPDxFtlRYZ82SBf1s+XSb7ttLVHqYCSoczuYhxlxgdlxvtlxqXMEar3KJAy4/z/nbBkRf/4jYPo9SiWtyn+/27UfUMBzkR6ULfu162lbkfbaHuPV179YKGpSUd6lEhN10Dt0+tRSK5Hukdj/HUP/39vD0y6R3t6tJs/EI3RNT3aK0XzHqUolfXoGv5Q4Pr2Ho1L8j441fdop7ztJ0vjPdolbx+gmHb2aErerqUx2oU2+O2DNIUWSd6m+f/XkUZdBdrG+4doHIDskzwfpr14pD3I8KEe5fz1ev7/TI8I367v0XX84QDl9OEezUjRgz3aiVL7e/Rh/nAD7aJ9PfqAJN9IU0i6Vt4+QrvpAz36oLx9lIiu7dG0vN1EOX0QbfDbx2gaLR6Qt1n+/yHaD0BuQNt4v5k+AEBulDwfpxk80vXIcHOPDvLXW/j/t/boAL7d0qND/OEwHaSP9+hWKbrQo2tR6iM9+jh/uI0+SDf26KOS/As0jaSb5O0TdB19tEcfk7dP0gG6qUez8nYHHaSPoQ1+W6RZtHhY3o7x/z9NHwEgt6FtvM/RLXRbr0cL/HYnfRRg/UKP5vj9U/QJ+hgdoBm6gT5AU3zNAUIV1eUw6m6aEHXi7S58sCzlmOgoH0MVrFtIioleh+Z7pfut//jVH4RlscPtebDYUlKDjuKpXtIkzZdUp4ke3d6hiV5JO1BXlX+SttDtyNnodajRK2krTZS0A9dr9DpU75U0OZx9pOxdxK3VaRI/W3sd2tpDy9tRwRbChy29ku4aLtMYftnuga3RXXhK0fo21FCn1Le+fTj/VtpCDeSs9TpU66FbR0rajrsrcIczoN+0rW1SMqWtDLOvHne/cHtbPLDbhss0h1+2cMPw6N2GpwStt0pqYrx861uG87dQOXIGvQ4FPYRpcCVtYQbQoaRXUmvTtlIpmVALP61eh1q9UmSgJvRVvvvpcJnaaG1ouOQriVAEr7gOZ8+DRdjrUNhDXKRWyVcpV+CMQGCGXyIBxgjqcR9nKQEvex3SPYiowyV7XraC1qzm+z5SneaX/+rf/9VfI7wRKrU4EuDdHgCUhkyPS+IiElhe9LilYLjo+noiqSHukaFrIGiFGxXr4Xx5J8fSljbWVDT0Yjx0Ee1CLQwdN6GxKALqAr2NekO93LSeSGqIsWbs8dCtKybQ7fPQmSuEbv8m0O19b9DtvjR0H3pX0F3rYQI8tBk8bIos7YOg6MOlLKxoIhytdRgcIZUA8teeB4uxDoiy00VLOWAc2wBGqeCbT/5nv4ZzJkZaSTf2YfS4GKMPshtOlyAkkEGldrikobALe6UQKQFdj+aiLukOfvFtpB09/BJIY7brCb2DnSOKRDTtGw37jQabVsNdjkq6WRAX+OmD4DofQTVBl2wfIeFINRR1kcJwWroOYxpzT0OK8W0U3NFuBx52QRibbAnGP+objfqNmk2rqWA/6FHgyRc2dx/HdBfYzeVhv8nDbt4f7Le9B9gt/YInF8OGgoC/OwCDbrlMR0YbGExeC+41yxOlS3G/r6OEwLP7Vr5egaH2FLRB53//zdefg9bcQx3S3ADZQ7zC0iE0OTLpfdH19fi5Cu5KnwTdxhsUExgPszvg8DzctFbG6cKG0IV0B68q7xq6myCJfaJHn5Jdz6VhXXyXsB7bBNaPQcD7ZLVTSN4L5Leiik/16M5qi3RpyGfRxzuwZeHd0bvoB93tLZjmKaRP0Bygpkx2jJ6jbAy9cNxS7uCaoEPo8CK2Nk4/yGEPmSmRHubhQy37mxCP0hwdRjfp01xQg6SjnkgoI/0s5Zqv2+mTwEuCjZ7TD5bEUs7Y+s7C2JYj4rDG3q2JWtX2AUp+N9dbV0Tvk3KkJlYXB1WMguxTUDb9WJd5hohZuszHERlAl/kW3B1qynwrdCumzCdIuTc5QJlyb+gy304mH2NfZb5UMJBje9QYih7sDX1YP8zax+3ZPG3L5vOYJrJ58YpTvcK6sbPuzbgzzWpZtjzbms1Dl7y9+v6M7omLmO0VsYuqz9/WPe8xAm10FWbzhRd0jy3DoBdeU/UkjHEH+cgOV0bRSPZwpP1eDxrxEYjY+i0aqS8cqS8eqc+uq68+2hU2rbMj9UUj9YUj9cXr6rPrcDANNK7BwX6qj7RRG2kjuQzM8TocXC+a901wWh+pr7auvnAdDggG1kP1JSP1jVJL/QpwcNMGdHADhZfA8+XGbT0d3HxJuhodt+gK6OC2NXQVXwIH4RXgYG4DOrjrKtPB7VeZDu64ynTwyxvQwS9dZTr4zFWmg89eZTr44gZ0cN9VpoNTV5kO7r3KdLC8AR08cJXp4KGrTAcPX2U6WNXA9BokPKXfFyU01mHhcf2+SKG1Dg3n9Puihdo6PDyre2Ld8oym1iVW8salQRWPoaf1GipqjNQxSnStdXXE3gqucYkxaF16pPOQ4Aa5hY0YdNFw6R3wH+gbPjEtb95Lexm6HMW9t4a+Ynkq3mDeDOeG45u+pPwTX4bO62sp+jl9yXkTXoai1+PXimnMGrKuX6LWTWjlxbVzLbwErSQb08oLa7F/qfla34BWxqnhmoueQn6kxV7r6lLIy1eZQi5eZQr5/t8Ihbx6FSjkB1eBQl55vxSSpbh4XvVxPqNknKTcjPrvX2DDiAoNM+offVuMI6phmVH/3TNiHNG77KEqLDNSwkX3failvWhte/G69ux7as9Ke0mf5qU9u7a9aF174XtqL5H2Gn2ak/bCte3Zde3FG7R3uaN8aCw0NUu5+JRtaZttl8HuJIXpkcWPzWP8JHlIER4aFE2rRm9WNRDRCC9Jb1YlUMrgxfZmlSXY9ETTSvVmOegm2zCPwewDLsLweBUT+RT2PmzS42+B4cBDY3AEH6Mm3z8vF8OkYsnxiNY+pK2BaYr1Kg0y2e3v0RKIjZLYFIjtWSb4V2e3Q9nx7QC2JBmb+yKabZpwmypNA6XSp5o6HNyzNIilmwcCYbRfuUcYq8q70MFIcZI3sIXyXs3wc3Z8OYFbOTKVB7hc06k7YMBDph36EMNOwxwcF0TJBRtZG47nfM1XcqSIO3x5CgWudrTbbSr3MGIyTZtpp92FA6TGAyXtIdC4U+6ZA2+mUMDgbiVSDpceSjS4VXbSZBjdh0THpCWemCazjBwPkzr89tuPrr6iDrHV/uHV1a+svqYPmWd13x/rcS3RxacBVdfBSsXQeKBm2VJUUthQeyjlvO5/f1YPEmBXBKQ97b1v4d/iVlf1rPnZjK8Kr85WBQBjIhaSP5txZnnWNCpfPXh5eKe785VH49P8YOQ2d76XDi4OCTCgs127+q6+D8Px3risZAMs669Ls5VngyRzLGfTb6LvPME9eFWLW+8PONz7LWp/BWTh7TdnEfGJzeFPOWjsXp8B8ZDOZpsc6H3WXA/yQvc0YhFPoMu7YfYsQRUC8aLk0NoFk9AchxAU0+1JBE3+uPsQbGePFGqKewoz/cFl6rijwV/CnuI+9cA9wrfx5cY98/XKIlT50K27JRSsWS54XC58XTteLFfHlxFcH32+cwpOPErsxDjUsrtwXleXXw8HiubQr0pe3e/8pna7/RXn/gonE8y5jO9jQVRdvghnzxExcYPVOg7MXLw8i3BCDK6mEPGEXNzmG6y8GWY4CG1t3YWnES12AMnwtVWiGWVrOR8qW+LhmUE8vAH4bAQcHdSZRBx353Eljzuv5esWRhfs7Pk6Y7LuNcQG3OJWjWQY8xme6WeYLG/VY+4Z49u+4FFnll1yq/7dx/Uw6hA14hkYQGccofV3DMK19a3s9lQlC+XCW/Xvfk2maIhY3Re+NlwRBpjNWCU8g4vXtuS/1zb5nqz/Hg5o4x9UtLHlkrTxm9qHmxrqoNyEVtFGSgEo/6kD4hnjwzMH7qfZrDm3gwL3g2zWvLmdAncxmzWvbWeu+v1t8CTfwc+vbi1nzevy/SfQov90OwXZ9TKTVDWTZ71nf/+6RC2sojBVUG9/A58eTO9nD8gvwgRwFE86xOb1gPc7evDtOe/SUHmW/UC7xqlCu9e3wt9m1vyYOaR7zb/+SF7/b//6irz+tX/9vk4RlRmGqTZN/xLG36tJ+o/tqjp5uvelz3/+5ImTS6eX6f6l+890v6xuPPDRAzceuHHm/jPLp5a+rE6ePnv81Mn76NTJ5aXu8VMHTy2d/sLyF3vUW1rup504c98SDSd86XT79JkHT9MXl47ft9Slz586/oXREved7C0fP31iafTr504u+2qou/TA0vFltXzmDN1//PSXq89nuv2i1Pvy/Z87c6rXL91bPtNduo8+d+rMiXYFjfrclz7/+aUuLXW7Z7qqt9xdOn6/fxkBfmaG7j/Z6508/QVaOn3fzJnPz3A16uTpE2e63aUTy1VXTnxxaeSzh2vt5/uOLx/vfxztMqFPnz/epc8dP9FWVbXdEwDg/uPLJ77YL/HgydP3nXmQeid/ZWmAIu7d8pcfWNpkZLg/6xvlr9WwnDhz/wPdpV7v5JnTdP/S8hfP3KfwX6bG1RalVKJiVVORqqtQpcqqhgpUUxk1prRqKXexkf6BDZRVoYpUrBJVU3WVqqZqqXG1Ve1QU2qv2qc+rD6qblWfUv+JOqF66jH1e+qP1V8oo5Vva/Rv3P9t8X9b/d+E/9vm/zK1qL7HkSeMEhgAa1ONq50qVzcqp46rR9UfKa0fxS2wgbY60olu6ExPatI36Dl973D7VZtVW2hju9qudqgdalJNqp1qp9qldqkpNaV2q93qGnWNmlNz6r32P5Duq9U1f4/6v6/4v8f83+P+7wn/d/4q9F+v6ovD7VbtVe08qZ5Uv6Z+TZ1T59RX1VfVr6tfV7+hfkM9pZ5SX1NfU19XX1d0WKnVRCmtldqjlWoppS4cUUrVpH97lHzjvvpvW5VSsXIXxtNjEjxk8M+s+Res+WfX/AtH/rnzW9KltVWtLVplj/y/2P9L/L+a/1f3/1L/r+H/Nfmfu7g13VdVH/sOZuNbVBLXonqY2kbQNGO6pdwbW9P7Y27bqoT/KR6vTCX+OWIfncTnATXWGJaMv1fPGCV5pneelcYznoxWVp6NNlplNeV+NpHWbvhlLVj9/wA=")))), X) });
+  }
+
+  // node_modules/@zip.js/zip.js/lib/zip-module-wasm-base.js
+  init_constants();
+  init_configuration();
+  init_codec_worker();
+  init_codec_pool();
+  init_aes_crypto_stream();
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zlib-wasm/zlib-streams.js
+  var FORMAT_DEFLATE = "deflate";
+  var FORMAT_DEFLATE_RAW2 = "deflate-raw";
+  var FORMAT_DEFLATE64_RAW2 = "deflate64-raw";
+  var FORMAT_GZIP2 = "gzip";
+  var Z_MEM_ERROR = -4;
+  var Z_MEM_ERROR_CODE2 = "Z_MEM_ERROR";
+  var COMPRESSION_FORMATS = [FORMAT_DEFLATE, FORMAT_DEFLATE_RAW2, FORMAT_GZIP2];
+  var DECOMPRESSION_FORMATS = [FORMAT_DEFLATE, FORMAT_DEFLATE_RAW2, FORMAT_GZIP2, FORMAT_DEFLATE64_RAW2];
+  var wasm;
+  var malloc;
+  var free;
+  var memory;
+  var initError;
+  function setWasmExports(wasmAPI) {
+    wasm = wasmAPI;
+    ({ malloc, free, memory } = wasm);
+    if (typeof malloc !== "function" || typeof free !== "function" || !memory) {
+      wasm = malloc = free = memory = null;
+      throw new Error("Invalid WASM module");
+    }
+  }
+  function setInitError(error) {
+    initError = error;
+  }
+  function setZlibCode(error, result) {
+    if (result === Z_MEM_ERROR) {
+      error.code = Z_MEM_ERROR_CODE2;
+    }
+    return error;
+  }
+  function _make(isCompress, type, options = {}) {
+    if (!(isCompress ? COMPRESSION_FORMATS : DECOMPRESSION_FORMATS).includes(type)) {
+      throw new TypeError("Unsupported format: " + type);
+    }
+    if (!wasm) {
+      const error = new Error("WASM module not loaded");
+      error.cause = initError;
+      throw error;
+    }
+    const level = typeof options.level === "number" ? options.level : -1;
+    const outBufferSize = typeof options.outBuffer === "number" ? options.outBuffer : 64 * 1024;
+    const inBufferSize = typeof options.inBufferSize === "number" ? options.inBufferSize : 64 * 1024;
+    const state = { out: 0, in: 0, inBufferSize: 0, streamHandle: 0, streamEnded: false };
+    let readableController, writableController, resolveWrite, cancelReason;
+    let backpressure = true;
+    let cancelled = false;
+    initStream2();
+    const readable = new ReadableStream({
+      start(controller) {
+        readableController = controller;
+      },
+      pull() {
+        backpressure = false;
+        resumeWrite();
+      },
+      cancel(reason) {
+        cancelled = true;
+        cancelReason = reason;
+        disposeStream(state);
+        writableController.error(reason);
+        resumeWrite();
+      }
+    }, { highWaterMark: 0 });
+    const writable = new WritableStream({
+      start(controller) {
+        writableController = controller;
+      },
+      async write(chunk) {
+        if (backpressure) {
+          await new Promise((resolve2) => resolveWrite = resolve2);
+        }
+        if (cancelled) {
+          throw cancelReason;
+        }
+        try {
+          processChunk(chunk);
+        } catch (error) {
+          disposeStream(state);
+          readableController.error(error);
+          throw error;
+        }
+      },
+      close() {
+        if (cancelled) {
+          return;
+        }
+        try {
+          flushStream();
+        } catch (error) {
+          disposeStream(state);
+          readableController.error(error);
+          throw error;
+        }
+        const result = disposeStream(state);
+        if (result !== 0) {
+          const error = setZlibCode(new Error("end error:" + result), result);
+          readableController.error(error);
+          throw error;
+        }
+        readableController.close();
+      },
+      abort(reason) {
+        disposeStream(state);
+        readableController.error(reason);
+      }
+    }, { highWaterMark: 1 });
+    return { readable, writable };
+    function initStream2() {
+      try {
+        let result;
+        state.out = malloc(outBufferSize);
+        state.in = malloc(inBufferSize);
+        state.inBufferSize = inBufferSize;
+        if (!state.out || !state.in) {
+          throw setZlibCode(new Error("allocation failed"), Z_MEM_ERROR);
+        }
+        if (isCompress) {
+          state._process = wasm.deflate_process;
+          state._last_consumed = wasm.deflate_last_consumed;
+          state._end = wasm.deflate_end;
+          state.streamHandle = wasm.deflate_new();
+          if (type === FORMAT_GZIP2) {
+            result = wasm.deflate_init_gzip(state.streamHandle, level);
+          } else if (type === FORMAT_DEFLATE_RAW2) {
+            result = wasm.deflate_init_raw(state.streamHandle, level);
+          } else {
+            result = wasm.deflate_init(state.streamHandle, level);
+          }
+        } else {
+          if (type === FORMAT_DEFLATE64_RAW2) {
+            state._process = wasm.inflate9_process;
+            state._last_consumed = wasm.inflate9_last_consumed;
+            state._end = wasm.inflate9_end;
+            state.streamHandle = wasm.inflate9_new();
+            result = wasm.inflate9_init_raw(state.streamHandle);
+          } else {
+            state._process = wasm.inflate_process;
+            state._last_consumed = wasm.inflate_last_consumed;
+            state._end = wasm.inflate_end;
+            state.streamHandle = wasm.inflate_new();
+            if (type === FORMAT_DEFLATE_RAW2) {
+              result = wasm.inflate_init_raw(state.streamHandle);
+            } else if (type === FORMAT_GZIP2) {
+              result = wasm.inflate_init_gzip(state.streamHandle);
+            } else {
+              result = wasm.inflate_init(state.streamHandle);
+            }
+          }
+        }
+        if (result !== 0) {
+          throw setZlibCode(new Error("init failed:" + result), result);
+        }
+      } catch (error) {
+        disposeStream(state);
+        throw error;
+      }
+    }
+    function processChunk(chunk) {
+      const heap = new Uint8Array(memory.buffer);
+      const process2 = state._process;
+      const last_consumed = state._last_consumed;
+      const out = state.out;
+      let offset = 0;
+      while (offset < chunk.length) {
+        if (state.streamEnded) {
+          throw new Error("trailing data after the end of the stream");
+        }
+        const toRead = Math.min(chunk.length - offset, 32 * 1024);
+        if (!state.in || state.inBufferSize < toRead) {
+          if (state.in && free) {
+            free(state.in);
+            state.in = 0;
+          }
+          state.in = malloc(toRead);
+          state.inBufferSize = toRead;
+          if (!state.in) {
+            throw setZlibCode(new Error("allocation failed"), Z_MEM_ERROR);
+          }
+        }
+        heap.set(chunk.subarray(offset, offset + toRead), state.in);
+        const result = process2(state.streamHandle, state.in, toRead, out, outBufferSize, 0);
+        const code = result >> 24 & 255;
+        const signedCode = code & 128 ? code - 256 : code;
+        if (signedCode < 0) {
+          throw setZlibCode(new Error("process error:" + signedCode), signedCode);
+        }
+        const prod = result & 16777215;
+        if (prod) {
+          enqueue(heap.slice(out, out + prod));
+        }
+        const consumed = last_consumed(state.streamHandle);
+        if (code === 1) {
+          state.streamEnded = true;
+        } else if (consumed === 0 && prod === 0) {
+          break;
+        }
+        offset += consumed;
+      }
+    }
+    function flushStream() {
+      const heap = new Uint8Array(memory.buffer);
+      const process2 = state._process;
+      const out = state.out;
+      while (true) {
+        const result = process2(state.streamHandle, 0, 0, out, outBufferSize, 4);
+        const code = result >> 24 & 255;
+        const signedCode = code & 128 ? code - 256 : code;
+        if (signedCode < 0) {
+          throw setZlibCode(new Error("process error:" + signedCode), signedCode);
+        }
+        const produced = result & 16777215;
+        if (produced) {
+          enqueue(heap.slice(out, out + produced));
+        }
+        if (code === 1 || produced === 0) {
+          break;
+        }
+      }
+    }
+    function enqueue(chunk) {
+      backpressure = true;
+      readableController.enqueue(chunk);
+    }
+    function resumeWrite() {
+      if (resolveWrite) {
+        const resolve2 = resolveWrite;
+        resolveWrite = null;
+        resolve2();
+      }
+    }
+    function disposeStream(state2) {
+      let endResult = 0;
+      if (state2.streamHandle && state2._end) {
+        endResult = state2._end(state2.streamHandle);
+      }
+      state2.streamHandle = 0;
+      if (state2.in && free) {
+        free(state2.in);
+      }
+      state2.in = 0;
+      if (state2.out && free) {
+        free(state2.out);
+      }
+      state2.out = 0;
+      return endResult;
+    }
+  }
+  var CompressionStreamZlib = class {
+    constructor(type = FORMAT_DEFLATE, options) {
+      return _make(true, type, options);
+    }
+  };
+  var DecompressionStreamZlib = class {
+    constructor(type = FORMAT_DEFLATE, options) {
+      return _make(false, type, options);
+    }
+  };
+  CompressionStreamZlib.requiresModule = true;
+  DecompressionStreamZlib.requiresModule = true;
+  CompressionStreamZlib.supportedFormats = COMPRESSION_FORMATS;
+  DecompressionStreamZlib.supportedFormats = DECOMPRESSION_FORMATS;
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zlib-wasm/aes-hmac-sha1-wasm.js
+  init_constants();
+  init_aes_hmac_sha1();
+  var BUFFER_LENGTH = 64 * 1024;
+  var DIGEST_LENGTH = 20;
+  var wasm2;
+  var buffer;
+  function setWasmExports2(wasmAPI) {
+    if (typeof wasmAPI.aes_hmac_new == FUNCTION_TYPE) {
+      wasm2 = wasmAPI;
+      buffer = 0;
+    }
+  }
+  function createEngine3(key, authenticationKey) {
+    const exports = wasm2;
+    let context = exports ? createContext(exports, key, authenticationKey) : 0;
+    if (!context) {
+      return createEngine(key, authenticationKey);
+    }
+    const scratch = buffer;
+    return {
+      process(data, decrypt2) {
+        for (let offset = 0; offset < data.length; offset += BUFFER_LENGTH) {
+          const chunk = data.subarray(offset, offset + BUFFER_LENGTH);
+          const heap = getHeap(exports);
+          heap.set(chunk, scratch);
+          exports.aes_hmac_process(context, scratch, chunk.length, decrypt2 ? 1 : 0);
+          chunk.set(heap.subarray(scratch, scratch + chunk.length));
+        }
+      },
+      digest() {
+        exports.aes_hmac_end(context, scratch);
+        context = 0;
+        return getHeap(exports).slice(scratch, scratch + DIGEST_LENGTH);
+      },
+      dispose() {
+        if (context) {
+          exports.aes_hmac_end(context, 0);
+          context = 0;
+        }
+      }
+    };
+  }
+  function createContext(exports, key, authenticationKey) {
+    if (!buffer) {
+      buffer = exports.malloc(BUFFER_LENGTH);
+    }
+    const context = buffer ? exports.aes_hmac_new() : 0;
+    if (context) {
+      const heap = getHeap(exports);
+      heap.set(key, buffer);
+      heap.set(authenticationKey, buffer + key.length);
+      if (exports.aes_hmac_init(context, buffer, key.length, buffer + key.length, authenticationKey.length)) {
+        exports.aes_hmac_end(context, 0);
+        return 0;
+      }
+    }
+    return context;
+  }
+  function getHeap(exports) {
+    return new Uint8Array(exports.memory.buffer);
+  }
+
+  // node_modules/@zip.js/zip.js/lib/core/streams/zlib-wasm/zlib-streams-loader.js
+  var initializedModule = false;
+  async function initModule2(wasmURI, { baseURI }) {
+    if (!initializedModule) {
+      try {
+        await instantiateModule(wasmURI, baseURI);
+        initializedModule = true;
+      } catch (error) {
+        setInitError(error);
+        throw error;
+      }
+    }
+  }
+  async function instantiateModule(wasmURI, baseURI) {
+    let arrayBuffer, uri;
+    try {
+      try {
+        uri = new URL(wasmURI, baseURI);
+      } catch {
+      }
+      const response = await fetch(uri);
+      arrayBuffer = await response.arrayBuffer();
+    } catch (error) {
+      if (wasmURI.startsWith("data:application/wasm;base64,")) {
+        arrayBuffer = arrayBufferFromDataURI(wasmURI);
+      } else {
+        throw error;
+      }
+    }
+    const wasmInstance = await WebAssembly.instantiate(arrayBuffer);
+    setWasmExports(wasmInstance.instance.exports);
+    setWasmExports2(wasmInstance.instance.exports);
+  }
+  function arrayBufferFromDataURI(dataURI) {
+    const base64 = dataURI.split(",")[1];
+    const binary = atob(base64);
+    const len = binary.length;
+    const bytes = new Uint8Array(len);
+    for (let i = 0; i < len; ++i) {
+      bytes[i] = binary.charCodeAt(i);
+    }
+    return bytes.buffer;
+  }
+
+  // node_modules/@zip.js/zip.js/lib/zip-module-wasm-base.js
+  var modulePromise;
+  setAESEngine(createEngine3);
+  configureWorker({
+    initModule: (config2) => {
+      if (!modulePromise) {
+        let { wasmURI } = config2;
+        if (typeof wasmURI == FUNCTION_TYPE) {
+          wasmURI = wasmURI();
+        }
+        modulePromise = initModule2(wasmURI, config2).catch((error) => {
+          modulePromise = null;
+          throw error;
+        });
+      }
+      return modulePromise;
+    }
   });
+  setDefaultConfiguration({
+    CompressionStreamFallback: CompressionStreamZlib,
+    DecompressionStreamFallback: DecompressionStreamZlib
+  });
+
+  // node_modules/@zip.js/zip.js/lib/zip-module-wasm.js
+  s2(setDefaultConfiguration);
+
+  // node_modules/@zip.js/zip.js/lib/core/zip-fs.js
+  init_io();
+  init_zip_reader();
+  init_zip_entry();
+  init_options();
+  init_codec_worker();
+  init_constants();
+  init_array();
+  init_compatible_streams();
+  init_error();
+  var EMPTY_RAW_PASSWORD = new Uint8Array(0);
+
+  // node_modules/@zip.js/zip.js/lib/zip-fs-wasm.js
+  e(setDefaultConfiguration);
+
+  // src/backup-zip-reader.js
+  async function openBackupArchive(file) {
+    const reader = new ZipReader(new BlobReader(file), { useWebWorkers: false, checkSignature: true });
+    try {
+      const entries = /* @__PURE__ */ new Map();
+      for (const entry of await reader.getEntries()) {
+        if (entry.directory) continue;
+        if (entries.has(entry.filename)) throw new Error("\u5907\u4EFD\u5B58\u5728\u91CD\u590D\u6587\u4EF6\u540D");
+        entries.set(entry.filename, entry);
+      }
+      return {
+        file(name) {
+          const entry = entries.get(name);
+          if (!entry) return null;
+          return {
+            async async(type) {
+              if (type === "text") {
+                if (entry.uncompressedSize > 8 * 1024 * 1024) throw new Error("\u5907\u4EFD\u5143\u6570\u636E\u8FC7\u5927");
+                return entry.getData(new TextWriter());
+              }
+              if (type === "blob") return entry.getData(new BlobWriter("image/jpeg"));
+              if (type === "base64") {
+                const uri = await entry.getData(new Data64URIWriter("application/octet-stream"));
+                return uri.slice(uri.indexOf(",") + 1);
+              }
+              throw new Error("\u4E0D\u652F\u6301\u7684\u5907\u4EFD\u8BFB\u53D6\u65B9\u5F0F");
+            }
+          };
+        },
+        close: () => reader.close()
+      };
+    } catch (error) {
+      await reader.close();
+      throw error;
+    }
+  }
 
   // src/backup-page.js
   var FORMAT = "shenzhen-home-tools-backup";
-  var VERSION = 1;
+  var VERSION2 = 1;
   var BackupFile = registerPlugin("BackupFile");
   var validPath = (path) => typeof path === "string" && path && !path.startsWith("/") && !path.includes("..") && !path.includes("\\");
   var BROWSER_IMAGE_DATABASE = "shenzhen-viewing-images-v1";
@@ -3810,7 +11660,7 @@
     dialog.remove();
     unlockPageScroll();
   }
-  function showImportProgress() {
+  function showImportProgress(exporting = false) {
     const dialog = document.createElement("div");
     dialog.className = "import-progress-dialog";
     dialog.innerHTML = '<div class="import-progress-panel" role="status" aria-live="polite" aria-label="\u6B63\u5728\u5BFC\u5165\u5907\u4EFD"><div class="import-progress-ring"><span>0%</span></div><h3>\u6B63\u5728\u5BFC\u5165\u5907\u4EFD</h3><p class="import-progress-status">\u6B63\u5728\u51C6\u5907\u5BFC\u5165\u2026</p><p class="import-progress-detail">\u8BF7\u52FF\u5173\u95ED\u9875\u9762\u6216\u5207\u6362\u5E94\u7528</p></div>';
@@ -3818,6 +11668,10 @@
     const percent = ring.querySelector("span");
     const status = dialog.querySelector(".import-progress-status");
     const detail = dialog.querySelector(".import-progress-detail");
+    if (exporting) {
+      dialog.querySelector("h3").textContent = "\u6B63\u5728\u5BFC\u51FA\u5907\u4EFD";
+      dialog.querySelector('[role="status"]').setAttribute("aria-label", "\u6B63\u5728\u5BFC\u51FA\u5907\u4EFD");
+    }
     openDialog(dialog);
     return {
       update(value, message, hint) {
@@ -3834,10 +11688,34 @@
         status.textContent = message || "\u5BFC\u5165\u5B8C\u6210";
         detail.textContent = "\u6B63\u5728\u5237\u65B0\u6570\u636E\u2026";
       },
+      finishExport(message, hint, success = true) {
+        if (success) ring.style.setProperty("--progress", "360deg");
+        percent.textContent = success ? "\u2713" : "!";
+        status.textContent = message;
+        detail.textContent = hint;
+        const close = document.createElement("button");
+        close.type = "button";
+        close.textContent = "\u5173\u95ED";
+        close.addEventListener("click", () => closeDialog(dialog), { once: true });
+        dialog.querySelector(".import-progress-panel").append(close);
+      },
       close() {
         if (dialog.isConnected) closeDialog(dialog);
       }
     };
+  }
+  async function backupRead(operation, label) {
+    let timer;
+    try {
+      return await Promise.race([
+        operation,
+        new Promise((_, reject) => {
+          timer = setTimeout(() => reject(new Error(`${label}\u8D85\u65F6\uFF0C\u8BF7\u7A0D\u540E\u91CD\u8BD5`)), 12e4);
+        })
+      ]);
+    } finally {
+      clearTimeout(timer);
+    }
   }
   function fileName() {
     const time = (/* @__PURE__ */ new Date()).toISOString().replace(/[:.]/g, "-");
@@ -3933,19 +11811,67 @@
     }
     return photos;
   }
-  async function createBackup(dataOverride = null) {
+  async function createBackup(dataOverride = null, progress = null) {
     const native = window.NativeStore.isNative();
     const data = dataOverride || await window.NativeStore.getBackupData();
+    if (native && Capacitor.getPlatform() === "android") {
+      const files = [];
+      const photos2 = (data.photos || []).map((photo) => {
+        const originalPath = `images/${photo.id}.original`;
+        const thumbnailPath = `images/${photo.id}.thumb.jpg`;
+        files.push({ sourcePath: photo.filePath, archivePath: originalPath });
+        files.push({ sourcePath: photo.thumbnailPath, archivePath: thumbnailPath });
+        return {
+          ...photo,
+          filePath: void 0,
+          thumbnailPath: void 0,
+          blob: void 0,
+          archiveOriginalPath: originalPath,
+          archiveThumbnailPath: thumbnailPath
+        };
+      });
+      const jobId = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+      const listener = await BackupFile.addListener("backupExportProgress", (event) => {
+        if (event.jobId !== jobId) return;
+        if (event.phase === "choose") {
+          progress?.update(85, "\u8BF7\u9009\u62E9\u5907\u4EFD\u4FDD\u5B58\u4F4D\u7F6E", "\u5907\u4EFD\u5DF2\u751F\u6210\uFF0C\u8BF7\u5728\u7CFB\u7EDF\u7A97\u53E3\u786E\u8BA4\u4FDD\u5B58\u4F4D\u7F6E");
+          return;
+        }
+        if (event.phase === "copy") {
+          progress?.update(85 + (event.percent || 0) * 0.14, "\u6B63\u5728\u4FDD\u5B58\u5907\u4EFD\u6587\u4EF6", "\u6B63\u5728\u5199\u5165\u6240\u9009\u4F4D\u7F6E\uFF0C\u8BF7\u4FDD\u6301\u5E94\u7528\u5728\u524D\u53F0");
+          return;
+        }
+        progress?.update(
+          10 + event.percent * 0.74,
+          "\u6B63\u5728\u751F\u6210\u5907\u4EFD\u6587\u4EF6",
+          `\u5DF2\u5904\u7406 ${event.completed} / ${event.total} \u4E2A\u56FE\u7247\u6587\u4EF6\uFF08\u5305\u542B\u539F\u56FE\u548C\u7F29\u7565\u56FE\uFF09`
+        );
+      });
+      try {
+        progress?.update(10, "\u6B63\u5728\u751F\u6210\u5907\u4EFD\u6587\u4EF6", "\u5B8C\u6210\u6253\u5305\u540E\u4F1A\u6253\u5F00\u4FDD\u5B58\u7A97\u53E3\uFF0C\u8BF7\u4FDD\u6301\u5E94\u7528\u5728\u524D\u53F0");
+        await BackupFile.exportBackup({
+          filename: fileName(),
+          jobId,
+          manifest: { format: FORMAT, version: VERSION2, exportedAt: Date.now() },
+          data: { ...data, records: data.records.map((record) => ({ ...record, imageRefs: "[]" })), photos: photos2 },
+          files
+        });
+      } finally {
+        await listener.remove();
+      }
+      return;
+    }
     const zip = new import_jszip.default();
     const portablePhotos = [];
     const photos = native ? data.photos || [] : await browserPhotosForRecords(data.records);
-    for (const photo of photos) {
+    for (const [index, photo] of photos.entries()) {
+      progress?.update(10 + index / Math.max(1, photos.length) * 55, "\u6B63\u5728\u8BFB\u53D6\u623F\u6E90\u56FE\u7247", `\u7B2C ${index + 1} / ${photos.length} \u5F20\uFF1A${photo.name || "\u623F\u6E90\u56FE\u7247"}`);
       const originalPath = `images/${photo.id}.original`;
       const thumbnailPath = `images/${photo.id}.thumb.jpg`;
       if (native) {
         const [original, thumbnail] = await Promise.all([
-          window.NativeStore.readPrivateFile(photo.filePath),
-          window.NativeStore.readPrivateFile(photo.thumbnailPath)
+          backupRead(window.NativeStore.readPrivateFile(photo.filePath), `\u8BFB\u53D6\u7B2C ${index + 1} \u5F20\u539F\u56FE`),
+          backupRead(window.NativeStore.readPrivateFile(photo.thumbnailPath), `\u8BFB\u53D6\u7B2C ${index + 1} \u5F20\u7F29\u7565\u56FE`)
         ]);
         zip.file(originalPath, original.data, { base64: true });
         zip.file(thumbnailPath, thumbnail.data, { base64: true });
@@ -3962,22 +11888,20 @@
         archiveThumbnailPath: thumbnailPath
       });
     }
-    zip.file("manifest.json", JSON.stringify({ format: FORMAT, version: VERSION, exportedAt: Date.now() }, null, 2));
+    zip.file("manifest.json", JSON.stringify({ format: FORMAT, version: VERSION2, exportedAt: Date.now() }, null, 2));
     zip.file("data/data.json", JSON.stringify({
       ...data,
       records: data.records.map((record) => ({ ...record, imageRefs: "[]" })),
       photos: portablePhotos
     }, null, 2));
     const name = fileName();
+    const zipProgress = (metadata) => progress?.update(65 + metadata.percent * 0.3, "\u6B63\u5728\u751F\u6210 ZIP \u5907\u4EFD", `\u5DF2\u6574\u7406 ${data.records.length} \u6761\u8BB0\u5F55\u3001${photos.length} \u5F20\u56FE\u7247`);
     if (!native) {
-      download(await zip.generateAsync({ type: "blob" }), name);
+      download(await zip.generateAsync({ type: "blob" }, zipProgress), name);
       return;
     }
-    const base64 = await zip.generateAsync({ type: "base64" });
-    if (Capacitor.getPlatform() === "android") {
-      await BackupFile.save({ filename: name, data: base64 });
-      return;
-    }
+    const base64 = await zip.generateAsync({ type: "base64" }, zipProgress);
+    progress?.update(96, "\u6B63\u5728\u6253\u5F00\u7CFB\u7EDF\u4FDD\u5B58\u7A97\u53E3", "\u8BF7\u5728\u7CFB\u7EDF\u7A97\u53E3\u4E2D\u9009\u62E9\u4FDD\u5B58\u4F4D\u7F6E\u5E76\u786E\u8BA4\u4FDD\u5B58");
     const path = `backups/${name}`;
     await Filesystem.writeFile({ path, data: base64, directory: Directory.Cache, recursive: true });
     const uri = await Filesystem.getUri({ path, directory: Directory.Cache });
@@ -4013,35 +11937,35 @@
   function viewingsOnlyBackup(data) {
     return { ...data, checklist: {}, mortgage: [], school: [] };
   }
-  async function chooseBackup() {
-    if (window.NativeStore.isNative()) {
-      if (Capacitor.getPlatform() === "android") {
-        const result2 = await BackupFile.chooseBackup();
-        if (!result2?.sessionId || !result2.manifest || !result2.data) throw new Error("\u6CA1\u6709\u8BFB\u53D6\u5230\u5907\u4EFD\u6587\u4EF6");
-        return { nativeSession: result2.sessionId, manifest: result2.manifest, data: result2.data };
-      }
-      const result = await FilePicker.pickFiles({
-        types: ["application/zip", "application/x-zip-compressed"],
-        limit: 1,
-        readData: true
+  async function chooseBackup(progress) {
+    if (window.NativeStore.isNative() && Capacitor.getPlatform() === "android") {
+      const jobId = `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+      const listener = await BackupFile.addListener("backupImportProgress", (event) => {
+        if (event.jobId !== jobId) return;
+        progress?.update(
+          1 + (event.percent || 0) * 0.07,
+          "\u6B63\u5728\u8BFB\u53D6\u5907\u4EFD\u6587\u4EF6",
+          `\u5DF2\u8BFB\u53D6 ${Math.round(event.bytes / 1024 / 1024)} MB\uFF0C\u8BF7\u4FDD\u6301\u5E94\u7528\u5728\u524D\u53F0`
+        );
       });
-      const file = result.files[0];
-      if (!file?.data) throw new Error("\u6CA1\u6709\u8BFB\u53D6\u5230\u5907\u4EFD\u6587\u4EF6");
-      return { base64: file.data, name: file.name };
+      let result;
+      try {
+        result = await BackupFile.chooseBackup({ jobId });
+      } finally {
+        await listener.remove();
+      }
+      if (!result?.sessionId || !result.manifest || !result.data) throw new Error("\u6CA1\u6709\u8BFB\u53D6\u5230\u5907\u4EFD\u6587\u4EF6");
+      return { nativeSession: result.sessionId, manifest: result.manifest, data: result.data };
     }
     const input = document.getElementById("importFile");
     input.accept = ".zip,application/zip";
     return new Promise((resolve2) => {
-      input.onchange = async () => {
+      input.oncancel = () => resolve2(null);
+      input.onchange = () => {
         const file = input.files?.[0];
         input.value = "";
         if (!file) return resolve2(null);
-        resolve2({ base64: await new Promise((done, fail) => {
-          const reader = new FileReader();
-          reader.onload = () => done(String(reader.result).split(",", 2)[1]);
-          reader.onerror = () => fail(reader.error);
-          reader.readAsDataURL(file);
-        }), name: file.name });
+        resolve2({ file, name: file.name });
       };
       input.click();
     });
@@ -4118,9 +12042,9 @@
     });
   }
   async function chooseRecordsForExport() {
-    const records = (await window.NativeStore.getViewingRecords()).sort((a, b) => {
+    const records = (await window.NativeStore.getViewingRecords()).sort((a, b2) => {
       const time = (record) => record.viewedAt ? Date.parse(`${record.viewedAt}T00:00:00`) : Number(record.updatedAt || record.createdAt || 0);
-      return time(b) - time(a);
+      return time(b2) - time(a);
     });
     if (!records.length) throw new Error("\u6682\u65E0\u53EF\u5BFC\u51FA\u7684\u770B\u623F\u8BB0\u5F55");
     const priority = (value) => ({ focus: ["\u91CD\u70B9\u5173\u6CE8", "focus"], excluded: ["\u5DF2\u6392\u9664", "excluded"], normal: ["\u666E\u901A", ""] })[value] || ["\u666E\u901A", ""];
@@ -4173,7 +12097,6 @@
   }
   async function restoreBrowserBackup(data, zip, mode, progress) {
     const photosByRecord = /* @__PURE__ */ new Map();
-    const images = [];
     const importedImageIds = [];
     const existingRecords = mode === "replace" ? await window.NativeStore.getViewingRecords() : [];
     const oldImageIds = existingRecords.flatMap((record) => parseImageRefs(record.imageRefs).map((ref) => ref?.id));
@@ -4187,7 +12110,8 @@
         const entry = zip.file(photo.archiveOriginalPath);
         if (!entry) throw new Error("\u5907\u4EFD\u56FE\u7247\u6587\u4EF6\u7F3A\u5931");
         const blob = await entry.async("blob");
-        images.push({ id: String(photo.id), blob });
+        await putBrowserImage(String(photo.id), blob);
+        importedImageIds.push(String(photo.id));
         const refs = photosByRecord.get(String(photo.recordId)) || [];
         refs.push({
           id: String(photo.id),
@@ -4199,19 +12123,14 @@
           sortOrder: Number(photo.sortOrder || 0)
         });
         photosByRecord.set(String(photo.recordId), refs);
-        progress.update(14 + (index + 1) / photoCount * 42, "\u6B63\u5728\u8BFB\u53D6\u5907\u4EFD\u56FE\u7247", `\u5DF2\u8BFB\u53D6 ${index + 1} / ${data.photos.length} \u5F20\u56FE\u7247`);
+        progress.update(14 + (index + 1) / photoCount * 71, "\u6B63\u5728\u5BFC\u5165\u56FE\u7247", `\u5DF2\u4FDD\u5B58 ${index + 1} / ${data.photos.length} \u5F20\u56FE\u7247`);
       }
       const records = data.records.map((record) => ({
         ...record,
         imageRefs: JSON.stringify((photosByRecord.get(String(record.id)) || []).sort(
-          (a, b) => Number(a.sortOrder || 0) - Number(b.sortOrder || 0)
+          (a, b2) => Number(a.sortOrder || 0) - Number(b2.sortOrder || 0)
         ))
       }));
-      for (const [index, image] of images.entries()) {
-        await putBrowserImage(image.id, image.blob);
-        importedImageIds.push(image.id);
-        progress.update(58 + (index + 1) / photoCount * 27, "\u6B63\u5728\u4FDD\u5B58\u56FE\u7247", `\u5DF2\u4FDD\u5B58 ${index + 1} / ${images.length} \u5F20\u56FE\u7247`);
-      }
       progress.update(88, "\u6B63\u5728\u4FDD\u5B58\u770B\u623F\u8BB0\u5F55", `\u6B63\u5728\u5199\u5165 ${records.length} \u6761\u8BB0\u5F55`);
       const existing = mode === "merge" ? await window.NativeStore.getViewingRecords() : [];
       await window.NativeStore.saveViewingRecords(mode === "merge" ? [...existing, ...records] : records);
@@ -4228,21 +12147,31 @@
     }
   }
   async function restoreBackup(mode) {
-    const selected = await chooseBackup();
-    if (!selected) return;
-    if (mode === "replace" && !await confirmReplaceImport()) return;
+    let selected;
     let progress;
+    let zip;
     let written = [];
     try {
       progress = showImportProgress();
-      progress.update(4, "\u6B63\u5728\u8BFB\u53D6\u5907\u4EFD", "\u6B63\u5728\u6253\u5F00\u5907\u4EFD\u6587\u4EF6");
-      const zip = selected.nativeSession ? null : await import_jszip.default.loadAsync(selected.base64, { base64: true });
+      progress.update(1, "\u8BF7\u9009\u62E9\u5907\u4EFD\u6587\u4EF6", "\u9009\u62E9\u540E\u5C06\u9010\u5F20\u5BFC\u5165\u56FE\u7247\uFF0C\u8BF7\u4FDD\u6301\u5E94\u7528\u5728\u524D\u53F0");
+      selected = await chooseBackup(progress);
+      if (!selected) {
+        progress.close();
+        return;
+      }
+      if (mode === "replace") {
+        progress.close();
+        if (!await confirmReplaceImport()) return;
+        progress = showImportProgress();
+      }
+      progress.update(8, "\u6B63\u5728\u8BFB\u53D6\u5907\u4EFD\u76EE\u5F55", "\u6B63\u5728\u68C0\u67E5\u5907\u4EFD\u6587\u4EF6");
+      zip = selected.nativeSession ? null : await openBackupArchive(selected.file);
       progress.update(9, "\u6B63\u5728\u6821\u9A8C\u5907\u4EFD", "\u6B63\u5728\u68C0\u67E5\u5907\u4EFD\u5185\u5BB9");
       const manifestEntry = zip?.file("manifest.json");
       const dataEntry = zip?.file("data/data.json");
       if (!selected.nativeSession && (!manifestEntry || !dataEntry)) throw new Error("\u5907\u4EFD\u6587\u4EF6\u7F3A\u5C11\u5FC5\u8981\u6570\u636E");
       const manifest = selected.nativeSession ? JSON.parse(selected.manifest) : JSON.parse(await manifestEntry.async("text"));
-      if (manifest.format !== FORMAT || manifest.version !== VERSION) throw new Error("\u4E0D\u662F\u53EF\u8BC6\u522B\u7684\u5B8C\u6574\u5907\u4EFD\u6587\u4EF6");
+      if (manifest.format !== FORMAT || manifest.version !== VERSION2) throw new Error("\u4E0D\u662F\u53EF\u8BC6\u522B\u7684\u5B8C\u6574\u5907\u4EFD\u6587\u4EF6");
       let data = selected.nativeSession ? JSON.parse(selected.data) : JSON.parse(await dataEntry.async("text"));
       if (!Array.isArray(data.records) || !Array.isArray(data.photos)) throw new Error("\u5907\u4EFD\u6570\u636E\u683C\u5F0F\u4E0D\u6B63\u786E");
       progress.update(12, "\u6B63\u5728\u51C6\u5907\u5BFC\u5165", `\u5171 ${data.records.length} \u6761\u8BB0\u5F55\u3001${data.photos.length} \u5F20\u56FE\u7247`);
@@ -4293,38 +12222,50 @@
     } catch (error) {
       await Promise.all(written.map((image) => window.NativeStore.deleteViewingImage(image).catch(() => {
       })));
-      progress?.close();
-      throw error;
+      if (progress) progress.finishExport("\u5BFC\u5165\u672A\u5B8C\u6210", error.message || "\u8BF7\u68C0\u67E5\u6587\u4EF6\u540E\u91CD\u8BD5", false);
+      else throw error;
+      return;
     } finally {
-      if (selected.nativeSession) await BackupFile.discardBackup({ sessionId: selected.nativeSession }).catch(() => {
+      await zip?.close().catch(() => {
+      });
+      if (selected?.nativeSession) await BackupFile.discardBackup({ sessionId: selected.nativeSession }).catch(() => {
       });
     }
     setTimeout(() => location.reload(), 700);
   }
+  var exportInProgress = false;
   async function exportBackup() {
+    if (exportInProgress) return;
+    exportInProgress = true;
+    let progress;
     try {
       const mode = await chooseExportMode();
       if (!mode) return;
-      if (mode === "full") {
-        toast("\u6B63\u5728\u751F\u6210\u5168\u91CF\u5907\u4EFD\u2026");
-        await createBackup(viewingsOnlyBackup(await window.NativeStore.getBackupData()));
-        toast("\u5168\u91CF\u5907\u4EFD\u5DF2\u751F\u6210\u3002");
-      } else {
-        const records = await chooseRecordsForExport();
-        if (!records) return;
-        const data = await window.NativeStore.getBackupData();
+      const records = mode === "full" ? null : await chooseRecordsForExport();
+      if (mode !== "full" && !records) return;
+      progress = showImportProgress(true);
+      progress.update(1, "\u6B63\u5728\u8BFB\u53D6\u770B\u623F\u8BB0\u5F55", "\u56FE\u7247\u8F83\u591A\u65F6\u751F\u6210\u5907\u4EFD\u9700\u8981\u4E00\u4E9B\u65F6\u95F4\uFF0C\u8BF7\u4FDD\u6301\u5E94\u7528\u5728\u524D\u53F0");
+      await new Promise((resolve2) => requestAnimationFrame(() => requestAnimationFrame(resolve2)));
+      const data = await backupRead(window.NativeStore.getBackupData(), "\u8BFB\u53D6\u770B\u623F\u8BB0\u5F55");
+      progress.update(10, "\u6B63\u5728\u6574\u7406\u5907\u4EFD\u6570\u636E", `\u5171 ${records?.length ?? data.records.length} \u6761\u770B\u623F\u8BB0\u5F55`);
+      let backup = viewingsOnlyBackup(data);
+      if (records) {
         const ids = new Set(records.map((record) => String(record.id)));
-        toast(`\u6B63\u5728\u751F\u6210 ${records.length} \u6761\u8BB0\u5F55\u7684\u5907\u4EFD\u2026`);
-        await createBackup(viewingsOnlyBackup({
+        backup = viewingsOnlyBackup({
           ...data,
           records,
           photos: (data.photos || []).filter((photo) => ids.has(String(photo.recordId)))
-        }));
-        toast(`\u5DF2\u5BFC\u51FA ${records.length} \u6761\u8BB0\u5F55\u3002`);
+        });
       }
+      await createBackup(backup, progress);
+      const native = window.NativeStore.isNative();
+      progress.finishExport(native ? "\u5907\u4EFD\u5DF2\u5BFC\u51FA" : "\u5907\u4EFD\u4E0B\u8F7D\u5DF2\u5F00\u59CB", native && Capacitor.getPlatform() === "android" ? "\u6587\u4EF6\u5DF2\u4FDD\u5B58\u5230\u4F60\u521A\u624D\u9009\u62E9\u7684\u4F4D\u7F6E" : "\u8BF7\u5728\u6240\u9009\u4F4D\u7F6E\u6216\u4E0B\u8F7D\u5217\u8868\u4E2D\u786E\u8BA4\u5907\u4EFD\u6587\u4EF6");
     } catch (error) {
       console.error(error);
-      toast(`\u5BFC\u51FA\u5931\u8D25\uFF1A${error.message || "\u8BF7\u91CD\u8BD5"}`);
+      if (progress) progress.finishExport("\u5BFC\u51FA\u672A\u5B8C\u6210", error.message || "\u8BF7\u91CD\u8BD5", false);
+      else toast(`\u5BFC\u51FA\u5931\u8D25\uFF1A${error.message || "\u8BF7\u91CD\u8BD5"}`);
+    } finally {
+      exportInProgress = false;
     }
   }
   async function importBackup() {

@@ -19,6 +19,7 @@
     "@capacitor/ios": "^8.5.0",
     "@capacitor/share": "^8.0.1",
     "@capawesome/capacitor-file-picker": "^8.0.4",
+    "@zip.js/zip.js": "^2.25.1",
     "jszip": "^3.10.1"
   },
   "devDependencies": {
