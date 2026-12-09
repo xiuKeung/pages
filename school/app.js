@@ -21,10 +21,10 @@ globalThis.SchoolDistrictDataReady.then(async () => {
   const savedList = document.querySelector('#saved-list');
   let schools = [];
   const loadError = globalThis.NanshanDistrictData?.loadError;
-  const normalize = value => String(value || '').replace(/[\s（）()·、，,.-]/g, '').replace(/(小区|花园|广场|名苑|住宅楼)$/g, '').toLowerCase();
+  const normalize = globalThis.SchoolHomeSearch.normalize;
   // 官方图中有少数条目把一整个范围及其楼盘名单写进同一个字段；它们能说明
   // 某小区归属哪所学校，却不能作为“同名/别名”继续扩展到名单内的其他小区。
-  const isRangeDescription = value => /[\r\n]|包括以下|地段|范围|编号|交界|以东|以南|以西|以北/.test(String(value || ''));
+  const isRangeDescription = globalThis.SchoolHomeSearch.isRange;
   const escape = value => String(value || '').replace(/[&<>'"]/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', "'":'&#39;', '"':'&quot;' })[char]);
 
   let allHomes = [];
@@ -247,25 +247,7 @@ globalThis.SchoolDistrictDataReady.then(async () => {
   // 递归合并官方名称：A 包含 B、B 又包含 C 时，A/B/C 视为同一名称族。
   // 这避免“简称 → 括号别名 → 全称”链条中漏掉某个学段。
   function expandRelatedHomes(initialHomes) {
-    const atomicInitialHomes = initialHomes.filter(home => !isRangeDescription(home));
-    const related = new Set(atomicInitialHomes.length ? atomicInitialHomes : initialHomes);
-    let changed = true;
-    while (changed) {
-      changed = false;
-      for (const home of visibleHomes()) {
-        if (isRangeDescription(home)) continue;
-        const homeKey = normalize(home);
-        if ([...related].some(item => {
-          const itemKey = normalize(item);
-          return itemKey.length >= 4 && homeKey.length >= 4
-            && (itemKey.includes(homeKey) || homeKey.includes(itemKey));
-        }) && !related.has(home)) {
-          related.add(home);
-          changed = true;
-        }
-      }
-    }
-    return [...related];
+    return globalThis.SchoolHomeSearch.relatedHomes(initialHomes, visibleHomes());
   }
 
   // 结果过多需先选定一个小区时，同样合并与它通过“全称/别名”连通的官方名称。

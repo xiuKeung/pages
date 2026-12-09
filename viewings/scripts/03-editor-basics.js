@@ -52,7 +52,7 @@
       officialNames = [...new Set((data?.schools || []).flatMap(school => school.homes || []))].filter(Boolean);
     };
     refreshOfficialNames(globalThis.NanshanDistrictData);
-    const normalize = value => String(value).replace(/[\s（）()]/g, '').toLowerCase();
+    const normalize = globalThis.SchoolHomeSearch.normalize;
     const names = () => [...new Set([
       ...officialNames,
       ...[...document.querySelectorAll('#communityHistory option')].map(option => option.value)
@@ -159,7 +159,7 @@
     };
     const primaryInput = addSchoolField('primarySchools', '小学（自动匹配，可修改）');
     const middleInput = addSchoolField('middleSchools', '中学（自动匹配，可修改）');
-    const normalize = value => String(value || '').replace(/[\s（）()]/g, '').toLowerCase();
+    const normalize = globalThis.SchoolHomeSearch.normalize;
     let schools = [];
     let homes = [];
     const refreshDataset = data => {
@@ -171,30 +171,21 @@
     const relatedHomes = query => {
       const key = normalize(query);
       if (key.length < 2) return [];
-      const related = new Set(homes.filter(home => normalize(home).includes(key)));
-      let changed = true;
-      while (changed) {
-        changed = false;
-        for (const home of homes) {
-          const homeKey = normalize(home);
-          if ([...related].some(item => {
-            const itemKey = normalize(item);
-            return itemKey.length >= 4 && homeKey.length >= 4
-              && (itemKey.includes(homeKey) || homeKey.includes(itemKey));
-          }) && !related.has(home)) {
-            related.add(home);
-            changed = true;
-          }
-        }
-      }
-      return [...related];
+      const matched = homes.filter(home => normalize(home).includes(key));
+      const atomic = matched.filter(home => !globalThis.SchoolHomeSearch.isRange(home));
+      const candidates = atomic.length ? atomic : matched;
+      const exact = candidates.filter(home => normalize(home) === key);
+      return globalThis.SchoolHomeSearch.relatedHomes(exact.length ? exact : candidates, homes);
     };
     const schoolNames = query => {
       const keys = new Set(relatedHomes(query).map(normalize));
       const grouped = { '小学': new Set(), '初中': new Set() };
       schools.forEach(school => {
         if (!grouped[school.level]) return;
-        if ((school.homes || []).some(home => keys.has(normalize(home)))) grouped[school.level].add(school.name);
+        if ((school.homes || []).some(home => keys.has(normalize(home))
+          || (globalThis.SchoolHomeSearch.isRange(home) && [...keys].some(key => key.length >= 2 && normalize(home).includes(key))))) {
+          grouped[school.level].add(school.name);
+        }
       });
       return {
         primary: [...grouped['小学']],

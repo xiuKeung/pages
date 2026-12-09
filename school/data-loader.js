@@ -1,5 +1,65 @@
 /* 统一学区数据源：内置快照兜底，本地已下载快照优先，后台检查 GitHub Pages 更新。 */
 (() => {
+  // 只拆分顶层小区名单，保留括号别名以及“一、二期”等分期枚举。
+  const isRange = value => /[\r\n]|包括以下|地段|范围|编号|交界|以东|以南|以西|以北/.test(String(value || ''));
+  const splitHomes = value => {
+    const text = String(value || '').trim();
+    if (!text || isRange(text)) return text ? [text] : [];
+    const parts = [];
+    let depth = 0, part = '';
+    for (let i = 0; i < text.length; i++) {
+      const char = text[i];
+      if ('（('.includes(char)) depth += 1;
+      if ('）)'.includes(char)) depth = Math.max(0, depth - 1);
+      const phaseList = /[一二三四五六七八九十\d]$/.test(part)
+        && /^[一二三四五六七八九十\d]+(?:[、，,][一二三四五六七八九十\d]+)*[期栋座区]/.test(text.slice(i + 1));
+      if (!depth && /[、，,；;]/.test(char) && !phaseList) {
+        if (part.trim()) parts.push(part.trim());
+        part = '';
+      } else part += char;
+    }
+    if (part.trim()) parts.push(part.trim());
+    return parts;
+  };
+  const normalizeHome = value => String(value || '').replace(/[\s（）()·、，,.-]/g, '')
+    .replace(/(小区|花园|广场|名苑|住宅楼)(?=[一二三四五六七八九十\d]+期$|$)/g, '').toLowerCase();
+  const homeInfo = value => {
+    const names = { 一: '1', 二: '2', 三: '3', 四: '4', 五: '5', 六: '6', 七: '7', 八: '8', 九: '9', 十: '10' };
+    const phase = String(value).match(/([一二三四五六七八九十\d]+(?:[、，,][一二三四五六七八九十\d]+)*)期/);
+    return {
+      key: normalizeHome(value),
+      base: normalizeHome(String(value).replace(/[（(]?[一二三四五六七八九十\d]+(?:[、，,][一二三四五六七八九十\d]+)*期[）)]?/g, '')),
+      phases: phase ? phase[1].split(/[、，,]/).map(p => names[p] || p) : []
+    };
+  };
+  const compatible = (a, b) => !a.phases.length || !b.phases.length || a.phases.some(p => b.phases.includes(p));
+  const relatedHomes = (initial, all) => {
+    const seeds = initial.filter(home => !isRange(home));
+    if (!seeds.length) return initial;
+    const constraints = seeds.map(homeInfo);
+    const related = new Set(seeds);
+    let changed = true;
+    while (changed) {
+      changed = false;
+      for (const home of all) {
+        if (isRange(home) || related.has(home)) continue;
+        const info = homeInfo(home);
+        // 通用名称可以补全当前分期的中学，但不能再把其他分期带进来。
+        if (!constraints.some(seed => compatible(seed, info))) continue;
+        if ([...related].some(value => {
+          const other = homeInfo(value);
+          return compatible(info, other) && ((info.base.length >= 2 && info.base === other.base)
+            || (info.key.length >= 4 && other.key.length >= 4
+              && (info.key.includes(other.key) || other.key.includes(info.key))));
+        })) {
+          related.add(home);
+          changed = true;
+        }
+      }
+    }
+    return [...related];
+  };
+  globalThis.SchoolHomeSearch = { splitHomes, normalize: normalizeHome, isRange, relatedHomes };
   const OFFICIAL_SOURCES = new Set([
     'https://nszs.szns.gov.cn/visitnsgbxyxqdt',
     'https://nszs.szns.gov.cn/visitnsgbcyxqdt',
@@ -20,7 +80,7 @@
     if (sources.some(source => !OFFICIAL_SOURCES.has(source))) return null;
     const schools = raw.schools
       .filter(school => school && typeof school.name === 'string' && Array.isArray(school.homes))
-      .map(({ district, level, name, homes }) => ({ district, level, name, homes }));
+      .map(({ district, level, name, homes }) => ({ district, level, name, homes: [...new Set(homes.flatMap(splitHomes))] }));
     if (!schools.length) return null;
     return {
       updatedAt: Number(raw.updatedAt || Date.parse(raw.exportedAt) || 0),
@@ -48,6 +108,7 @@
   const emit = (name, detail) => window.dispatchEvent(new CustomEvent(name, { detail }));
   const builtIn = normalize(globalThis.NanshanDistrictData) || { updatedAt: 0, schools: [], sources: [] };
   let current = builtIn;
+  apply(builtIn);
 
   async function readRemoteDataset() {
     try {
