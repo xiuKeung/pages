@@ -1,0 +1,56 @@
+/* 两列月供区域同高，新增入口不会让下方四项统计错位。 */
+.repayment-card { display: flex; flex-direction: column; }
+.repayment-card .monthly { flex: 1; min-height: 0; }
+.repayment-card .monthly small { min-height: 0; }
+.monthly .monthly-details-open {
+  display: block;
+  margin: 0;
+  padding: 0;
+  min-height: 24px;
+  border: 0;
+  border-radius: 4px;
+  color: var(--blue);
+  background: transparent;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 24px;
+  cursor: pointer;
+}
+.monthly .monthly-details-open:disabled { opacity: .45; cursor: default; }
+.monthly-details-dialog[hidden] { display: none; }
+.monthly-details-dialog {
+  position: fixed;
+  z-index: 1200;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(16px, env(safe-area-inset-top)) 12px max(16px, env(safe-area-inset-bottom));
+  background: rgba(16, 24, 40, .55);
+  overscroll-behavior: contain;
+}
+.monthly-details-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(760px, 100%);
+  max-height: 86vh;
+  max-height: 86dvh;
+  min-height: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--ink);
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 18px 48px rgba(16,24,40,.25);
+}
+.monthly-details-panel header { display: flex; flex: none; justify-content: space-between; align-items: center; gap: 10px; padding: 16px; border-bottom: 1px solid var(--line); }
+.monthly-details-panel h2 { margin: 0; font-size: 17px; }
+.monthly-details-caption { margin: 6px 0 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.monthly-details-panel .monthly-details-close { flex: none; min-height: 36px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; color: var(--blue); background: var(--theme-action); font: inherit; font-size: 13px; cursor: pointer; }
+.monthly-details-scroll { min-height: 0; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.monthly-details-panel table { width: 100%; min-width: 370px; font-variant-numeric: tabular-nums; }
+.monthly-details-panel th, .monthly-details-panel td { padding: 10px 12px; }
+.monthly-details-panel thead th { z-index: 1; background: var(--theme-subtle, #f6f8fc); }
+.monthly-details-panel tbody th { position: static; color: var(--muted); background: transparent; font-weight: 400; }
+.monthly-details-panel tbody tr:nth-child(even) { background: var(--theme-subtle, #f6f8fc); }

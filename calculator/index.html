@@ -93,6 +93,8 @@
     </div>
   </main>
   <script src="../shared/native-store.js"></script>
+  <link rel="stylesheet" href="monthly-details.css">
+  <script src="monthly-details.js"></script>
   <script>
     const $ = id => document.getElementById(id);
     let type = 'commercial', amountMode = 'auto', lastPolicyDownPayment = 15;
@@ -184,9 +186,13 @@
         return {principal, interest, payment, remaining, index};
       });
     }
+    function currentMonthlyPlans(method) {
+      const months = Number(years.value) * 12;
+      return type === 'combined' ? [monthlyPlan($('commercialAmount').value,$('commercialRate').value,months,method),monthlyPlan($('fundAmount').value,$('fundRate').value,months,method)] : [monthlyPlan($('singleAmount').value,$('singleRate').value,months,method)];
+    }
     function renderSchedule(method, bodyId) {
       const months = Number(years.value) * 12;
-      const plans = type === 'combined' ? [monthlyPlan($('commercialAmount').value,$('commercialRate').value,months,method),monthlyPlan($('fundAmount').value,$('fundRate').value,months,method)] : [monthlyPlan($('singleAmount').value,$('singleRate').value,months,method)];
+      const plans = currentMonthlyPlans(method);
       const annual = [];
       for (let index = 0; index < months; index++) {
         const items = plans.map(plan => plan[index]);
@@ -249,7 +255,9 @@
       };
       renderParts('equalParts', currentParts('equal'));
       renderParts('principalParts', currentParts('principal'));
-      const principalMonths = type === 'combined' ? [monthlyPlan($('commercialAmount').value,$('commercialRate').value,months,'principal'),monthlyPlan($('fundAmount').value,$('fundRate').value,months,'principal')] : [monthlyPlan($('singleAmount').value,$('singleRate').value,months,'principal')];
+      const principalMonths = currentMonthlyPlans('principal');
+      window.MortgageMonthlyDetails.setPlan('principal', principalMonths, type === 'combined');
+      window.MortgageMonthlyDetails.setPlan('equal', currentMonthlyPlans('equal'), type === 'combined');
       const secondMonth = principalMonths.reduce((sum, plan) => sum + (plan[1]?.payment || 0), 0);
       $('principalDetail').textContent = `每月月供约减少 ${format(Math.max(0, principalPlan.first - secondMonth))} 元。`;
       $('resultMethod').textContent = `贷款期限 ${years.value} 年`;
