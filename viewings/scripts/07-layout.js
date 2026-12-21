@@ -45,29 +45,83 @@
       return label;
     };
     const createElevatorRatioField = () => {
-      const label = document.createElement('label');
-      label.textContent = '梯户比';
-      const select = document.createElement('select');
-      select.id = 'elevatorRatio';
-      select.name = 'elevatorRatio';
-      ['1梯1户', '1梯2户', '1梯3户', '2梯2户', '2梯3户', '2梯4户', '2梯5户', '2梯6户',
-        '3梯3户', '3梯4户', '3梯6户', '3梯8户', '4梯6户', '4梯8户', '4梯10户', '4梯12户',
-        '6梯12户'].forEach(value => select.add(new Option(value, value)));
-      select.prepend(new Option('请选择', ''));
-      select.add(new Option('其他（手动填写）', '其他'));
-      const custom = document.createElement('input');
-      custom.id = 'elevatorRatioCustom';
-      custom.type = 'text';
-      custom.placeholder = '如：5梯9户';
-      custom.hidden = true;
-      const setMode = isCustom => {
-        select.name = isCustom ? '' : 'elevatorRatio';
-        custom.name = isCustom ? 'elevatorRatio' : '';
-        custom.hidden = !isCustom;
+      const field = document.createElement('fieldset');
+      field.className = 'elevator-ratio-field';
+      field.innerHTML = '<legend>梯户比</legend><div class="elevator-ratio-options"></div><input id="elevatorRatio" name="elevatorRatio" type="hidden"><small hidden></small>';
+      const options = field.querySelector('.elevator-ratio-options');
+      const stored = field.querySelector('#elevatorRatio');
+      const legacy = field.querySelector('small');
+
+      const createCount = (unit, min, max, description) => {
+        const select = document.createElement('select');
+        select.setAttribute('aria-label', description);
+        select.add(new Option(description, ''));
+        for (let number = min; number <= max; number++) {
+          select.add(new Option(number + unit, String(number)));
+        }
+        select.add(new Option('手填', 'custom'));
+        const input = document.createElement('input');
+        input.type = 'number';
+        input.inputMode = 'numeric';
+        input.min = min;
+        input.step = '1';
+        input.placeholder = description;
+        input.setAttribute('aria-label', '手填' + description);
+        const wrapper = document.createElement('div');
+        wrapper.append(select, input);
+        options.append(wrapper);
+        const useCustom = () => {
+          input.hidden = select.value !== 'custom';
+          input.disabled = input.hidden;
+        };
+        const set = value => {
+          input.value = '';
+          if (value && !Array.from(select.options).some(option => option.value === value)) {
+            select.value = 'custom';
+            input.value = value;
+          } else {
+            select.value = value;
+          }
+          useCustom();
+        };
+        select.addEventListener('change', useCustom);
+        return { select, input, set, value: () => input.hidden ? select.value : input.value };
       };
-      select.addEventListener('change', () => setMode(select.value === '其他'));
-      label.append(select, custom);
-      return label;
+      const lifts = createCount('梯', 0, 12, '梯数');
+      const households = createCount('户', 1, 30, '户数');
+      const controls = [lifts.select, lifts.input, households.select, households.input];
+      const sync = () => {
+        const x = lifts.value(), y = households.value();
+        const started = Boolean(lifts.select.value || households.select.value);
+        for (const { select, input } of [lifts, households]) {
+          select.required = started;
+          input.required = !input.hidden;
+        }
+        if (started && controls.some(control => !control.validity.valid)) return;
+        stored.value = started ? x + '梯' + y + '户' : '';
+        legacy.hidden = true;
+      };
+      field.addEventListener('input', sync);
+      field.addEventListener('change', sync);
+      form.addEventListener('submit', event => {
+        const invalid = controls.find(control => !control.validity.valid);
+        if (!invalid) return;
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        invalid.reportValidity();
+      }, true);
+      const setRatio = value => {
+        const counts = String(value).trim().match(/^(\d+)\s*梯\s*([1-9]\d*)\s*户$/);
+        lifts.set(counts ? String(Number(counts[1])) : '');
+        households.set(counts ? counts[2] : '');
+        // 保留无法拆成数字的旧记录，直到用户选择新的梯户比。
+        sync();
+        stored.value = value;
+        legacy.textContent = '原记录：' + value;
+        legacy.hidden = !value || !!counts;
+      };
+      setRatio('');
+      return { field, setRatio };
     };
     const parkingStatus = createField('车位情况', 'parkingStatus', '如：固定车位 / 无车位');
     const parkingFee = createField('车位费用', 'parkingFee', '如：600 元/月');
@@ -80,7 +134,8 @@
 
     const elevatorRow = document.createElement('div');
     elevatorRow.className = 'field-pair-row elevator-row';
-    elevatorRow.append(createElevatorRatioField());
+    const elevatorRatio = createElevatorRatioField();
+    elevatorRow.append(elevatorRatio.field);
     layoutRow.after(elevatorRow);
 
     const landmark = document.createElement('label');
@@ -98,15 +153,7 @@
       if (!id) return;
       const record = JSON.parse(window.NativeStore.viewingRecordsJson() || '[]')
         .find(item => String(item.id) === String(id));
-      const ratio = record?.elevatorRatio || '';
-      const ratioSelect = document.getElementById('elevatorRatio');
-      const ratioCustom = document.getElementById('elevatorRatioCustom');
-      const isPreset = [...ratioSelect.options].some(option => option.value === ratio);
-      ratioSelect.value = isPreset ? ratio : ratio ? '其他' : '';
-      ratioSelect.name = ratio && !isPreset ? '' : 'elevatorRatio';
-      ratioCustom.name = ratio && !isPreset ? 'elevatorRatio' : '';
-      ratioCustom.hidden = !ratio || isPreset;
-      ratioCustom.value = ratio && !isPreset ? ratio : '';
+      elevatorRatio.setRatio(record?.elevatorRatio || '');
       fields.forEach(field => {
         const input = document.getElementById(field);
         const value = record?.[field] || '';
@@ -119,13 +166,7 @@
     document.addEventListener('click', event => {
       if (event.target.closest('#add')) {
         setTimeout(() => {
-          const ratioSelect = document.getElementById('elevatorRatio');
-          const ratioCustom = document.getElementById('elevatorRatioCustom');
-          ratioSelect.value = '';
-          ratioSelect.name = 'elevatorRatio';
-          ratioCustom.value = '';
-          ratioCustom.name = '';
-          ratioCustom.hidden = true;
+          elevatorRatio.setRatio('');
           fields.forEach(field => { document.getElementById(field).value = ''; });
         }, 0);
       }

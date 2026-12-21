@@ -15,7 +15,7 @@
   const grid = quick.querySelector('div');
   ['primarySchools', 'middleSchools', 'building', 'totalFloor', 'area', 'layout',
     'builtYear', 'elevatorRatio', 'targetPrice', 'orientation'].forEach(id => {
-    const label = document.getElementById(id)?.closest('label');
+    const label = document.getElementById(id)?.closest('label, .elevator-ratio-field');
     if (label) { label.classList.remove('wide'); grid.append(label); }
   });
   const photos = document.getElementById('imagePicker')?.closest('label')?.parentElement;
