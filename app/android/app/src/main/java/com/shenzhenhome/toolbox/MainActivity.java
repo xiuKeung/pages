@@ -4,6 +4,7 @@ import android.os.Build;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.graphics.Color;
+import android.webkit.WebView;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 
@@ -15,6 +16,7 @@ import com.getcapacitor.BridgeActivity;
 public class MainActivity extends BridgeActivity {
     private static final String WEB_ASSET_VERSION_KEY = "web_asset_version";
     private final OnBackInvokedCallback predictiveBackCallback = this::handleAppBack;
+    private boolean checkingPageBack;
 
     @Override
     public void onCreate(android.os.Bundle savedInstanceState) {
@@ -96,17 +98,33 @@ public class MainActivity extends BridgeActivity {
     }
 
     private void handleAppBack() {
-        if (getBridge() != null && getBridge().getWebView() != null) {
-            String currentUrl = getBridge().getWebView().getUrl();
-            boolean isEntrance = currentUrl != null && currentUrl.contains("/entrance/");
-            if (!isEntrance) {
-                if (getBridge().getWebView().canGoBack()) {
-                    getBridge().getWebView().goBack();
+        WebView webView = getBridge() == null ? null : getBridge().getWebView();
+        String currentUrl = webView == null ? null : webView.getUrl();
+        if (checkingPageBack) return;
+        if (currentUrl != null && currentUrl.contains("/viewings/")) {
+            checkingPageBack = true;
+            webView.evaluateJavascript(
+                "!window.dispatchEvent(new Event('anjia:android-back', { cancelable: true }))",
+                handled -> {
+                    checkingPageBack = false;
+                    if (!isDestroyed() && !"true".equals(handled) && currentUrl.equals(webView.getUrl())) {
+                        navigateBack(webView);
+                    }
+                }
+            );
+            return;
+        }
+        navigateBack(webView);
+    }
+
+    private void navigateBack(WebView webView) {
+        if (webView != null) {
+            String currentUrl = webView.getUrl();
+            if (currentUrl == null || !currentUrl.contains("/entrance/")) {
+                if (webView.canGoBack()) {
+                    webView.goBack();
                 } else {
-                    getBridge().getWebView().evaluateJavascript(
-                        "window.location.href = '/entrance/index.html';",
-                        null
-                    );
+                    webView.evaluateJavascript("window.location.href = '/entrance/index.html';", null);
                 }
                 return;
             }

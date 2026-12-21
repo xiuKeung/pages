@@ -260,11 +260,6 @@
     window.addEventListener('viewing:close-editor', () => {
       restoreEditorPosition();
     });
-    document.getElementById('editorOverlayBack')?.addEventListener('click', () => {
-      const currentCommunity = community.value.trim();
-      if (currentCommunity) form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
-      else window.dispatchEvent(new Event('viewing:close-editor'));
-    });
     document.addEventListener('pointerdown', event => {
       if (event.target.closest('.community-suggestion')) setTimeout(updateSchools, 0);
     });

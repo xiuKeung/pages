@@ -750,7 +750,6 @@
       background: var(--theme-surface, #fff);
       box-shadow: 0 3px 10px rgba(25, 59, 110, .05);
     }
-    .editor-overlay-header button { flex: 0 0 auto; }
     .editor-overlay-heading { min-width: 0; }
     .editor-overlay-heading strong,
     .editor-overlay-heading span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -336,8 +336,10 @@ window.matchesViewingRecord = (record, value) => {
       render();
     };
   });
+  let savingRecord = false;
   $("recordForm").onsubmit = async (e) => {
     e.preventDefault();
+    if (savingRecord) return;
     const r = Object.fromEntries(new FormData(e.target)),
       now = Date.now();
     r.id = r.recordId || now.toString();
@@ -348,12 +350,15 @@ window.matchesViewingRecord = (record, value) => {
     r.updatedAt = now;
     if (i >= 0) records[i] = r;
     else records.push(r);
+    savingRecord = true;
     try {
       await save();
     } catch (error) {
       console.error('保存看房记录失败：', error);
       toast('保存失败，请稍后重试。');
       return;
+    } finally {
+      savingRecord = false;
     }
     window.dispatchEvent(new Event("viewing:close-editor"));
     render();
@@ -378,21 +383,24 @@ window.matchesViewingRecord = (record, value) => {
 })();
 
 /* 模块 3：由原 index.html 内联脚本迁移。 */
-document.querySelector("[data-back]")?.addEventListener("click", (event) => {
+function closeViewingDetailsOnBack(event) {
   const editor = document.getElementById("editor");
-  if (editor && !editor.classList.contains("hidden")) {
-    event.preventDefault();
-    const form = document.getElementById("recordForm");
-    const community = document.getElementById("community")?.value.trim();
-    // 查看详情时，返回的第一层含义是结束查看并收起详情；避免直接离开列表。
-    // 直接派发 submit，绕开 iOS WebView 偶发地没有执行 requestSubmit 的问题；
-    // 仍复用同一份保存、收起和列表重绘逻辑。
-    if (community) form?.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
-    else {
-      window.dispatchEvent(new Event('viewing:close-editor'));
-    }
-    return;
+  if (!editor || editor.classList.contains("hidden")) return;
+  event.preventDefault();
+  const form = document.getElementById("recordForm");
+  const community = document.getElementById("community")?.value.trim();
+  // 复用收起详情的保存流程。空白新建记录走取消流程。
+  if (community) {
+    form?.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }));
+  } else {
+    document.getElementById("cancel")?.click();
   }
+}
+
+window.addEventListener("anjia:android-back", closeViewingDetailsOnBack);
+document.querySelector("[data-back]")?.addEventListener("click", (event) => {
+  closeViewingDetailsOnBack(event);
+  if (event.defaultPrevented) return;
   if (history.length > 1) {
     event.preventDefault();
     history.back();
