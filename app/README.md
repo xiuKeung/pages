@@ -18,7 +18,7 @@ Pages/
 
 ## 当前版本
 
-本文功能说明对应 2026-12-08 的网页 **v2026.12.08.1**、App **1.1.24**（Android versionCode 26，iOS build 19）。后续发布应以 `../entrance/index.html`、`android/app/build.gradle` 和 `ios/App/App.xcodeproj/project.pbxproj` 中的版本为准。
+当前网页版本为 **v2026.12.25.1**，App 版本为 **1.1.25**（Android versionCode 27，iOS build 20）。版本分别在 `../entrance/index.html`、`android/app/build.gradle` 和 `ios/App/App.xcodeproj/project.pbxproj` 中维护。
 
 ## 看房记录功能
 
