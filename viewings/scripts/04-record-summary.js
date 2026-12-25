@@ -222,49 +222,26 @@
 
 /* 模块 12：由原 index.html 内联脚本迁移。 */
 (() => {
-    const toolbar = document.querySelector('.toolbar');
+    const filters = document.querySelector('.record-filters');
     const recordsNode = document.getElementById('records');
-    if (!toolbar || !recordsNode) return;
-    const input = document.createElement('input');
-    input.id = 'recordSearch';
-    input.className = 'record-search';
-    input.type = 'search';
-    input.placeholder = '小区，看房日期…';
-    input.autocomplete = 'off';
-    input.setAttribute('aria-expanded', 'false');
-    input.setAttribute('aria-controls', 'recordSearchSuggestions');
-    const searchWrap = document.createElement('div');
-    searchWrap.className = 'record-search-wrap';
-    const toggle = document.createElement('button');
-    toggle.type = 'button';
-    toggle.className = 'record-search-toggle';
-    toggle.setAttribute('aria-label', '展开搜索联想');
-    toggle.setAttribute('aria-expanded', 'false');
-    toggle.textContent = '⌄';
-    const suggestions = document.createElement('div');
-    suggestions.id = 'recordSearchSuggestions';
-    suggestions.className = 'record-search-suggestions';
-    suggestions.setAttribute('role', 'listbox');
-    suggestions.hidden = true;
-    searchWrap.append(input, toggle, suggestions);
-
-    toolbar.querySelector('#filter')?.after(searchWrap);
-    const count = document.createElement('span');
-    count.className = 'record-count';
-    searchWrap.after(count);
-
-    const empty = document.createElement('p');
-    empty.className = 'search-empty';
-    empty.hidden = true;
-    empty.textContent = '没有匹配的看房记录。';
-    recordsNode.before(empty);
+    if (!filters || !recordsNode) return;
+    const input = filters.querySelector('#recordSearch');
+    const searchWrap = filters.querySelector('.record-search-wrap');
+    const toggle = filters.querySelector('.record-search-toggle');
+    const dateInput = filters.querySelector('#recordDateFilter');
+    const dateLabel = filters.querySelector('#recordDateLabel');
+    const suggestions = filters.querySelector('#recordSearchSuggestions');
+    const count = filters.querySelector('.record-count');
+    const clear = filters.querySelector('#clearRecordFilters');
+    const priorities = [...filters.querySelectorAll('#filter input')];
+    const queryChanged = () => window.dispatchEvent(new Event('viewing:query-change'));
     const loadRecords = () => {
       try { return JSON.parse(window.NativeStore.viewingRecordsJson() || '[]'); }
       catch (_) { return []; }
     };
     let suggestionValues = [];
     const setSuggestionsOpen = open => {
-      const visible = Boolean(open && suggestionValues.length);
+      const visible = open && suggestions.childElementCount > 0;
       suggestions.hidden = !visible;
       input.setAttribute('aria-expanded', String(visible));
       toggle.setAttribute('aria-expanded', String(visible));
@@ -272,46 +249,38 @@
     };
     const renderSuggestions = () => {
       const query = input.value.trim().toLocaleLowerCase();
-      const values = (query
+      const values = query
         ? suggestionValues.filter(value => value.toLocaleLowerCase().includes(query))
-        : suggestionValues
-      ).slice(0, 30);
-      suggestions.replaceChildren(...values.map(value => {
+        : suggestionValues;
+      const options = document.createDocumentFragment();
+      for (const value of values) {
         const option = document.createElement('button');
         option.type = 'button';
-        option.setAttribute('role', 'option');
         option.textContent = value;
         option.addEventListener('click', () => {
           input.value = value;
           setSuggestionsOpen(false);
-          window.dispatchEvent(new Event('viewing:query-change'));
+          queryChanged();
         });
-        return option;
-      }));
+        options.append(option);
+      }
+      suggestions.replaceChildren(options);
       if (!values.length) setSuggestionsOpen(false);
     };
     const refresh = () => {
       const records = loadRecords();
       const names = [...new Set(records.map(record => String(record.community || '').trim()).filter(Boolean))]
         .sort((a, b) => a.localeCompare(b, 'zh-CN'));
-      const dates = [...new Set(records.map(record => record.viewedAt).filter(Boolean))].sort().reverse();
-      suggestionValues = [...dates, ...names];
+      suggestionValues = names;
       renderSuggestions();
-      const query = input.value.trim().toLocaleLowerCase();
-      const hasStatusFilter = document.querySelectorAll('#filter input:checked').length > 0;
-      let visible = 0;
-      recordsNode.querySelectorAll('.record').forEach(card => {
-        const id = card.querySelector('[data-edit]')?.dataset.edit;
-        const record = records.find(item => String(item.id) === String(id));
-        const match = window.matchesViewingRecord(record, query);
-        card.hidden = !match;
-        if (match) visible += 1;
-      });
+      const hasFilters = Boolean(input.value.trim() || dateInput.value || priorities.some(option => option.checked));
       const total = Number(recordsNode.dataset.total ?? records.length);
-      count.textContent = !query && !hasStatusFilter
-        ? `共 ${total} 条记录`
-        : `当前 ${total} 条 / 共 ${records.length} 条`;
-      empty.hidden = !query || total > 0;
+      const nextCount = hasFilters
+        ? `当前 ${total} 条 / 共 ${records.length} 条`
+        : `共 ${total} 条记录`;
+      if (count.textContent !== nextCount) count.textContent = nextCount;
+      dateLabel.textContent = dateInput.value || '看房日期';
+      clear.hidden = !hasFilters;
     };
     input.addEventListener('focus', () => {
       renderSuggestions();
@@ -324,10 +293,32 @@
     input.addEventListener('input', () => {
       renderSuggestions();
       setSuggestionsOpen(true);
-      window.dispatchEvent(new Event('viewing:query-change'));
+      queryChanged();
     });
     input.addEventListener('keydown', event => {
       if (event.key === 'Escape') setSuggestionsOpen(false);
+    });
+    dateInput.addEventListener('click', event => {
+      setSuggestionsOpen(false);
+      try {
+        if (typeof dateInput.showPicker === 'function') {
+          dateInput.showPicker();
+          event.preventDefault();
+        }
+      } catch (_) {
+        // 让浏览器处理原生日期输入框的点击。
+      }
+    });
+    dateInput.addEventListener('change', () => {
+      setSuggestionsOpen(false);
+      queryChanged();
+    });
+    clear.addEventListener('click', () => {
+      input.value = '';
+      dateInput.value = '';
+      priorities.forEach(option => { option.checked = false; });
+      setSuggestionsOpen(false);
+      queryChanged();
     });
     toggle.addEventListener('mousedown', event => event.preventDefault());
     toggle.addEventListener('click', () => {
